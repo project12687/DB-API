@@ -12628,9 +12628,9 @@
           "exp": 1795977625390
         },
         {
-          "id": "mx1rpdbqe248ec",
+          "id": "mx1rpy5he21d2b",
           "u": "bot",
-          "t": "⏳ Memproses .tomanga…\n📷 Foto sudah diupload, sedang dikirim ke API",
+          "t": "❌ .tomanga gagal\nImages of celebrities or public figures are not supported. Please try a different image.\n\nCoba lagi nanti atau cek cara pakai dengan .help tomanga",
           "i": "",
           "v": "",
           "vd": "",
@@ -12646,14 +12646,15 @@
           "m": [],
           "bt": [],
           "s": 0,
-          "ts": 1795952426678,
-          "exp": 1795977626678
+          "ts": 1795952453669,
+          "exp": 1795977653669
         }
       ],
-      "lastTs": 1795952426678,
+      "lastTs": 1795952453669,
       "timer": 0,
       "unread": {
-        "bot": 9
+        "bot": 9,
+        "0c29c77e3a97": 1
       }
     },
     "d_244002240741_admin": {
@@ -14719,7 +14720,7 @@
         "g": 0
       },
       "2026-11-29": {
-        "m": 21,
+        "m": 22,
         "c": 0,
         "u": 0,
         "g": 0
