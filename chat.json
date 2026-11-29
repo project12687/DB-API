@@ -12554,12 +12554,62 @@
           "s": 0,
           "ts": 1795952375461,
           "exp": 1795977575461
+        },
+        {
+          "id": "mx1rops61071bf",
+          "u": "0c29c77e3a97",
+          "t": ".tomanga",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1795952396166,
+          "exp": 1795977596166
+        },
+        {
+          "id": "mx1roq25cf491b",
+          "u": "bot",
+          "t": "⚠️ Parameter belum lengkap untuk .tomanga\n\n📷 Perintah ini butuh gambar.\n▸ Kirim foto dengan caption .tomanga\n▸ Atau balas foto dengan .tomanga\n▸ Atau tulis link gambar langsung",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": ".help tomanga",
+              "c": ".help tomanga"
+            }
+          ],
+          "s": 0,
+          "ts": 1795952396525,
+          "exp": 1795977596525
         }
       ],
-      "lastTs": 1795952375461,
+      "lastTs": 1795952396525,
       "timer": 0,
       "unread": {
-        "bot": 7
+        "bot": 8,
+        "0c29c77e3a97": 1
       }
     },
     "d_244002240741_admin": {
@@ -14625,7 +14675,7 @@
         "g": 0
       },
       "2026-11-29": {
-        "m": 16,
+        "m": 18,
         "c": 0,
         "u": 0,
         "g": 0
