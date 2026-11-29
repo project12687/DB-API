@@ -26,6 +26,11 @@
     },
     "blocked": {},
     "users": {
+      "0c29c77e3a97": {
+        "n": 45,
+        "first": 1794435299530,
+        "last": 1795952426678
+      },
       "admin": {
         "n": 26,
         "first": 1794433766100,
@@ -50,11 +55,6 @@
         "n": 2,
         "first": 1795095635707,
         "last": 1795095655127
-      },
-      "0c29c77e3a97": {
-        "n": 45,
-        "first": 1794435299530,
-        "last": 1795952426678
       },
       "d82effaeaff7": {
         "n": 2,
@@ -12408,22 +12408,6 @@
       ],
       "msgs": [
         {
-          "id": "mx1rnpeqe4bc10",
-          "u": "bot",
-          "t": "Halo, jamalkem.cn! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 411 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "📋 Menu",
@@ -12442,11 +12426,28 @@
               "c": ".menu download"
             }
           ],
+          "id": "mx1rnpeqe4bc10",
+          "u": "bot",
+          "t": "Halo, jamalkem.cn! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 411 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1795952349026,
           "exp": 1795977549026
         },
         {
+          "bt": [],
           "id": "mx1rnxgxcaca76",
           "u": "0c29c77e3a97",
           "t": ".menu aiimage",
@@ -12463,12 +12464,21 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1795952359473,
           "exp": 1795977559473
         },
         {
+          "bt": [
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu aiimage 2"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "mx1rnxqu6d4259",
           "u": "bot",
           "t": "🎨 AI IMAGE · 51 perintah\nEdit foto dan bikin gambar dengan AI.\n━━━━━━━━━━━━━━━━\n1. .crateimg <prompt>\n    Membuat gambar AI dari teks dengan pilihan model, ukuran, dan format\n2. .editimg 📷\n    Mengedit gambar dengan AI berdasarkan prompt\n3. .flux <prompt>\n    Membuat gambar dengan AI Flux dari prompt\n4. .hapgeta <text>\n    Hapgeta AI dalam satu endpoint: chat (teks, coding, finance, dll), vi…\n5. .hd 📷\n    Meningkatkan kualitas gambar (HD upscaler 2x/3x/4x)\n6. .hd2 📷\n    Meningkatkan kualitas gambar dengan AI agar tidak blur atau buram\n7. .ihancer 📷\n    Meningkatkan kualitas gambar dengan AI Ihancer (standard, sharpen, re…\n8. .imagetoprompt 📷\n    Mengubah gambar menjadi prompt teks (image to prompt) yang bisa dipak…\n9. .mirror-macbook 📷\n    Mengubah foto jadi mirror selfie di depan layar MacBook dengan hoodie…\n10. .nanobanana 📷 | <prompt>\n    Edit gambar dengan AI Nano Banana sesuai prompt yang kamu tulis, hasi…\n11. .notegpt-nano 📷\n    Mengedit gambar dengan AI Nano Banana lewat NoteGPT berdasarkan promp…\n12. .remove-wm 📷\n    Menghapus watermark dari gambar menggunakan AI\n13. .text2img <prompt>\n    Membuat gambar dengan AI dari prompt yang di berikan\n14. .tobotak 📷\n    Mengubah foto jadi botak (rambut dihilangkan)\n15. .tochibi 📷\n    Mengubah karakter di foto jadi gaya chibi yang imut\n━━━━━━━━━━━━━━━━\nHalaman 1/4 · ketik .menu aiimage 2\nDetail perintah: .help <perintah>",
@@ -12485,21 +12495,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu aiimage 2"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1795952359830,
           "exp": 1795977559830
         },
         {
+          "bt": [],
           "id": "mx1ro9if7c522c",
           "u": "0c29c77e3a97",
           "t": ".menu aiimage 2",
@@ -12516,12 +12517,25 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1795952375079,
           "exp": 1795977575079
         },
         {
+          "bt": [
+            {
+              "l": "⬅️ Sebelumnya",
+              "c": ".menu aiimage 1"
+            },
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu aiimage 3"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "mx1ro9t114a2ca",
           "u": "bot",
           "t": "🎨 AI IMAGE · 51 perintah\nEdit foto dan bikin gambar dengan AI.\n━━━━━━━━━━━━━━━━\n16. .tofigurav2 📷\n    Mengubah foto jadi action figure (figura) dengan gaya versi 2\n17. .tofigurav3 📷\n    Mengubah foto jadi action figure (figura) dengan gaya versi 3\n18. .tofigure 📷\n    Mengubah foto jadi figurine skala 1/7 di atas meja komputer lengkap d…\n19. .tofunk 📷\n    Mengubah foto jadi anak funk punk dengan rambut jabrik, tato, dan tin…\n20. .toghibli 📷\n    Mengubah foto jadi gaya animasi Studio Ghibli\n21. .tohijab 📷\n    Menambahkan hijab pada karakter di foto\n22. .tohitam 📷\n    Mengubah warna kulit karakter di foto jadi hitam\n23. .tojas 📷\n    Mengubah pakaian karakter di foto jadi jas hitam formal dengan dasi\n24. .tojepang 📷\n    Mengubah foto jadi bergaya Jepang (versi lain)\n25. .tokacamata 📷\n    Menambahkan kacamata pada karakter di foto\n26. .tokece 📷\n    Mengubah foto jadi gaya kece: hoodie hitam oversized, kacamata futuri…\n27. .tolego 📷\n    Mengubah karakter di foto jadi gaya minifigure LEGO\n28. .toliquor 📷\n    Mengubah foto dengan efek bertema liquor\n29. .tomaid 📷\n    Mengubah foto jadi memakai pakaian maid\n30. .tomanga 📷\n    Mengubah foto jadi gaya komik manga Jepang\n━━━━━━━━━━━━━━━━\nHalaman 2/4 · ketik .menu aiimage 3\nDetail perintah: .help <perintah>",
@@ -12538,25 +12552,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "⬅️ Sebelumnya",
-              "c": ".menu aiimage 1"
-            },
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu aiimage 3"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1795952375461,
           "exp": 1795977575461
         },
         {
+          "bt": [],
           "id": "mx1rops61071bf",
           "u": "0c29c77e3a97",
           "t": ".tomanga",
@@ -12573,12 +12574,17 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1795952396166,
           "exp": 1795977596166
         },
         {
+          "bt": [
+            {
+              "l": ".help tomanga",
+              "c": ".help tomanga"
+            }
+          ],
           "id": "mx1roq25cf491b",
           "u": "bot",
           "t": "⚠️ Parameter belum lengkap untuk .tomanga\n\n📷 Perintah ini butuh gambar.\n▸ Kirim foto dengan caption .tomanga\n▸ Atau balas foto dengan .tomanga\n▸ Atau tulis link gambar langsung",
@@ -12595,17 +12601,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": ".help tomanga",
-              "c": ".help tomanga"
-            }
-          ],
           "s": 0,
           "ts": 1795952396525,
           "exp": 1795977596525
         },
         {
+          "bt": [],
           "id": "mx1rpcby227fbf",
           "u": "0c29c77e3a97",
           "t": ".tomanga",
@@ -12622,12 +12623,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1795952425390,
           "exp": 1795977625390
         },
         {
+          "bt": [],
           "id": "mx1rpy5he21d2b",
           "u": "bot",
           "t": "❌ .tomanga gagal\nImages of celebrities or public figures are not supported. Please try a different image.\n\nCoba lagi nanti atau cek cara pakai dengan .help tomanga",
@@ -12644,16 +12645,59 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1795952453669,
           "exp": 1795977653669
+        },
+        {
+          "id": "mx1rtqr0b3acc2",
+          "u": "0c29c77e3a97",
+          "t": ".tomanga",
+          "i": "2618c0706f03ea815495.png",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1795952630700,
+          "exp": 1795977830700
+        },
+        {
+          "id": "mx1rtr1lf7f466",
+          "u": "bot",
+          "t": "📷 Foto diterima, mengupload ke hosting sementara…",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1795952631081,
+          "exp": 1795977831081
         }
       ],
-      "lastTs": 1795952453669,
+      "lastTs": 1795952631081,
       "timer": 0,
       "unread": {
-        "bot": 9
+        "bot": 10
       }
     },
     "d_244002240741_admin": {
@@ -14719,7 +14763,7 @@
         "g": 0
       },
       "2026-11-29": {
-        "m": 22,
+        "m": 24,
         "c": 0,
         "u": 0,
         "g": 0
