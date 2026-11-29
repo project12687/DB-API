@@ -52,9 +52,9 @@
         "last": 1795095655127
       },
       "0c29c77e3a97": {
-        "n": 43,
+        "n": 44,
         "first": 1794435299530,
-        "last": 1795952359828
+        "last": 1795952375460
       },
       "d82effaeaff7": {
         "n": 2,
@@ -138,7 +138,7 @@
       }
     },
     "stats": {
-      "total": 167,
+      "total": 168,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -150,10 +150,10 @@
         "2026-11-19": 2,
         "2026-11-21": 7,
         "2026-11-28": 5,
-        "2026-11-29": 3
+        "2026-11-29": 4
       },
       "cmds": {
-        "menu": 107,
+        "menu": 108,
         "gpt": 6,
         "help": 6,
         "fakedana": 4,
@@ -12497,12 +12497,69 @@
           "s": 0,
           "ts": 1795952359830,
           "exp": 1795977559830
+        },
+        {
+          "id": "mx1ro9if7c522c",
+          "u": "0c29c77e3a97",
+          "t": ".menu aiimage 2",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1795952375079,
+          "exp": 1795977575079
+        },
+        {
+          "id": "mx1ro9t114a2ca",
+          "u": "bot",
+          "t": "🎨 AI IMAGE · 51 perintah\nEdit foto dan bikin gambar dengan AI.\n━━━━━━━━━━━━━━━━\n16. .tofigurav2 📷\n    Mengubah foto jadi action figure (figura) dengan gaya versi 2\n17. .tofigurav3 📷\n    Mengubah foto jadi action figure (figura) dengan gaya versi 3\n18. .tofigure 📷\n    Mengubah foto jadi figurine skala 1/7 di atas meja komputer lengkap d…\n19. .tofunk 📷\n    Mengubah foto jadi anak funk punk dengan rambut jabrik, tato, dan tin…\n20. .toghibli 📷\n    Mengubah foto jadi gaya animasi Studio Ghibli\n21. .tohijab 📷\n    Menambahkan hijab pada karakter di foto\n22. .tohitam 📷\n    Mengubah warna kulit karakter di foto jadi hitam\n23. .tojas 📷\n    Mengubah pakaian karakter di foto jadi jas hitam formal dengan dasi\n24. .tojepang 📷\n    Mengubah foto jadi bergaya Jepang (versi lain)\n25. .tokacamata 📷\n    Menambahkan kacamata pada karakter di foto\n26. .tokece 📷\n    Mengubah foto jadi gaya kece: hoodie hitam oversized, kacamata futuri…\n27. .tolego 📷\n    Mengubah karakter di foto jadi gaya minifigure LEGO\n28. .toliquor 📷\n    Mengubah foto dengan efek bertema liquor\n29. .tomaid 📷\n    Mengubah foto jadi memakai pakaian maid\n30. .tomanga 📷\n    Mengubah foto jadi gaya komik manga Jepang\n━━━━━━━━━━━━━━━━\nHalaman 2/4 · ketik .menu aiimage 3\nDetail perintah: .help <perintah>",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "⬅️ Sebelumnya",
+              "c": ".menu aiimage 1"
+            },
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu aiimage 3"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1795952375461,
+          "exp": 1795977575461
         }
       ],
-      "lastTs": 1795952359830,
+      "lastTs": 1795952375461,
       "timer": 0,
       "unread": {
-        "bot": 6
+        "bot": 7
       }
     },
     "d_244002240741_admin": {
@@ -14568,7 +14625,7 @@
         "g": 0
       },
       "2026-11-29": {
-        "m": 14,
+        "m": 16,
         "c": 0,
         "u": 0,
         "g": 0
