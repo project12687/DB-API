@@ -77,9 +77,9 @@
         "last": 1794606168989
       },
       "admin": {
-        "n": 25,
+        "n": 26,
         "first": 1794433766100,
-        "last": 1795917327402
+        "last": 1795917350856
       },
       "512b1c6eb53d": {
         "n": 2,
@@ -138,7 +138,7 @@
       }
     },
     "stats": {
-      "total": 165,
+      "total": 166,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -150,7 +150,7 @@
         "2026-11-19": 2,
         "2026-11-21": 7,
         "2026-11-28": 5,
-        "2026-11-29": 1
+        "2026-11-29": 2
       },
       "cmds": {
         "menu": 106,
@@ -188,7 +188,8 @@
         "play": 1,
         "darkgpt": 1,
         "aio": 1,
-        "instagram": 1
+        "instagram": 1,
+        "deepai": 1
       }
     }
   },
@@ -12668,12 +12669,57 @@
           "s": 0,
           "ts": 1795917339535,
           "exp": 1795942539535
+        },
+        {
+          "id": "mx16tkdi28ccaf",
+          "u": "admin",
+          "t": ".deepai alo",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1795917350502,
+          "exp": 1795942550502
+        },
+        {
+          "id": "mx16tl9i641aa8",
+          "u": "bot",
+          "t": "✅ .deepai\n━━━━━━━━━━━━━━━━\nIt seems like you might have meant to type something else. \"Alo\" isn't a complete sentence or phrase. Would you like to try again or talk about something specific?\n\n• Question: alo",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1795917351654,
+          "exp": 1795942551654
         }
       ],
-      "lastTs": 1795917339535,
+      "lastTs": 1795917351654,
       "timer": 0,
       "unread": {
-        "bot": 3
+        "bot": 4,
+        "admin": 1
       }
     },
     "d_6fb3e5fd64ca_admin": {
@@ -14737,7 +14783,7 @@
         "g": 0
       },
       "2026-11-29": {
-        "m": 8,
+        "m": 11,
         "c": 0,
         "u": 0,
         "g": 0
