@@ -12670,31 +12670,9 @@
           "s": 0,
           "ts": 1795952630700,
           "exp": 1795977830700
-        },
-        {
-          "id": "mx1rtrr5af3767",
-          "u": "bot",
-          "t": "⏳ Memproses .tomanga…\n📷 Foto sudah diupload, sedang dikirim ke API",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [],
-          "s": 0,
-          "ts": 1795952632001,
-          "exp": 1795977832001
         }
       ],
-      "lastTs": 1795952632001,
+      "lastTs": 1795952630700,
       "timer": 0,
       "unread": {
         "bot": 10
