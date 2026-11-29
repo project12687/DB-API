@@ -12595,12 +12595,85 @@
           "s": 0,
           "ts": 1795917327403,
           "exp": 1795942527403
+        },
+        {
+          "id": "mx16tbn36e6e40",
+          "u": "admin",
+          "t": ".ai assalamualaikum",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1795917339183,
+          "exp": 1795942539183
+        },
+        {
+          "id": "mx16tbwv870703",
+          "u": "bot",
+          "t": "❓ Perintah .ai tidak ditemukan.\n\nMaksud kamu:\n▸ .aio <url>\n▸ .aio2 <url>\n▸ .aio3 <url>\n▸ .aisense 📷\n▸ .aicostum <text> | <prompt>\n▸ .deepai <text>\n\nKetik .menu untuk daftar lengkap.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": ".aio",
+              "c": ".help aio"
+            },
+            {
+              "l": ".aio2",
+              "c": ".help aio2"
+            },
+            {
+              "l": ".aio3",
+              "c": ".help aio3"
+            },
+            {
+              "l": ".aisense",
+              "c": ".help aisense"
+            },
+            {
+              "l": ".aicostum",
+              "c": ".help aicostum"
+            },
+            {
+              "l": ".deepai",
+              "c": ".help deepai"
+            },
+            {
+              "l": "📋 Menu",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1795917339535,
+          "exp": 1795942539535
         }
       ],
-      "lastTs": 1795917327403,
+      "lastTs": 1795917339535,
       "timer": 0,
       "unread": {
-        "bot": 2
+        "bot": 3
       }
     },
     "d_6fb3e5fd64ca_admin": {
@@ -14664,7 +14737,7 @@
         "g": 0
       },
       "2026-11-29": {
-        "m": 6,
+        "m": 8,
         "c": 0,
         "u": 0,
         "g": 0
