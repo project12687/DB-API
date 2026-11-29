@@ -12377,8 +12377,48 @@
         "admin",
         "bot"
       ],
-      "msgs": [],
-      "lastTs": 1794547060678,
+      "msgs": [
+        {
+          "id": "mx16sx6we8b075",
+          "u": "bot",
+          "t": "Halo, Rin! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 411 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "📋 Menu",
+              "c": ".menu"
+            },
+            {
+              "l": "🎨 AI Image",
+              "c": ".menu aiimage"
+            },
+            {
+              "l": "🤖 AI Chat",
+              "c": ".menu ai"
+            },
+            {
+              "l": "📥 Downloader",
+              "c": ".menu download"
+            }
+          ],
+          "s": 0,
+          "ts": 1795917320456,
+          "exp": 1795942520456
+        }
+      ],
+      "lastTs": 1795917320456,
       "timer": 0,
       "unread": {}
     },
@@ -14443,7 +14483,7 @@
         "g": 0
       },
       "2026-11-29": {
-        "m": 1,
+        "m": 2,
         "c": 0,
         "u": 0,
         "g": 0
