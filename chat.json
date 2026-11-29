@@ -26,6 +26,11 @@
     },
     "blocked": {},
     "users": {
+      "admin": {
+        "n": 26,
+        "first": 1794433766100,
+        "last": 1795917350856
+      },
       "27b086691f72": {
         "n": 17,
         "first": 1794648785926,
@@ -75,11 +80,6 @@
         "n": 4,
         "first": 1794606128366,
         "last": 1794606168989
-      },
-      "admin": {
-        "n": 26,
-        "first": 1794433766100,
-        "last": 1795917350856
       },
       "512b1c6eb53d": {
         "n": 2,
@@ -3585,7 +3585,7 @@
         "pins": [],
         "muted": [],
         "clr": {},
-        "rr": 1795545524579,
+        "rr": 1795917307318,
         "swm": "",
         "swp": "br"
       }
@@ -6481,6 +6481,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mx16sn1y57ec63",
           "u": "admin",
           "t": "ada",
@@ -6502,7 +6503,6 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1795917307318,
           "exp": 0
@@ -12381,22 +12381,6 @@
       ],
       "msgs": [
         {
-          "id": "mx16sx6we8b075",
-          "u": "bot",
-          "t": "Halo, Rin! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 411 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "📋 Menu",
@@ -12415,11 +12399,28 @@
               "c": ".menu download"
             }
           ],
+          "id": "mx16sx6we8b075",
+          "u": "bot",
+          "t": "Halo, Rin! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 411 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1795917320456,
           "exp": 1795942520456
         },
         {
+          "bt": [],
           "id": "mx16szvmc3327b",
           "u": "admin",
           "t": ".meni",
@@ -12436,12 +12437,17 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1795917323938,
           "exp": 1795942523938
         },
         {
+          "bt": [
+            {
+              "l": "📋 Menu",
+              "c": ".menu"
+            }
+          ],
           "id": "mx16t05j970c2d",
           "u": "bot",
           "t": "❓ Perintah .meni tidak ditemukan.\n\nKetik .menu untuk daftar lengkap.",
@@ -12458,17 +12464,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "📋 Menu",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1795917324295,
           "exp": 1795942524295
         },
         {
+          "bt": [],
           "id": "mx16t2a23bf1d0",
           "u": "admin",
           "t": ".menu",
@@ -12485,28 +12486,11 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1795917327050,
           "exp": 1795942527050
         },
         {
-          "id": "mx16t2jvdca26c",
-          "u": "bot",
-          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, Rin! 👋\n│ 411 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 48  ➜  .menu ai\n🎨 AI Image · 51  ➜  .menu aiimage\n📺 Animein · 8  ➜  .menu animein\n🐉 Donghive · 3  ➜  .menu donghive\n🖼️ Canvas · 48  ➜  .menu canvas\n📥 Downloader · 33  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 13  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 20  ➜  .menu search\n🕵️ Stalker · 13  ➜  .menu stalker\n🧰 Tools · 50  ➜  .menu tools\n☁️ Uploader · 15  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 8  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "🤖 AI Chat",
@@ -12593,11 +12577,28 @@
               "c": ".menu nimegami"
             }
           ],
+          "id": "mx16t2jvdca26c",
+          "u": "bot",
+          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, Rin! 👋\n│ 411 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 48  ➜  .menu ai\n🎨 AI Image · 51  ➜  .menu aiimage\n📺 Animein · 8  ➜  .menu animein\n🐉 Donghive · 3  ➜  .menu donghive\n🖼️ Canvas · 48  ➜  .menu canvas\n📥 Downloader · 33  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 13  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 20  ➜  .menu search\n🕵️ Stalker · 13  ➜  .menu stalker\n🧰 Tools · 50  ➜  .menu tools\n☁️ Uploader · 15  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 8  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1795917327403,
           "exp": 1795942527403
         },
         {
+          "bt": [],
           "id": "mx16tbn36e6e40",
           "u": "admin",
           "t": ".ai assalamualaikum",
@@ -12614,28 +12615,11 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1795917339183,
           "exp": 1795942539183
         },
         {
-          "id": "mx16tbwv870703",
-          "u": "bot",
-          "t": "❓ Perintah .ai tidak ditemukan.\n\nMaksud kamu:\n▸ .aio <url>\n▸ .aio2 <url>\n▸ .aio3 <url>\n▸ .aisense 📷\n▸ .aicostum <text> | <prompt>\n▸ .deepai <text>\n\nKetik .menu untuk daftar lengkap.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": ".aio",
@@ -12666,11 +12650,28 @@
               "c": ".menu"
             }
           ],
+          "id": "mx16tbwv870703",
+          "u": "bot",
+          "t": "❓ Perintah .ai tidak ditemukan.\n\nMaksud kamu:\n▸ .aio <url>\n▸ .aio2 <url>\n▸ .aio3 <url>\n▸ .aisense 📷\n▸ .aicostum <text> | <prompt>\n▸ .deepai <text>\n\nKetik .menu untuk daftar lengkap.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1795917339535,
           "exp": 1795942539535
         },
         {
+          "bt": [],
           "id": "mx16tkdi28ccaf",
           "u": "admin",
           "t": ".deepai alo",
@@ -12687,12 +12688,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1795917350502,
           "exp": 1795942550502
         },
         {
+          "bt": [],
           "id": "mx16tl9i641aa8",
           "u": "bot",
           "t": "✅ .deepai\n━━━━━━━━━━━━━━━━\nIt seems like you might have meant to type something else. \"Alo\" isn't a complete sentence or phrase. Would you like to try again or talk about something specific?\n\n• Question: alo",
@@ -12709,7 +12710,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1795917351654,
           "exp": 1795942551654
