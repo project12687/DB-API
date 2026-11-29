@@ -5543,6 +5543,23 @@
         "hits": 9,
         "reacts": 0
       }
+    },
+    "ojisan192@gmail.com": {
+      "name": "zeroz",
+      "email": "ojisan192@gmail.com",
+      "pass": "s1$c0cc911a8a921dd2e230ad923944d83a$b37f2c24f28d771fa1b6d393988d4e4b736599f38d00dab6cad7be4dc7655b07",
+      "apikey": "rin_ebee44107b4bd25daf",
+      "cap": "free",
+      "ip": "182.4.73.143",
+      "regIp": "182.4.73.143",
+      "createdAt": "2026-11-29T10:23:02.331Z",
+      "lastLogin": "2026-11-29T10:23:02.331Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
