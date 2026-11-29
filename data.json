@@ -5522,6 +5522,23 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "senbot5g@gmail.com": {
+      "name": "Edogawa",
+      "email": "senbot5g@gmail.com",
+      "pass": "s1$70f26a1cea755afd18dc786b8293fcc9$8a76cb83169628a451228b4ebfb8408a04f025554c05972dab6e85289a12a71f",
+      "apikey": "rin_ae14efa94babfeebf6",
+      "cap": "free",
+      "ip": "182.2.36.93",
+      "regIp": "182.2.36.93",
+      "createdAt": "2026-11-29T09:23:41.269Z",
+      "lastLogin": "2026-11-29T09:23:41.269Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
