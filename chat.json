@@ -26,6 +26,11 @@
     },
     "blocked": {},
     "users": {
+      "9de141b0df32": {
+        "n": 1,
+        "first": 1796016335328,
+        "last": 1796016335328
+      },
       "0c29c77e3a97": {
         "n": 46,
         "first": 1794435299530,
@@ -135,11 +140,6 @@
         "n": 12,
         "first": 1794435748277,
         "last": 1794435861900
-      },
-      "9de141b0df32": {
-        "n": 1,
-        "first": 1796016335328,
-        "last": 1796016335328
       }
     },
     "stats": {
@@ -3732,28 +3732,6 @@
       "msgs": [
         {
           "bt": [],
-          "id": "mvtgx37dad6b6b",
-          "u": "86b844cc75aa",
-          "t": "njirlah",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1793273799289,
-          "exp": 0
-        },
-        {
-          "bt": [],
           "id": "mvu21jbk155a76",
           "u": "ea5704600ca3",
           "t": "pe",
@@ -6534,9 +6512,31 @@
           "s": 0,
           "ts": 1795917307318,
           "exp": 0
+        },
+        {
+          "id": "mx2vef4l1f6ca3",
+          "u": "0c29c77e3a97",
+          "t": "Makin GG nih tampilan web 👏",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1796019100437,
+          "exp": 0
         }
       ],
-      "lastTs": 1795917307318,
+      "lastTs": 1796019100437,
       "timer": 0,
       "unread": {}
     },
@@ -13965,22 +13965,6 @@
       ],
       "msgs": [
         {
-          "id": "mx2tr34qc9b0ff",
-          "u": "bot",
-          "t": "Halo, xemoz! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 411 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "📋 Menu",
@@ -13999,11 +13983,28 @@
               "c": ".menu download"
             }
           ],
+          "id": "mx2tr34qc9b0ff",
+          "u": "bot",
+          "t": "Halo, xemoz! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 411 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1796016332186,
           "exp": 1796041532186
         },
         {
+          "bt": [],
           "id": "mx2tr5a7d59d82",
           "u": "9de141b0df32",
           "t": ".menu",
@@ -14020,28 +14021,11 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796016334975,
           "exp": 1796041534975
         },
         {
-          "id": "mx2tr5k165e795",
-          "u": "bot",
-          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, xemoz! 👋\n│ 411 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 48  ➜  .menu ai\n🎨 AI Image · 51  ➜  .menu aiimage\n📺 Animein · 8  ➜  .menu animein\n🐉 Donghive · 3  ➜  .menu donghive\n🖼️ Canvas · 48  ➜  .menu canvas\n📥 Downloader · 33  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 13  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 20  ➜  .menu search\n🕵️ Stalker · 13  ➜  .menu stalker\n🧰 Tools · 50  ➜  .menu tools\n☁️ Uploader · 15  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 8  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "🤖 AI Chat",
@@ -14128,6 +14112,22 @@
               "c": ".menu nimegami"
             }
           ],
+          "id": "mx2tr5k165e795",
+          "u": "bot",
+          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, xemoz! 👋\n│ 411 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 48  ➜  .menu ai\n🎨 AI Image · 51  ➜  .menu aiimage\n📺 Animein · 8  ➜  .menu animein\n🐉 Donghive · 3  ➜  .menu donghive\n🖼️ Canvas · 48  ➜  .menu canvas\n📥 Downloader · 33  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 13  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 20  ➜  .menu search\n🕵️ Stalker · 13  ➜  .menu stalker\n🧰 Tools · 50  ➜  .menu tools\n☁️ Uploader · 15  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 8  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1796016335329,
           "exp": 1796041535329
@@ -14703,7 +14703,7 @@
         "g": 0
       },
       "2026-11-30": {
-        "m": 3,
+        "m": 4,
         "c": 0,
         "u": 1,
         "g": 0
