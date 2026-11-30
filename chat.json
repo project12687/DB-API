@@ -32,9 +32,9 @@
         "last": 1796032930285
       },
       "0c29c77e3a97": {
-        "n": 48,
+        "n": 49,
         "first": 1794435299530,
-        "last": 1796033715066
+        "last": 1796033727004
       },
       "admin": {
         "n": 26,
@@ -143,7 +143,7 @@
       }
     },
     "stats": {
-      "total": 174,
+      "total": 175,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -156,12 +156,12 @@
         "2026-11-21": 7,
         "2026-11-28": 5,
         "2026-11-29": 6,
-        "2026-11-30": 4
+        "2026-11-30": 5
       },
       "cmds": {
         "menu": 111,
         "gpt": 6,
-        "help": 6,
+        "help": 7,
         "fakedana": 4,
         "nova": 3,
         "clara": 3,
@@ -12569,12 +12569,65 @@
           "s": 0,
           "ts": 1796033715999,
           "exp": 1796058915999
+        },
+        {
+          "id": "mx343ws918bc29",
+          "u": "0c29c77e3a97",
+          "t": ".help aio",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1796033726649,
+          "exp": 1796058926649
+        },
+        {
+          "id": "mx343x2889fd20",
+          "u": "bot",
+          "t": "📌 .aio\nDownload video/foto/audio dari banyak platform sekaligus lewat satu link. Cukup masukkan link.\nKategori : 📥 Downloader\n━━━━━━━━━━━━━━━━\nPARAMETER\n• url (wajib)\n    Link video/foto dari platform apa saja\n    contoh: https://vt.tiktok.com/xxxxx/\n━━━━━━━━━━━━━━━━\nCARA PAKAI\n▸ .aio <url>\nContoh: .aio https://vt.tiktok.com/xxxxx/",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "↩ Downloader",
+              "c": ".menu download"
+            },
+            {
+              "l": "🏠 Menu",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1796033727008,
+          "exp": 1796058927008
         }
       ],
-      "lastTs": 1796033715999,
+      "lastTs": 1796033727008,
       "timer": 0,
       "unread": {
-        "bot": 12
+        "bot": 13
       }
     },
     "d_244002240741_admin": {
@@ -14889,7 +14942,7 @@
         "g": 0
       },
       "2026-11-30": {
-        "m": 12,
+        "m": 14,
         "c": 0,
         "u": 1,
         "g": 0
