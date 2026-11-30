@@ -26,15 +26,15 @@
     },
     "blocked": {},
     "users": {
-      "9de141b0df32": {
-        "n": 2,
-        "first": 1796016335328,
-        "last": 1796032930285
-      },
       "0c29c77e3a97": {
         "n": 51,
         "first": 1794435299530,
         "last": 1796033819249
+      },
+      "9de141b0df32": {
+        "n": 2,
+        "first": 1796016335328,
+        "last": 1796032930285
       },
       "admin": {
         "n": 26,
@@ -160,11 +160,12 @@
       },
       "cmds": {
         "menu": 111,
-        "gpt": 6,
         "help": 7,
+        "gpt": 6,
         "fakedana": 4,
         "nova": 3,
         "clara": 3,
+        "aio": 3,
         "brat": 2,
         "tiktok": 2,
         "tobotak": 2,
@@ -194,7 +195,6 @@
         "stalk-ff": 1,
         "play": 1,
         "darkgpt": 1,
-        "aio": 3,
         "instagram": 1,
         "deepai": 1,
         "aio2": 1
@@ -12436,22 +12436,6 @@
       ],
       "msgs": [
         {
-          "id": "mx343ctcdf85c4",
-          "u": "bot",
-          "t": "Halo, jamalkem.cn! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 411 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "📋 Menu",
@@ -12470,11 +12454,28 @@
               "c": ".menu download"
             }
           ],
+          "id": "mx343ctcdf85c4",
+          "u": "bot",
+          "t": "Halo, jamalkem.cn! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 411 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1796033700768,
           "exp": 1796058900768
         },
         {
+          "bt": [],
           "id": "mx343ekbf38b2c",
           "u": "0c29c77e3a97",
           "t": ".menu download",
@@ -12491,12 +12492,21 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796033703035,
           "exp": 1796058903035
         },
         {
+          "bt": [
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu download 2"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "mx343eua892bf7",
           "u": "bot",
           "t": "📥 DOWNLOADER · 33 perintah\nUnduh video, musik, dan file dari berbagai platform.\n━━━━━━━━━━━━━━━━\n1. .aio <url>\n    Download video/foto/audio dari banyak platform sekaligus lewat satu l…\n2. .aio2 <url>\n    Download video, foto, atau audio dari banyak platform (TikTok, YouTub…\n3. .aio3 <url>\n    Download video, audio, dan foto dari YouTube, Instagram, Facebook, Ti…\n4. .am-dl <url>\n    Download project atau preset Alight Motion dalam bentuk file zip\n5. .bilibili <url>\n    Download video dari Bilibili lewat link video\n6. .capcut <url>\n    Download video template CapCut tanpa watermark dari link CapCut\n7. .download-soundcloud <url>\n    Mengambil link audio lagu SoundCloud beserta judul, artis, durasi, da…\n8. .facebook <url>\n    Download video Facebook HD beserta audio MP3 nya dengan fast\n9. .gdrive <url>\n    Download file dari Google Drive (link publik)\n10. .instagram <url>\n    Download foto, video, carousel, dan reel Instagram lewat link posting…\n11. .instagram2 <url>\n    Download foto, video, dan reel Instagram (versi 2) lengkap dengan inf…\n12. .likee <url>\n    Download video Likee dengan atau tanpa watermark\n13. .mediafire <url>\n    Mengambil info dan link download langsung dari file Mediafire\n14. .nekopoi\n    Scraper dan downloader nekopoi.care: lihat daftar terbaru, cari judul…\n15. .pindl <url>\n    Download gambar atau video dari link Pinterest dengan fast\n━━━━━━━━━━━━━━━━\nHalaman 1/3 · ketik .menu download 2\nDetail perintah: .help <perintah>",
@@ -12513,21 +12523,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu download 2"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1796033703394,
           "exp": 1796058903394
         },
         {
+          "bt": [],
           "id": "mx343nkpcc9166",
           "u": "0c29c77e3a97",
           "t": ".aio https://strm1.uqload.vc/v/02/03493/ann1gsaowh6j_n/[AnimeZid.net]_Wednesday.S01E01.Wednesdays.Child.Is.Full.of.Woe.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264-POWER.1080p.Dubbed.Ar.mp4?t=p8XUv1YBjY1-8G-vnkttQrkSVAVw2ekVHzgRgSnT0rA&s=1796032518&e=14400&v=3558523&sp=2500&i=0.0",
@@ -12544,12 +12545,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796033714713,
           "exp": 1796058914713
         },
         {
+          "bt": [],
           "id": "mx343okfc2ea8d",
           "u": "bot",
           "t": "❌ .aio gagal\nHTTP 404: Gagal menghubungi server Owens AIO\n\nCoba lagi nanti atau cek cara pakai dengan .help aio",
@@ -12566,12 +12567,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796033715999,
           "exp": 1796058915999
         },
         {
+          "bt": [],
           "id": "mx343ws918bc29",
           "u": "0c29c77e3a97",
           "t": ".help aio",
@@ -12588,12 +12589,21 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796033726649,
           "exp": 1796058926649
         },
         {
+          "bt": [
+            {
+              "l": "↩ Downloader",
+              "c": ".menu download"
+            },
+            {
+              "l": "🏠 Menu",
+              "c": ".menu"
+            }
+          ],
           "id": "mx343x2889fd20",
           "u": "bot",
           "t": "📌 .aio\nDownload video/foto/audio dari banyak platform sekaligus lewat satu link. Cukup masukkan link.\nKategori : 📥 Downloader\n━━━━━━━━━━━━━━━━\nPARAMETER\n• url (wajib)\n    Link video/foto dari platform apa saja\n    contoh: https://vt.tiktok.com/xxxxx/\n━━━━━━━━━━━━━━━━\nCARA PAKAI\n▸ .aio <url>\nContoh: .aio https://vt.tiktok.com/xxxxx/",
@@ -12610,21 +12620,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "↩ Downloader",
-              "c": ".menu download"
-            },
-            {
-              "l": "🏠 Menu",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1796033727008,
           "exp": 1796058927008
         },
         {
+          "bt": [],
           "id": "mx345irzd9a6f9",
           "u": "0c29c77e3a97",
           "t": ".aio https://www.instagram.com/reel/DgUpb9kSGh9/?avpt=MWIzbmF5eHhjbXgzdg==",
@@ -12641,12 +12642,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796033801807,
           "exp": 1796059001807
         },
         {
+          "bt": [],
           "id": "mx345snxa5ce7a",
           "u": "bot",
           "t": "✅ .aio\n━━━━━━━━━━━━━━━━\n• Title: Menteri Pertanian Andi Amran Sulaiman menanggapi sorotan mengenai isu dinasti politik setelah putra dan adiknya menduduki jabatan publik.\n\nAmran menantang pihak yang menuding keluarganya membangun dinasti politik untuk membuktikan adanya penyalahgunaan kekuasaan. \n\nIa menegaskan tak akan melindungi\n• Source: Instagram\n• Thumbnail: https://instagram.fsgn2-10.fna.fbcdn.net/v/t51.82787-15/936785283_18649588297009333_5187211403240521226_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTAzNzAwNzA5Nzk4MTA1MzE4NjQ5NTg4Mjk0MDA5MzMz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjExNzAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=y6dO4KZFeIQQ7kNvwHtcZyt&_n…\n• Duration: 0\n• Duration formatted: -\n• Video: https://instagram.fsgn2-3.fna.fbcdn.net/o1/v/t2/f2/m86/AQMwbgdax3Vpuu5THEFTXZumPlZOf7…",
@@ -12663,12 +12664,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796033814621,
           "exp": 1796059014621
         },
         {
+          "bt": [],
           "id": "mx345vyn318d4b",
           "u": "0c29c77e3a97",
           "t": ".aio2 https://strm1.uqload.vc/v/02/03493/ann1gsaowh6j_n/[AnimeZid.net]_Wednesday.S01E01.Wednesdays.Child.Is.Full.of.Woe.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264-POWER.1080p.Dubbed.Ar.mp4?t=p8XUv1YBjY1-8G-vnkttQrkSVAVw2ekVHzgRgSnT0rA&s=1796032518&e=14400&v=3558523&sp=2500&i=0.0",
@@ -12685,12 +12686,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796033818895,
           "exp": 1796059018895
         },
         {
+          "bt": [],
           "id": "mx345xo491afe0",
           "u": "bot",
           "t": "❌ .aio2 gagal\nGagal mengekstrak media dari URL tersebut.\n\nCoba lagi nanti atau cek cara pakai dengan .help aio2",
@@ -12707,7 +12708,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796033821108,
           "exp": 1796059021108
@@ -14244,174 +14244,7 @@
       ],
       "msgs": [
         {
-          "bt": [
-            {
-              "l": "📋 Menu",
-              "c": ".menu"
-            },
-            {
-              "l": "🎨 AI Image",
-              "c": ".menu aiimage"
-            },
-            {
-              "l": "🤖 AI Chat",
-              "c": ".menu ai"
-            },
-            {
-              "l": "📥 Downloader",
-              "c": ".menu download"
-            }
-          ],
-          "id": "mx2tr34qc9b0ff",
-          "u": "bot",
-          "t": "Halo, xemoz! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 411 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1796016332186,
-          "exp": 1796041532186
-        },
-        {
           "bt": [],
-          "id": "mx2tr5a7d59d82",
-          "u": "9de141b0df32",
-          "t": ".menu",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1796016334975,
-          "exp": 1796041534975
-        },
-        {
-          "bt": [
-            {
-              "l": "🤖 AI Chat",
-              "c": ".menu ai"
-            },
-            {
-              "l": "🎨 AI Image",
-              "c": ".menu aiimage"
-            },
-            {
-              "l": "📺 Animein",
-              "c": ".menu animein"
-            },
-            {
-              "l": "🐉 Donghive",
-              "c": ".menu donghive"
-            },
-            {
-              "l": "🖼️ Canvas",
-              "c": ".menu canvas"
-            },
-            {
-              "l": "📥 Downloader",
-              "c": ".menu download"
-            },
-            {
-              "l": "🎲 Fun",
-              "c": ".menu fun"
-            },
-            {
-              "l": "🎮 Game",
-              "c": ".menu game"
-            },
-            {
-              "l": "📰 Info",
-              "c": ".menu info"
-            },
-            {
-              "l": "📖 Komik",
-              "c": ".menu komik"
-            },
-            {
-              "l": "📗 Komiku",
-              "c": ".menu komiku"
-            },
-            {
-              "l": "🛠️ Maker",
-              "c": ".menu maker"
-            },
-            {
-              "l": "🔎 Search",
-              "c": ".menu search"
-            },
-            {
-              "l": "🕵️ Stalker",
-              "c": ".menu stalker"
-            },
-            {
-              "l": "🧰 Tools",
-              "c": ".menu tools"
-            },
-            {
-              "l": "☁️ Uploader",
-              "c": ".menu upload"
-            },
-            {
-              "l": "📦 Anichi",
-              "c": ".menu anichi"
-            },
-            {
-              "l": "📦 Animepahe",
-              "c": ".menu animepahe"
-            },
-            {
-              "l": "📦 Bypass",
-              "c": ".menu bypass"
-            },
-            {
-              "l": "📦 Melolo",
-              "c": ".menu melolo"
-            },
-            {
-              "l": "📦 Nimegami",
-              "c": ".menu nimegami"
-            }
-          ],
-          "id": "mx2tr5k165e795",
-          "u": "bot",
-          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, xemoz! 👋\n│ 411 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 48  ➜  .menu ai\n🎨 AI Image · 51  ➜  .menu aiimage\n📺 Animein · 8  ➜  .menu animein\n🐉 Donghive · 3  ➜  .menu donghive\n🖼️ Canvas · 48  ➜  .menu canvas\n📥 Downloader · 33  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 13  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 20  ➜  .menu search\n🕵️ Stalker · 13  ➜  .menu stalker\n🧰 Tools · 50  ➜  .menu tools\n☁️ Uploader · 15  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 8  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1796016335329,
-          "exp": 1796041535329
-        },
-        {
           "id": "mx33mu16780b2f",
           "u": "9de141b0df32",
           "t": ".menu komiku",
@@ -14428,12 +14261,17 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796032929930,
           "exp": 1796058129930
         },
         {
+          "bt": [
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "mx33mubhc6013c",
           "u": "bot",
           "t": "📗 KOMIKU · 9 perintah\nBaca komik dari Komiku.\n━━━━━━━━━━━━━━━━\n1. .chapter <slug>\n    Ambil gambar-gambar dari satu chapter komik\n2. .genre <genre>\n    Daftar komik berdasarkan genre\n3. .komiku-detail <slug>\n    Detail komik beserta genre, sinopsis, dan daftar chapter\n4. .komiku-home\n    Beranda Komiku: daftar komik terbaru dan populer\n5. .komiku-search <q>\n    Cari komik di Komiku berdasarkan judul\n6. .populer\n    Daftar komik populer di Komiku\n7. .random\n    Komik acak lengkap dengan detailnya\n8. .terbaru\n    Daftar komik yang baru update di Komiku\n9. .type\n    Daftar komik berdasarkan tipe (manga, manhwa, atau manhua)\n━━━━━━━━━━━━━━━━\nHalaman 1/1\nDetail perintah: .help <perintah>",
@@ -14450,12 +14288,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1796032930301,
           "exp": 1796058130301
