@@ -32,9 +32,9 @@
         "last": 1796032930285
       },
       "0c29c77e3a97": {
-        "n": 47,
+        "n": 48,
         "first": 1794435299530,
-        "last": 1796033703393
+        "last": 1796033715066
       },
       "admin": {
         "n": 26,
@@ -143,7 +143,7 @@
       }
     },
     "stats": {
-      "total": 173,
+      "total": 174,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -156,7 +156,7 @@
         "2026-11-21": 7,
         "2026-11-28": 5,
         "2026-11-29": 6,
-        "2026-11-30": 3
+        "2026-11-30": 4
       },
       "cmds": {
         "menu": 111,
@@ -194,7 +194,7 @@
         "stalk-ff": 1,
         "play": 1,
         "darkgpt": 1,
-        "aio": 1,
+        "aio": 2,
         "instagram": 1,
         "deepai": 1
       }
@@ -12525,12 +12525,57 @@
           "s": 0,
           "ts": 1796033703394,
           "exp": 1796058903394
+        },
+        {
+          "id": "mx343nkpcc9166",
+          "u": "0c29c77e3a97",
+          "t": ".aio https://strm1.uqload.vc/v/02/03493/ann1gsaowh6j_n/[AnimeZid.net]_Wednesday.S01E01.Wednesdays.Child.Is.Full.of.Woe.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264-POWER.1080p.Dubbed.Ar.mp4?t=p8XUv1YBjY1-8G-vnkttQrkSVAVw2ekVHzgRgSnT0rA&s=1796032518&e=14400&v=3558523&sp=2500&i=0.0",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1796033714713,
+          "exp": 1796058914713
+        },
+        {
+          "id": "mx343okfc2ea8d",
+          "u": "bot",
+          "t": "❌ .aio gagal\nHTTP 404: Gagal menghubungi server Owens AIO\n\nCoba lagi nanti atau cek cara pakai dengan .help aio",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1796033715999,
+          "exp": 1796058915999
         }
       ],
-      "lastTs": 1796033703394,
+      "lastTs": 1796033715999,
       "timer": 0,
       "unread": {
-        "bot": 11
+        "bot": 12,
+        "0c29c77e3a97": 2
       }
     },
     "d_244002240741_admin": {
@@ -14845,7 +14890,7 @@
         "g": 0
       },
       "2026-11-30": {
-        "m": 9,
+        "m": 12,
         "c": 0,
         "u": 1,
         "g": 0
