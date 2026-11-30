@@ -12433,8 +12433,48 @@
         "0c29c77e3a97",
         "bot"
       ],
-      "msgs": [],
-      "lastTs": 1795952666745,
+      "msgs": [
+        {
+          "id": "mx343ctcdf85c4",
+          "u": "bot",
+          "t": "Halo, jamalkem.cn! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 411 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "📋 Menu",
+              "c": ".menu"
+            },
+            {
+              "l": "🎨 AI Image",
+              "c": ".menu aiimage"
+            },
+            {
+              "l": "🤖 AI Chat",
+              "c": ".menu ai"
+            },
+            {
+              "l": "📥 Downloader",
+              "c": ".menu download"
+            }
+          ],
+          "s": 0,
+          "ts": 1796033700768,
+          "exp": 1796058900768
+        }
+      ],
+      "lastTs": 1796033700768,
       "timer": 0,
       "unread": {
         "bot": 10
@@ -14752,7 +14792,7 @@
         "g": 0
       },
       "2026-11-30": {
-        "m": 6,
+        "m": 7,
         "c": 0,
         "u": 1,
         "g": 0
