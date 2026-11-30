@@ -12644,12 +12644,35 @@
           "s": 0,
           "ts": 1796033801807,
           "exp": 1796059001807
+        },
+        {
+          "id": "mx345snxa5ce7a",
+          "u": "bot",
+          "t": "✅ .aio\n━━━━━━━━━━━━━━━━\n• Title: Menteri Pertanian Andi Amran Sulaiman menanggapi sorotan mengenai isu dinasti politik setelah putra dan adiknya menduduki jabatan publik.\n\nAmran menantang pihak yang menuding keluarganya membangun dinasti politik untuk membuktikan adanya penyalahgunaan kekuasaan. \n\nIa menegaskan tak akan melindungi\n• Source: Instagram\n• Thumbnail: https://instagram.fsgn2-10.fna.fbcdn.net/v/t51.82787-15/936785283_18649588297009333_5187211403240521226_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTAzNzAwNzA5Nzk4MTA1MzE4NjQ5NTg4Mjk0MDA5MzMz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjExNzAuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=y6dO4KZFeIQQ7kNvwHtcZyt&_n…\n• Duration: 0\n• Duration formatted: -\n• Video: https://instagram.fsgn2-3.fna.fbcdn.net/o1/v/t2/f2/m86/AQMwbgdax3Vpuu5THEFTXZumPlZOf7…",
+          "i": "",
+          "v": "",
+          "vd": "52e05951b80a8af407dd.mp4",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1796033814621,
+          "exp": 1796059014621
         }
       ],
-      "lastTs": 1796033801807,
+      "lastTs": 1796033814621,
       "timer": 0,
       "unread": {
-        "bot": 14
+        "bot": 14,
+        "0c29c77e3a97": 1
       }
     },
     "d_244002240741_admin": {
@@ -14964,7 +14987,7 @@
         "g": 0
       },
       "2026-11-30": {
-        "m": 16,
+        "m": 17,
         "c": 0,
         "u": 1,
         "g": 0
