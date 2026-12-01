@@ -5711,6 +5711,23 @@
         "hits": 5,
         "reacts": 0
       }
+    },
+    "mikhaaulia1402@gmail.com": {
+      "name": "mikuy",
+      "email": "mikhaaulia1402@gmail.com",
+      "pass": "s1$00305295952a6c0f91277da0e8695411$37194bc90b5d0e86bf6c8ae30a896338a3e68d3ecbe9d849e68f41de973d0c3e",
+      "apikey": "rin_cc6eb06883189732ad",
+      "cap": "free",
+      "ip": "114.4.78.122",
+      "regIp": "114.4.78.122",
+      "createdAt": "2026-12-01T15:13:27.188Z",
+      "lastLogin": "2026-12-01T15:13:27.188Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
