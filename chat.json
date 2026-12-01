@@ -3723,6 +3723,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "48a980d8932a": {
+      "key": "panelkenn@gmail.com",
+      "username": "kenn",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1796136286772,
+      "updatedAt": 1796136286772,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -14507,7 +14528,7 @@
       "2026-12-01": {
         "m": 2,
         "c": 0,
-        "u": 0,
+        "u": 1,
         "g": 0
       }
     }
