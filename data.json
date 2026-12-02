@@ -5035,9 +5035,9 @@
       "bannedReason": "",
       "extra": 0,
       "window": {
-        "start": 1796063635646,
-        "hits": 0,
-        "reacts": 0
+        "start": 1796211002827,
+        "hits": 1,
+        "reacts": 1
       }
     },
     "ahmad27721357@gmail.com": {
@@ -5823,10 +5823,14 @@
       "pass": "s1$8892a29eeee379fc7ce07ecd92947de3$cd3eb205dea60a2e9ba90adf20f8d404cb2e5b811943a820e5427810d3c56129",
       "apikey": "rin_d07db546ccfb2dea1a",
       "cap": "free",
+      "vipUntil": null,
       "ip": "114.10.79.140",
       "regIp": "114.10.79.140",
       "createdAt": "2026-12-02T11:20:40.837Z",
       "lastLogin": "2026-12-02T11:20:40.837Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
         "start": 0,
