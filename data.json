@@ -3587,8 +3587,8 @@
       "extra": 0,
       "window": {
         "start": 1796190156997,
-        "hits": 6,
-        "reacts": 0
+        "hits": 7,
+        "reacts": 1
       }
     },
     "singkeingke326@gmail.com": {
@@ -5844,10 +5844,14 @@
       "pass": "s1$9969818bc7183f0a7c47ae74d849877b$f4223bb03e93c7d0d5a86bc3e0340977b95a7dc9035a7244c7bc00be3d607938",
       "apikey": "rin_b978a58912e772dfc1",
       "cap": "free",
+      "vipUntil": null,
       "ip": "182.11.129.96",
       "regIp": "182.11.129.96",
       "createdAt": "2026-12-02T16:11:59.871Z",
       "lastLogin": "2026-12-02T16:11:59.871Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
         "start": 0,
