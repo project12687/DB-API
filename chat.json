@@ -3765,6 +3765,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "b466654feaca": {
+      "key": "ampremmtes@gmail.com",
+      "username": "Kenth",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1796295390903,
+      "updatedAt": 1796295390903,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -14553,6 +14574,12 @@
         "g": 0
       },
       "2026-12-02": {
+        "m": 0,
+        "c": 0,
+        "u": 1,
+        "g": 0
+      },
+      "2026-12-03": {
         "m": 0,
         "c": 0,
         "u": 1,
