@@ -5984,6 +5984,23 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "yansdev76@gmail.com": {
+      "name": "yans",
+      "email": "yansdev76@gmail.com",
+      "pass": "s1$fca5b90c3be74b23d08d7782f74e900f$accb945ccaf2ca5d08d6eeb5440a6dfd1a354946189d53f3d33b95d4454cb811",
+      "apikey": "rin_1defc6cdfc972af12e",
+      "cap": "free",
+      "ip": "153.60.141.246",
+      "regIp": "153.60.141.246",
+      "createdAt": "2026-12-04T04:53:51.553Z",
+      "lastLogin": "2026-12-04T04:53:51.553Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
