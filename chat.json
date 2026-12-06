@@ -26,6 +26,11 @@
     },
     "blocked": {},
     "users": {
+      "5964e5e8dbba": {
+        "n": 15,
+        "first": 1794676140543,
+        "last": 1796515978650
+      },
       "0c29c77e3a97": {
         "n": 51,
         "first": 1794435299530,
@@ -70,11 +75,6 @@
         "n": 4,
         "first": 1794713033583,
         "last": 1794713103346
-      },
-      "5964e5e8dbba": {
-        "n": 15,
-        "first": 1794676140543,
-        "last": 1796515978650
       },
       "aa426ad23e01": {
         "n": 4,
@@ -12464,6 +12464,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxb3aiuzd791bc",
           "u": "5964e5e8dbba",
           "t": "dhanyy-chat.verel.app",
@@ -12480,7 +12481,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796516084987,
           "exp": 0
@@ -13217,440 +13217,7 @@
         "5964e5e8dbba",
         "bot"
       ],
-      "msgs": [
-        {
-          "id": "mxb36rs929a867",
-          "u": "bot",
-          "t": "Halo, Dhanyy! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 450 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [
-            {
-              "l": "📋 Menu",
-              "c": ".menu"
-            },
-            {
-              "l": "🎨 AI Image",
-              "c": ".menu aiimage"
-            },
-            {
-              "l": "🤖 AI Chat",
-              "c": ".menu ai"
-            },
-            {
-              "l": "📥 Downloader",
-              "c": ".menu download"
-            }
-          ],
-          "s": 0,
-          "ts": 1796515909928,
-          "exp": 1796541109928
-        },
-        {
-          "id": "mxb36ub2483172",
-          "u": "5964e5e8dbba",
-          "t": ".menu",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [],
-          "s": 0,
-          "ts": 1796515913198,
-          "exp": 1796541113198
-        },
-        {
-          "id": "mxb36ulc8948cc",
-          "u": "bot",
-          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, Dhanyy! 👋\n│ 450 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 48  ➜  .menu ai\n🎨 AI Image · 51  ➜  .menu aiimage\n📺 Animein · 8  ➜  .menu animein\n🐉 Donghive · 3  ➜  .menu donghive\n🖼️ Canvas · 62  ➜  .menu canvas\n📥 Downloader · 37  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 19  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 28  ➜  .menu search\n🕵️ Stalker · 16  ➜  .menu stalker\n🧰 Tools · 53  ➜  .menu tools\n☁️ Uploader · 15  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 9  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [
-            {
-              "l": "🤖 AI Chat",
-              "c": ".menu ai"
-            },
-            {
-              "l": "🎨 AI Image",
-              "c": ".menu aiimage"
-            },
-            {
-              "l": "📺 Animein",
-              "c": ".menu animein"
-            },
-            {
-              "l": "🐉 Donghive",
-              "c": ".menu donghive"
-            },
-            {
-              "l": "🖼️ Canvas",
-              "c": ".menu canvas"
-            },
-            {
-              "l": "📥 Downloader",
-              "c": ".menu download"
-            },
-            {
-              "l": "🎲 Fun",
-              "c": ".menu fun"
-            },
-            {
-              "l": "🎮 Game",
-              "c": ".menu game"
-            },
-            {
-              "l": "📰 Info",
-              "c": ".menu info"
-            },
-            {
-              "l": "📖 Komik",
-              "c": ".menu komik"
-            },
-            {
-              "l": "📗 Komiku",
-              "c": ".menu komiku"
-            },
-            {
-              "l": "🛠️ Maker",
-              "c": ".menu maker"
-            },
-            {
-              "l": "🔎 Search",
-              "c": ".menu search"
-            },
-            {
-              "l": "🕵️ Stalker",
-              "c": ".menu stalker"
-            },
-            {
-              "l": "🧰 Tools",
-              "c": ".menu tools"
-            },
-            {
-              "l": "☁️ Uploader",
-              "c": ".menu upload"
-            },
-            {
-              "l": "📦 Anichi",
-              "c": ".menu anichi"
-            },
-            {
-              "l": "📦 Animepahe",
-              "c": ".menu animepahe"
-            },
-            {
-              "l": "📦 Bypass",
-              "c": ".menu bypass"
-            },
-            {
-              "l": "📦 Melolo",
-              "c": ".menu melolo"
-            },
-            {
-              "l": "📦 Nimegami",
-              "c": ".menu nimegami"
-            }
-          ],
-          "s": 0,
-          "ts": 1796515913568,
-          "exp": 1796541113568
-        },
-        {
-          "id": "mxb37535a4d244",
-          "u": "5964e5e8dbba",
-          "t": ".menu tools",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [],
-          "s": 0,
-          "ts": 1796515927169,
-          "exp": 1796541127169
-        },
-        {
-          "id": "mxb375cya1e4d8",
-          "u": "bot",
-          "t": "🧰 TOOLS · 53 perintah\nAlat bantu: OCR, QR, TTS, screenshot, dan banyak lagi.\n━━━━━━━━━━━━━━━━\n1. .am-send <email>\n    Mengirim Magic Link verifikasi Alight Motion ke alamat email\n2. .am-verify <email> | <magicLink>\n    Memverifikasi Magic Link Alight Motion yang dikirimkan ke email\n3. .bandingkan-hp <hp1> | <hp2>\n    Membandingkan spesifikasi dua smartphone secara berdampingan dari Car…\n4. .cek-nsfw 📷\n    Mendeteksi apakah sebuah gambar mengandung konten NSFW\n5. .cekhosting <domain>\n    Cek hosting sebuah domain: penyedia hosting, IP, ASN, reverse DNS, lo…\n6. .cekmail <email>\n    Cek inbox email sementara yang dibuat lewat endpoint tempmail\n7. .ceknomor-operator <number>\n    Cek operator seluler Indonesia dari nomor HP: operator, brand, prefix…\n8. .cekphising <url>\n    Mengecek apakah sebuah link aman atau mengandung phishing, malware, d…\n9. .cekresi <resi>\n    Cek status dan riwayat pengiriman paket dari nomor resi, kurir terdet…\n10. .cjstoesm\n    Convert kode CommonJS ke ESM (ES Modules)\n11. .convert <url> | <format>\n    Konversi file ke format lain, mendukung semua media (gambar, video, a…\n12. .create-email\n    Buat email sementara (Gmail) gratis, dan cek inbox-nya termasuk link…\n13. .createvid <prompt>\n    Membuat video dari teks (prompt) menggunakan AI\n14. .elevenlabs <text>\n    Ubah teks menjadi suara ElevenLabs dengan pilihan voice, hasilnya lin…\n15. .emailqu\n    Buat email sementara EmailQu (acak atau username sendiri) dan baca in…\n━━━━━━━━━━━━━━━━\nHalaman 1/4 · ketik .menu tools 2\nDetail perintah: .help <perintah>",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu tools 2"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
-          "s": 0,
-          "ts": 1796515927522,
-          "exp": 1796541127522
-        },
-        {
-          "id": "mxb37ceh9da556",
-          "u": "5964e5e8dbba",
-          "t": ".menu tools 2",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [],
-          "s": 0,
-          "ts": 1796515936649,
-          "exp": 1796541136649
-        },
-        {
-          "id": "mxb37coa22ac1b",
-          "u": "bot",
-          "t": "🧰 TOOLS · 53 perintah\nAlat bantu: OCR, QR, TTS, screenshot, dan banyak lagi.\n━━━━━━━━━━━━━━━━\n16. .esmtocjs\n    Convert kode ESM (ES Modules) ke CommonJS\n17. .fotomusik 📷 | <audio>\n    Mengubah foto + link audio menjadi video MP4 dengan musik (maksimal 5…\n18. .hdvid <url>\n    Memperjelas video buram / blur / rusak jadi HD ala video HP terbaru (…\n19. .hdvid2 <url>\n    Memperjelas video buram / blur jadi lebih tajam dengan AI Video Enhan…\n20. .html <code>\n    Enkripsi kode HTML jadi script pelindung, atau dekripsi kembali scrip…\n21. .img2vid 📷 | <prompt>\n    Mengubah gambar jadi video pendek dengan AI sesuai prompt gerakan\n22. .img2vid-v2 📷 | <prompt>\n    Mengubah gambar jadi video pendek dengan AI sesuai prompt gerakan (ve…\n23. .ocr 📷\n    Mengambil (scan) teks dari gambar png/jpg menggunakan OCR\n24. .proxy\n    Ambil 1 proxy gratis secara acak (http/https/socks4/socks5) lengkap d…\n25. .qrcode <text>\n    Membuat QR Code dari teks atau link, hasilnya langsung berupa gambar\n26. .qris-dinamis 📷 | <nominal>\n    Ubah gambar QRIS statis jadi QRIS dinamis dengan nominal sesuai keing…\n27. .rateweb <url>\n    Menilai kualitas website lewat PageSpeed Insights: skor performa, aks…\n28. .readqr 📷\n    Membaca isi QR Code dari gambar\n29. .recordweb <url>\n    Merekam tampilan website jadi video (scroll otomatis, mode gelap) ses…\n30. .reminivid <url>\n    Meningkatkan kualitas video 2x lebih tajam dan jernih ala Remini Vide…\n━━━━━━━━━━━━━━━━\nHalaman 2/4 · ketik .menu tools 3\nDetail perintah: .help <perintah>",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [
-            {
-              "l": "⬅️ Sebelumnya",
-              "c": ".menu tools 1"
-            },
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu tools 3"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
-          "s": 0,
-          "ts": 1796515937002,
-          "exp": 1796541137002
-        },
-        {
-          "id": "mxb37k2967cc01",
-          "u": "5964e5e8dbba",
-          "t": ".menu tools 3",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [],
-          "s": 0,
-          "ts": 1796515946577,
-          "exp": 1796541146577
-        },
-        {
-          "id": "mxb37kc17aef95",
-          "u": "bot",
-          "t": "🧰 TOOLS · 53 perintah\nAlat bantu: OCR, QR, TTS, screenshot, dan banyak lagi.\n━━━━━━━━━━━━━━━━\n31. .removebg 📷\n    Menghapus latar belakang (background) gambar secara otomatis\n32. .scan-ai-slopweb 📷\n    Periksa apakah sebuah gambar dibuat oleh AI atau bukan, lengkap denga…\n33. .shieldnet <url>\n    Pindai keamanan website lewat ShieldNet: skor, grade, kategori, kepat…\n34. .shortlink <url>\n    Buat short link Pic.surf, bisa sekali lihat\n35. .shortlink2 <url>\n    Pendekkan link\n36. .speed-web <url>\n    Tes kecepatan loading website lewat Pingdom: DNS, SSL, TTFB, waktu lo…\n37. .ssweb <url>\n    Screenshot website dalam 3 ukuran layar sekaligus: desktop, tablet, d…\n38. .subdo-finder <domain>\n    Cari daftar subdomain dari sebuah domain lewat beberapa sumber sekali…\n39. .swhd 📷\n    Menyiapkan gambar atau video supaya kualitasnya tidak pecah saat diun…\n40. .tempmail\n    Membuat alamat email sementara (@gmail.com) untuk terima kode verifik…\n41. .tiktok-checker <username>\n    Cek profil akun TikTok: info akun, statistik, status verified/private…\n42. .trackip <ip>\n    Melacak informasi alamat IP: negara, region, kota, koordinat, ISP, AS…\n43. .transkripsi <url>\n    Mengubah audio/voice note menjadi teks (bahasa Indonesia)\n44. .tts <text>\n    Ubah teks jadi suara (text to speech) dengan banyak pilihan karakter…\n45. .tts2 <text>\n    Ubah teks jadi suara (text to speech) gratis, tersedia 10 pilihan sua…\n━━━━━━━━━━━━━━━━\nHalaman 3/4 · ketik .menu tools 4\nDetail perintah: .help <perintah>",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [
-            {
-              "l": "⬅️ Sebelumnya",
-              "c": ".menu tools 2"
-            },
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu tools 4"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
-          "s": 0,
-          "ts": 1796515946929,
-          "exp": 1796541146929
-        },
-        {
-          "id": "mxb37pcj3d9ae4",
-          "u": "5964e5e8dbba",
-          "t": ".menu tools 4",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [],
-          "s": 0,
-          "ts": 1796515953427,
-          "exp": 1796541153427
-        },
-        {
-          "id": "mxb37pmb44c770",
-          "u": "bot",
-          "t": "🧰 TOOLS · 53 perintah\nAlat bantu: OCR, QR, TTS, screenshot, dan banyak lagi.\n━━━━━━━━━━━━━━━━\n46. .ttsdracin <text>\n    Ubah teks jadi suara bergaya dracin (drama China), hasilnya link audi…\n47. .txt2video <prompt>\n    Membuat video dari teks (prompt) menggunakan AI\n48. .vid2prompt <url>\n    Ubah sebuah video jadi prompt per adegan (scene) yang bisa dipakai un…\n49. .web2apk <url>\n    Mengubah website jadi aplikasi Android (APK)\n50. .web2apk-v1 <url> | <appName>\n    Mengubah website jadi aplikasi Android (APK) versi 1, bisa pakai icon…\n51. .web2prompt <url>\n    Ubah sebuah website menjadi prompt AI beserta design system-nya, supa…\n52. .webtozip <url>\n    Mengubah seluruh isi sebuah website menjadi file ZIP yang bisa diunduh\n53. .whatmusic <url>\n    Mendeteksi lagu menggunakan Shazam Recognition API dari link audio at…\n━━━━━━━━━━━━━━━━\nHalaman 4/4 · ketik .menu tools 4\nDetail perintah: .help <perintah>",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [
-            {
-              "l": "⬅️ Sebelumnya",
-              "c": ".menu tools 3"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
-          "s": 0,
-          "ts": 1796515953779,
-          "exp": 1796541153779
-        },
-        {
-          "id": "mxb388je64f45f",
-          "u": "5964e5e8dbba",
-          "t": ".webtozip https://dhany-fastest-otp-nu-05yn.bolt.host",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [],
-          "s": 0,
-          "ts": 1796515978298,
-          "exp": 1796541178298
-        },
-        {
-          "id": "mxb38dc4955aa2",
-          "u": "bot",
-          "t": "✅ .webtozip\n━━━━━━━━━━━━━━━━\n• Domain: dhany-fastest-otp-nu-05yn.bolt.host\n• File name: dhany-fastest-otp-nu-05yn.bolt.host.zip\n• Total files: 5\n• Download url: https://copier.saveweb2zip.com/api/downloadArchive/87fa3b1850cfd096eaf9c7ad47165337_1796515978962",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [],
-          "s": 0,
-          "ts": 1796515984516,
-          "exp": 1796541184516
-        }
-      ],
+      "msgs": [],
       "lastTs": 1796515984516,
       "timer": 0,
       "unread": {
@@ -14538,7 +14105,9 @@
       },
       "ts": 1796516056787,
       "exp": 1796602456787,
-      "v": [],
+      "v": [
+        "admin"
+      ],
       "lk": []
     }
   ],
