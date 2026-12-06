@@ -3861,28 +3861,6 @@
       "msgs": [
         {
           "bt": [],
-          "id": "mvuo4hjwda7f2a",
-          "u": "admin",
-          "t": "cek update terbaru udah bisa vc dan add sticker+ curi sticker dll lah",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1793346367964,
-          "exp": 0
-        },
-        {
-          "bt": [],
           "id": "mvuo5bz04fd95b",
           "u": "admin",
           "t": "https://apiii-xrina.my.id/chat#join=dbb300e7644173e4",
@@ -6658,9 +6636,31 @@
           "s": 0,
           "ts": 1796558499743,
           "exp": 0
+        },
+        {
+          "id": "mxbsjvqeceed79",
+          "u": "f0dc5660ab6c",
+          "t": "Endpoint nya",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1796558511974,
+          "exp": 0
         }
       ],
-      "lastTs": 1796558499743,
+      "lastTs": 1796558511974,
       "timer": 0,
       "unread": {}
     },
@@ -14738,7 +14738,7 @@
         "g": 0
       },
       "2026-12-06": {
-        "m": 18,
+        "m": 19,
         "c": 1,
         "u": 2,
         "g": 0
