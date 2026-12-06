@@ -72,9 +72,9 @@
         "last": 1794713103346
       },
       "5964e5e8dbba": {
-        "n": 11,
+        "n": 12,
         "first": 1794676140543,
-        "last": 1796515927521
+        "last": 1796515937001
       },
       "aa426ad23e01": {
         "n": 4,
@@ -143,7 +143,7 @@
       }
     },
     "stats": {
-      "total": 179,
+      "total": 180,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -157,10 +157,10 @@
         "2026-11-28": 5,
         "2026-11-29": 6,
         "2026-11-30": 7,
-        "2026-12-06": 2
+        "2026-12-06": 3
       },
       "cmds": {
-        "menu": 113,
+        "menu": 114,
         "help": 7,
         "gpt": 6,
         "fakedana": 4,
@@ -13415,12 +13415,69 @@
           "s": 0,
           "ts": 1796515927522,
           "exp": 1796541127522
+        },
+        {
+          "id": "mxb37ceh9da556",
+          "u": "5964e5e8dbba",
+          "t": ".menu tools 2",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1796515936649,
+          "exp": 1796541136649
+        },
+        {
+          "id": "mxb37coa22ac1b",
+          "u": "bot",
+          "t": "🧰 TOOLS · 53 perintah\nAlat bantu: OCR, QR, TTS, screenshot, dan banyak lagi.\n━━━━━━━━━━━━━━━━\n16. .esmtocjs\n    Convert kode ESM (ES Modules) ke CommonJS\n17. .fotomusik 📷 | <audio>\n    Mengubah foto + link audio menjadi video MP4 dengan musik (maksimal 5…\n18. .hdvid <url>\n    Memperjelas video buram / blur / rusak jadi HD ala video HP terbaru (…\n19. .hdvid2 <url>\n    Memperjelas video buram / blur jadi lebih tajam dengan AI Video Enhan…\n20. .html <code>\n    Enkripsi kode HTML jadi script pelindung, atau dekripsi kembali scrip…\n21. .img2vid 📷 | <prompt>\n    Mengubah gambar jadi video pendek dengan AI sesuai prompt gerakan\n22. .img2vid-v2 📷 | <prompt>\n    Mengubah gambar jadi video pendek dengan AI sesuai prompt gerakan (ve…\n23. .ocr 📷\n    Mengambil (scan) teks dari gambar png/jpg menggunakan OCR\n24. .proxy\n    Ambil 1 proxy gratis secara acak (http/https/socks4/socks5) lengkap d…\n25. .qrcode <text>\n    Membuat QR Code dari teks atau link, hasilnya langsung berupa gambar\n26. .qris-dinamis 📷 | <nominal>\n    Ubah gambar QRIS statis jadi QRIS dinamis dengan nominal sesuai keing…\n27. .rateweb <url>\n    Menilai kualitas website lewat PageSpeed Insights: skor performa, aks…\n28. .readqr 📷\n    Membaca isi QR Code dari gambar\n29. .recordweb <url>\n    Merekam tampilan website jadi video (scroll otomatis, mode gelap) ses…\n30. .reminivid <url>\n    Meningkatkan kualitas video 2x lebih tajam dan jernih ala Remini Vide…\n━━━━━━━━━━━━━━━━\nHalaman 2/4 · ketik .menu tools 3\nDetail perintah: .help <perintah>",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "⬅️ Sebelumnya",
+              "c": ".menu tools 1"
+            },
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu tools 3"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1796515937002,
+          "exp": 1796541137002
         }
       ],
-      "lastTs": 1796515927522,
+      "lastTs": 1796515937002,
       "timer": 0,
       "unread": {
-        "bot": 13
+        "bot": 14
       }
     },
     "d_33ce5a62b41f_bot": {
@@ -14850,7 +14907,7 @@
         "g": 0
       },
       "2026-12-06": {
-        "m": 5,
+        "m": 7,
         "c": 0,
         "u": 0,
         "g": 0
