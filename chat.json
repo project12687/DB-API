@@ -13607,9 +13607,9 @@
           "exp": 1796541178298
         },
         {
-          "id": "mxb388t665f5fc",
+          "id": "mxb38dc4955aa2",
           "u": "bot",
-          "t": "⏳ Memproses .webtozip…",
+          "t": "✅ .webtozip\n━━━━━━━━━━━━━━━━\n• Domain: dhany-fastest-otp-nu-05yn.bolt.host\n• File name: dhany-fastest-otp-nu-05yn.bolt.host.zip\n• Total files: 5\n• Download url: https://copier.saveweb2zip.com/api/downloadArchive/87fa3b1850cfd096eaf9c7ad47165337_1796515978962",
           "i": "",
           "v": "",
           "vd": "",
@@ -13625,11 +13625,11 @@
           "m": [],
           "bt": [],
           "s": 0,
-          "ts": 1796515978650,
-          "exp": 1796541178650
+          "ts": 1796515984516,
+          "exp": 1796541184516
         }
       ],
-      "lastTs": 1796515978650,
+      "lastTs": 1796515984516,
       "timer": 0,
       "unread": {
         "bot": 17,
@@ -15063,7 +15063,7 @@
         "g": 0
       },
       "2026-12-06": {
-        "m": 13,
+        "m": 14,
         "c": 0,
         "u": 0,
         "g": 0
