@@ -72,9 +72,9 @@
         "last": 1794713103346
       },
       "5964e5e8dbba": {
-        "n": 13,
+        "n": 14,
         "first": 1794676140543,
-        "last": 1796515946929
+        "last": 1796515953778
       },
       "aa426ad23e01": {
         "n": 4,
@@ -143,7 +143,7 @@
       }
     },
     "stats": {
-      "total": 181,
+      "total": 182,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -157,10 +157,10 @@
         "2026-11-28": 5,
         "2026-11-29": 6,
         "2026-11-30": 7,
-        "2026-12-06": 4
+        "2026-12-06": 5
       },
       "cmds": {
-        "menu": 115,
+        "menu": 116,
         "help": 7,
         "gpt": 6,
         "fakedana": 4,
@@ -13529,12 +13529,65 @@
           "s": 0,
           "ts": 1796515946929,
           "exp": 1796541146929
+        },
+        {
+          "id": "mxb37pcj3d9ae4",
+          "u": "5964e5e8dbba",
+          "t": ".menu tools 4",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1796515953427,
+          "exp": 1796541153427
+        },
+        {
+          "id": "mxb37pmb44c770",
+          "u": "bot",
+          "t": "🧰 TOOLS · 53 perintah\nAlat bantu: OCR, QR, TTS, screenshot, dan banyak lagi.\n━━━━━━━━━━━━━━━━\n46. .ttsdracin <text>\n    Ubah teks jadi suara bergaya dracin (drama China), hasilnya link audi…\n47. .txt2video <prompt>\n    Membuat video dari teks (prompt) menggunakan AI\n48. .vid2prompt <url>\n    Ubah sebuah video jadi prompt per adegan (scene) yang bisa dipakai un…\n49. .web2apk <url>\n    Mengubah website jadi aplikasi Android (APK)\n50. .web2apk-v1 <url> | <appName>\n    Mengubah website jadi aplikasi Android (APK) versi 1, bisa pakai icon…\n51. .web2prompt <url>\n    Ubah sebuah website menjadi prompt AI beserta design system-nya, supa…\n52. .webtozip <url>\n    Mengubah seluruh isi sebuah website menjadi file ZIP yang bisa diunduh\n53. .whatmusic <url>\n    Mendeteksi lagu menggunakan Shazam Recognition API dari link audio at…\n━━━━━━━━━━━━━━━━\nHalaman 4/4 · ketik .menu tools 4\nDetail perintah: .help <perintah>",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "⬅️ Sebelumnya",
+              "c": ".menu tools 3"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1796515953779,
+          "exp": 1796541153779
         }
       ],
-      "lastTs": 1796515946929,
+      "lastTs": 1796515953779,
       "timer": 0,
       "unread": {
-        "bot": 15
+        "bot": 16
       }
     },
     "d_33ce5a62b41f_bot": {
@@ -14964,7 +15017,7 @@
         "g": 0
       },
       "2026-12-06": {
-        "m": 9,
+        "m": 11,
         "c": 0,
         "u": 0,
         "g": 0
