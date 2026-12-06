@@ -72,9 +72,9 @@
         "last": 1794713103346
       },
       "5964e5e8dbba": {
-        "n": 9,
+        "n": 10,
         "first": 1794676140543,
-        "last": 1794676264051
+        "last": 1796515913568
       },
       "aa426ad23e01": {
         "n": 4,
@@ -143,7 +143,7 @@
       }
     },
     "stats": {
-      "total": 177,
+      "total": 178,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -156,10 +156,11 @@
         "2026-11-21": 7,
         "2026-11-28": 5,
         "2026-11-29": 6,
-        "2026-11-30": 7
+        "2026-11-30": 7,
+        "2026-12-06": 1
       },
       "cmds": {
-        "menu": 111,
+        "menu": 112,
         "help": 7,
         "gpt": 6,
         "fakedana": 4,
@@ -13232,12 +13233,142 @@
           "s": 0,
           "ts": 1796515909928,
           "exp": 1796541109928
+        },
+        {
+          "id": "mxb36ub2483172",
+          "u": "5964e5e8dbba",
+          "t": ".menu",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1796515913198,
+          "exp": 1796541113198
+        },
+        {
+          "id": "mxb36ulc8948cc",
+          "u": "bot",
+          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, Dhanyy! 👋\n│ 450 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 48  ➜  .menu ai\n🎨 AI Image · 51  ➜  .menu aiimage\n📺 Animein · 8  ➜  .menu animein\n🐉 Donghive · 3  ➜  .menu donghive\n🖼️ Canvas · 62  ➜  .menu canvas\n📥 Downloader · 37  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 19  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 28  ➜  .menu search\n🕵️ Stalker · 16  ➜  .menu stalker\n🧰 Tools · 53  ➜  .menu tools\n☁️ Uploader · 15  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 9  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "🤖 AI Chat",
+              "c": ".menu ai"
+            },
+            {
+              "l": "🎨 AI Image",
+              "c": ".menu aiimage"
+            },
+            {
+              "l": "📺 Animein",
+              "c": ".menu animein"
+            },
+            {
+              "l": "🐉 Donghive",
+              "c": ".menu donghive"
+            },
+            {
+              "l": "🖼️ Canvas",
+              "c": ".menu canvas"
+            },
+            {
+              "l": "📥 Downloader",
+              "c": ".menu download"
+            },
+            {
+              "l": "🎲 Fun",
+              "c": ".menu fun"
+            },
+            {
+              "l": "🎮 Game",
+              "c": ".menu game"
+            },
+            {
+              "l": "📰 Info",
+              "c": ".menu info"
+            },
+            {
+              "l": "📖 Komik",
+              "c": ".menu komik"
+            },
+            {
+              "l": "📗 Komiku",
+              "c": ".menu komiku"
+            },
+            {
+              "l": "🛠️ Maker",
+              "c": ".menu maker"
+            },
+            {
+              "l": "🔎 Search",
+              "c": ".menu search"
+            },
+            {
+              "l": "🕵️ Stalker",
+              "c": ".menu stalker"
+            },
+            {
+              "l": "🧰 Tools",
+              "c": ".menu tools"
+            },
+            {
+              "l": "☁️ Uploader",
+              "c": ".menu upload"
+            },
+            {
+              "l": "📦 Anichi",
+              "c": ".menu anichi"
+            },
+            {
+              "l": "📦 Animepahe",
+              "c": ".menu animepahe"
+            },
+            {
+              "l": "📦 Bypass",
+              "c": ".menu bypass"
+            },
+            {
+              "l": "📦 Melolo",
+              "c": ".menu melolo"
+            },
+            {
+              "l": "📦 Nimegami",
+              "c": ".menu nimegami"
+            }
+          ],
+          "s": 0,
+          "ts": 1796515913568,
+          "exp": 1796541113568
         }
       ],
-      "lastTs": 1796515909928,
+      "lastTs": 1796515913568,
       "timer": 0,
       "unread": {
-        "bot": 11
+        "bot": 12,
+        "5964e5e8dbba": 1
       }
     },
     "d_33ce5a62b41f_bot": {
@@ -14667,7 +14798,7 @@
         "g": 0
       },
       "2026-12-06": {
-        "m": 1,
+        "m": 3,
         "c": 0,
         "u": 0,
         "g": 0
