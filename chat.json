@@ -72,9 +72,9 @@
         "last": 1794713103346
       },
       "5964e5e8dbba": {
-        "n": 12,
+        "n": 13,
         "first": 1794676140543,
-        "last": 1796515937001
+        "last": 1796515946929
       },
       "aa426ad23e01": {
         "n": 4,
@@ -143,7 +143,7 @@
       }
     },
     "stats": {
-      "total": 180,
+      "total": 181,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -157,10 +157,10 @@
         "2026-11-28": 5,
         "2026-11-29": 6,
         "2026-11-30": 7,
-        "2026-12-06": 3
+        "2026-12-06": 4
       },
       "cmds": {
-        "menu": 114,
+        "menu": 115,
         "help": 7,
         "gpt": 6,
         "fakedana": 4,
@@ -13472,12 +13472,69 @@
           "s": 0,
           "ts": 1796515937002,
           "exp": 1796541137002
+        },
+        {
+          "id": "mxb37k2967cc01",
+          "u": "5964e5e8dbba",
+          "t": ".menu tools 3",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1796515946577,
+          "exp": 1796541146577
+        },
+        {
+          "id": "mxb37kc17aef95",
+          "u": "bot",
+          "t": "🧰 TOOLS · 53 perintah\nAlat bantu: OCR, QR, TTS, screenshot, dan banyak lagi.\n━━━━━━━━━━━━━━━━\n31. .removebg 📷\n    Menghapus latar belakang (background) gambar secara otomatis\n32. .scan-ai-slopweb 📷\n    Periksa apakah sebuah gambar dibuat oleh AI atau bukan, lengkap denga…\n33. .shieldnet <url>\n    Pindai keamanan website lewat ShieldNet: skor, grade, kategori, kepat…\n34. .shortlink <url>\n    Buat short link Pic.surf, bisa sekali lihat\n35. .shortlink2 <url>\n    Pendekkan link\n36. .speed-web <url>\n    Tes kecepatan loading website lewat Pingdom: DNS, SSL, TTFB, waktu lo…\n37. .ssweb <url>\n    Screenshot website dalam 3 ukuran layar sekaligus: desktop, tablet, d…\n38. .subdo-finder <domain>\n    Cari daftar subdomain dari sebuah domain lewat beberapa sumber sekali…\n39. .swhd 📷\n    Menyiapkan gambar atau video supaya kualitasnya tidak pecah saat diun…\n40. .tempmail\n    Membuat alamat email sementara (@gmail.com) untuk terima kode verifik…\n41. .tiktok-checker <username>\n    Cek profil akun TikTok: info akun, statistik, status verified/private…\n42. .trackip <ip>\n    Melacak informasi alamat IP: negara, region, kota, koordinat, ISP, AS…\n43. .transkripsi <url>\n    Mengubah audio/voice note menjadi teks (bahasa Indonesia)\n44. .tts <text>\n    Ubah teks jadi suara (text to speech) dengan banyak pilihan karakter…\n45. .tts2 <text>\n    Ubah teks jadi suara (text to speech) gratis, tersedia 10 pilihan sua…\n━━━━━━━━━━━━━━━━\nHalaman 3/4 · ketik .menu tools 4\nDetail perintah: .help <perintah>",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "⬅️ Sebelumnya",
+              "c": ".menu tools 2"
+            },
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu tools 4"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1796515946929,
+          "exp": 1796541146929
         }
       ],
-      "lastTs": 1796515937002,
+      "lastTs": 1796515946929,
       "timer": 0,
       "unread": {
-        "bot": 14
+        "bot": 15
       }
     },
     "d_33ce5a62b41f_bot": {
@@ -14907,7 +14964,7 @@
         "g": 0
       },
       "2026-12-06": {
-        "m": 7,
+        "m": 9,
         "c": 0,
         "u": 0,
         "g": 0
