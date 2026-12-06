@@ -3809,6 +3809,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "71beee6f2174": {
+      "key": "fathulgyz@gmail.com",
+      "username": "kaze",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1796548851832,
+      "updatedAt": 1796548851832,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -14689,7 +14710,7 @@
       "2026-12-06": {
         "m": 15,
         "c": 0,
-        "u": 0,
+        "u": 1,
         "g": 0
       }
     }
