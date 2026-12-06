@@ -3861,28 +3861,6 @@
       "msgs": [
         {
           "bt": [],
-          "id": "mvul34q2f775bc",
-          "u": "0c29c77e3a97",
-          "t": "Nice minnn",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1793341265834,
-          "exp": 0
-        },
-        {
-          "bt": [],
           "id": "mvuo4hjwda7f2a",
           "u": "admin",
           "t": "cek update terbaru udah bisa vc dan add sticker+ curi sticker dll lah",
@@ -6658,9 +6636,31 @@
           "s": 0,
           "ts": 1796549051954,
           "exp": 0
+        },
+        {
+          "id": "mxbsjman9a1b08",
+          "u": "f0dc5660ab6c",
+          "t": "Download UC ada ngk",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1796558499743,
+          "exp": 0
         }
       ],
-      "lastTs": 1796549051954,
+      "lastTs": 1796558499743,
       "timer": 0,
       "unread": {}
     },
@@ -14738,7 +14738,7 @@
         "g": 0
       },
       "2026-12-06": {
-        "m": 17,
+        "m": 18,
         "c": 1,
         "u": 2,
         "g": 0
