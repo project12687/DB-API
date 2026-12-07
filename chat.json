@@ -12585,57 +12585,7 @@
         "0c29c77e3a97",
         "bot"
       ],
-      "msgs": [
-        {
-          "bt": [],
-          "id": "mxckw1pb3a70a0",
-          "u": "0c29c77e3a97",
-          "t": ".menu upload",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1796606108831,
-          "exp": 1796631308831
-        },
-        {
-          "bt": [
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
-          "id": "mxckw1z3463077",
-          "u": "bot",
-          "t": "☁️ UPLOADER · 15 perintah\nUpload file ke hosting dan dapatkan link.\n━━━━━━━━━━━━━━━━\n1. .aceimg 📷\n    Upload gambar ke AceImg lalu dapat link langsung\n2. .aisense 📷\n    Upload file ke AISense lalu dapat link langsung\n3. .deploy 📷\n    Upload file lalu dapat link permanen yang siap dibagikan menggunakan…\n4. .fileditch 📷\n    Upload file ke FileDitch lalu dapat link langsung\n5. .kappa 📷\n    Upload file ke kappa.lol, link permanen\n6. .nekohime 📷\n    Upload file ke cdn.nekohime.site lalu dapat link langsung\n7. .picsurf 📷\n    Upload gambar ke pic.surf lalu dapat link langsung\n8. .poners 📷\n    Upload gambar, video, audio, pdf, zip dan file lain ke pone.rs lalu d…\n9. .quax 📷\n    Upload file ke qu.ax, link permanen\n10. .tmpfiles 📷\n    Upload file ke tmpfiles.org, hasilnya link download langsung\n11. .top4top 📷\n    Upload file ke Top4top lalu dapat link langsung permanen\n12. .uguu 📷\n    Upload file ke Uguu lalu dapat link langsung\n13. .upload-text <text>\n    Upload teks atau kode ke server lalu dapat link langsung (raw) yang b…\n14. .uploadee 📷\n    Upload gambar atau file ke Upload.ee lalu dapat link langsung permane…\n15. .videy 📷\n    Upload video ke Videy lalu dapat link langsung\n━━━━━━━━━━━━━━━━\nHalaman 1/1\nDetail perintah: .help <perintah>",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1796606109183,
-          "exp": 1796631309183
-        }
-      ],
+      "msgs": [],
       "lastTs": 1796606109183,
       "timer": 0,
       "unread": {
