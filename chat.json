@@ -26,15 +26,15 @@
     },
     "blocked": {},
     "users": {
-      "5964e5e8dbba": {
-        "n": 15,
-        "first": 1794676140543,
-        "last": 1796515978650
-      },
       "0c29c77e3a97": {
         "n": 54,
         "first": 1794435299530,
         "last": 1796606109183
+      },
+      "5964e5e8dbba": {
+        "n": 15,
+        "first": 1794676140543,
+        "last": 1796515978650
       },
       "9de141b0df32": {
         "n": 2,
@@ -6644,6 +6644,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxckwz5uc62310",
           "u": "0c29c77e3a97",
           "t": "Pagi",
@@ -6660,7 +6661,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796606152194,
           "exp": 0
@@ -12587,174 +12587,7 @@
       ],
       "msgs": [
         {
-          "id": "mxckv95t102b25",
-          "u": "bot",
-          "t": "Halo, jamalkem.cn! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 445 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [
-            {
-              "l": "📋 Menu",
-              "c": ".menu"
-            },
-            {
-              "l": "🎨 AI Image",
-              "c": ".menu aiimage"
-            },
-            {
-              "l": "🤖 AI Chat",
-              "c": ".menu ai"
-            },
-            {
-              "l": "📥 Downloader",
-              "c": ".menu download"
-            }
-          ],
-          "s": 0,
-          "ts": 1796606071841,
-          "exp": 1796631271841
-        },
-        {
-          "id": "mxckvaif440104",
-          "u": "0c29c77e3a97",
-          "t": ".menu",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [],
-          "s": 0,
-          "ts": 1796606073591,
-          "exp": 1796631273591
-        },
-        {
-          "id": "mxckvasaecd78e",
-          "u": "bot",
-          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, jamalkem.cn! 👋\n│ 445 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 47  ➜  .menu ai\n🎨 AI Image · 51  ➜  .menu aiimage\n📺 Animein · 8  ➜  .menu animein\n🐉 Donghive · 3  ➜  .menu donghive\n🖼️ Canvas · 62  ➜  .menu canvas\n📥 Downloader · 37  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 16  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 28  ➜  .menu search\n🕵️ Stalker · 15  ➜  .menu stalker\n🧰 Tools · 53  ➜  .menu tools\n☁️ Uploader · 15  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 9  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [
-            {
-              "l": "🤖 AI Chat",
-              "c": ".menu ai"
-            },
-            {
-              "l": "🎨 AI Image",
-              "c": ".menu aiimage"
-            },
-            {
-              "l": "📺 Animein",
-              "c": ".menu animein"
-            },
-            {
-              "l": "🐉 Donghive",
-              "c": ".menu donghive"
-            },
-            {
-              "l": "🖼️ Canvas",
-              "c": ".menu canvas"
-            },
-            {
-              "l": "📥 Downloader",
-              "c": ".menu download"
-            },
-            {
-              "l": "🎲 Fun",
-              "c": ".menu fun"
-            },
-            {
-              "l": "🎮 Game",
-              "c": ".menu game"
-            },
-            {
-              "l": "📰 Info",
-              "c": ".menu info"
-            },
-            {
-              "l": "📖 Komik",
-              "c": ".menu komik"
-            },
-            {
-              "l": "📗 Komiku",
-              "c": ".menu komiku"
-            },
-            {
-              "l": "🛠️ Maker",
-              "c": ".menu maker"
-            },
-            {
-              "l": "🔎 Search",
-              "c": ".menu search"
-            },
-            {
-              "l": "🕵️ Stalker",
-              "c": ".menu stalker"
-            },
-            {
-              "l": "🧰 Tools",
-              "c": ".menu tools"
-            },
-            {
-              "l": "☁️ Uploader",
-              "c": ".menu upload"
-            },
-            {
-              "l": "📦 Anichi",
-              "c": ".menu anichi"
-            },
-            {
-              "l": "📦 Animepahe",
-              "c": ".menu animepahe"
-            },
-            {
-              "l": "📦 Bypass",
-              "c": ".menu bypass"
-            },
-            {
-              "l": "📦 Melolo",
-              "c": ".menu melolo"
-            },
-            {
-              "l": "📦 Nimegami",
-              "c": ".menu nimegami"
-            }
-          ],
-          "s": 0,
-          "ts": 1796606073946,
-          "exp": 1796631273946
-        },
-        {
           "id": "mxckvgfreeef5f",
           "u": "0c29c77e3a97",
           "t": ".menu bypass",
@@ -12771,12 +12604,17 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796606081271,
           "exp": 1796631281271
         },
         {
+          "bt": [
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "mxckvgpi829ac7",
           "u": "bot",
           "t": "📦 BYPASS · 9 perintah\n━━━━━━━━━━━━━━━━\n1. .adlinksumo <url>\n    Bypass shortlink AdlinkSumo untuk mendapatkan link tujuan akhirnya\n2. .bypass <url>\n    Bypass shortlink dan ambil link tujuan aslinya\n3. .bypass-sfl <url>\n    Bypass link shortener SFL (sfl.gl) dan ambil link tujuan aslinya\n4. .bypass-sub4 <url>\n    Bypass link Sub4Unlock dan ambil link tujuan aslinya beserta daftar a…\n5. .bypassv2 <url>\n    Melewati (bypass) link shortener dan mengambil link tujuan aslinya (v…\n6. .bypassv3 <url>\n    Bypass shortlink Sub2Unlock, VPLink, dan Bicolink menjadi link tujuan…\n7. .bypassv4 <url>\n    Bypass skip link (sfl, ouo, linkvertise, adfly, dan lainnya) untuk me…\n8. .move2link <url>\n    Bypass shortlink Move2Link untuk mendapatkan link tujuan akhirnya\n9. .sub2unlock <url>\n    Bypass link sub2unlock dan langsung dapat link tujuan aslinya\n━━━━━━━━━━━━━━━━\nHalaman 1/1\nDetail perintah: .help <perintah>",
@@ -12793,17 +12631,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1796606081622,
           "exp": 1796631281622
         },
         {
+          "bt": [],
           "id": "mxckw1pb3a70a0",
           "u": "0c29c77e3a97",
           "t": ".menu upload",
@@ -12820,12 +12653,17 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796606108831,
           "exp": 1796631308831
         },
         {
+          "bt": [
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "mxckw1z3463077",
           "u": "bot",
           "t": "☁️ UPLOADER · 15 perintah\nUpload file ke hosting dan dapatkan link.\n━━━━━━━━━━━━━━━━\n1. .aceimg 📷\n    Upload gambar ke AceImg lalu dapat link langsung\n2. .aisense 📷\n    Upload file ke AISense lalu dapat link langsung\n3. .deploy 📷\n    Upload file lalu dapat link permanen yang siap dibagikan menggunakan…\n4. .fileditch 📷\n    Upload file ke FileDitch lalu dapat link langsung\n5. .kappa 📷\n    Upload file ke kappa.lol, link permanen\n6. .nekohime 📷\n    Upload file ke cdn.nekohime.site lalu dapat link langsung\n7. .picsurf 📷\n    Upload gambar ke pic.surf lalu dapat link langsung\n8. .poners 📷\n    Upload gambar, video, audio, pdf, zip dan file lain ke pone.rs lalu d…\n9. .quax 📷\n    Upload file ke qu.ax, link permanen\n10. .tmpfiles 📷\n    Upload file ke tmpfiles.org, hasilnya link download langsung\n11. .top4top 📷\n    Upload file ke Top4top lalu dapat link langsung permanen\n12. .uguu 📷\n    Upload file ke Uguu lalu dapat link langsung\n13. .upload-text <text>\n    Upload teks atau kode ke server lalu dapat link langsung (raw) yang b…\n14. .uploadee 📷\n    Upload gambar atau file ke Upload.ee lalu dapat link langsung permane…\n15. .videy 📷\n    Upload video ke Videy lalu dapat link langsung\n━━━━━━━━━━━━━━━━\nHalaman 1/1\nDetail perintah: .help <perintah>",
@@ -12842,12 +12680,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1796606109183,
           "exp": 1796631309183
