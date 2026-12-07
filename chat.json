@@ -32,9 +32,9 @@
         "last": 1796515978650
       },
       "0c29c77e3a97": {
-        "n": 52,
+        "n": 53,
         "first": 1794435299530,
-        "last": 1796606073945
+        "last": 1796606081621
       },
       "9de141b0df32": {
         "n": 2,
@@ -143,7 +143,7 @@
       }
     },
     "stats": {
-      "total": 184,
+      "total": 185,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -158,10 +158,10 @@
         "2026-11-29": 6,
         "2026-11-30": 7,
         "2026-12-06": 6,
-        "2026-12-07": 1
+        "2026-12-07": 2
       },
       "cmds": {
-        "menu": 117,
+        "menu": 118,
         "help": 7,
         "gpt": 6,
         "fakedana": 4,
@@ -12753,12 +12753,61 @@
           "s": 0,
           "ts": 1796606073946,
           "exp": 1796631273946
+        },
+        {
+          "id": "mxckvgfreeef5f",
+          "u": "0c29c77e3a97",
+          "t": ".menu bypass",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1796606081271,
+          "exp": 1796631281271
+        },
+        {
+          "id": "mxckvgpi829ac7",
+          "u": "bot",
+          "t": "📦 BYPASS · 9 perintah\n━━━━━━━━━━━━━━━━\n1. .adlinksumo <url>\n    Bypass shortlink AdlinkSumo untuk mendapatkan link tujuan akhirnya\n2. .bypass <url>\n    Bypass shortlink dan ambil link tujuan aslinya\n3. .bypass-sfl <url>\n    Bypass link shortener SFL (sfl.gl) dan ambil link tujuan aslinya\n4. .bypass-sub4 <url>\n    Bypass link Sub4Unlock dan ambil link tujuan aslinya beserta daftar a…\n5. .bypassv2 <url>\n    Melewati (bypass) link shortener dan mengambil link tujuan aslinya (v…\n6. .bypassv3 <url>\n    Bypass shortlink Sub2Unlock, VPLink, dan Bicolink menjadi link tujuan…\n7. .bypassv4 <url>\n    Bypass skip link (sfl, ouo, linkvertise, adfly, dan lainnya) untuk me…\n8. .move2link <url>\n    Bypass shortlink Move2Link untuk mendapatkan link tujuan akhirnya\n9. .sub2unlock <url>\n    Bypass link sub2unlock dan langsung dapat link tujuan aslinya\n━━━━━━━━━━━━━━━━\nHalaman 1/1\nDetail perintah: .help <perintah>",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1796606081622,
+          "exp": 1796631281622
         }
       ],
-      "lastTs": 1796606073946,
+      "lastTs": 1796606081622,
       "timer": 0,
       "unread": {
-        "bot": 16
+        "bot": 17
       }
     },
     "d_244002240741_admin": {
@@ -14882,7 +14931,7 @@
         "g": 0
       },
       "2026-12-07": {
-        "m": 3,
+        "m": 5,
         "c": 0,
         "u": 0,
         "g": 0
