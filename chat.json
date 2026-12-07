@@ -12588,55 +12588,6 @@
       "msgs": [
         {
           "bt": [],
-          "id": "mxckvgfreeef5f",
-          "u": "0c29c77e3a97",
-          "t": ".menu bypass",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1796606081271,
-          "exp": 1796631281271
-        },
-        {
-          "bt": [
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
-          "id": "mxckvgpi829ac7",
-          "u": "bot",
-          "t": "📦 BYPASS · 9 perintah\n━━━━━━━━━━━━━━━━\n1. .adlinksumo <url>\n    Bypass shortlink AdlinkSumo untuk mendapatkan link tujuan akhirnya\n2. .bypass <url>\n    Bypass shortlink dan ambil link tujuan aslinya\n3. .bypass-sfl <url>\n    Bypass link shortener SFL (sfl.gl) dan ambil link tujuan aslinya\n4. .bypass-sub4 <url>\n    Bypass link Sub4Unlock dan ambil link tujuan aslinya beserta daftar a…\n5. .bypassv2 <url>\n    Melewati (bypass) link shortener dan mengambil link tujuan aslinya (v…\n6. .bypassv3 <url>\n    Bypass shortlink Sub2Unlock, VPLink, dan Bicolink menjadi link tujuan…\n7. .bypassv4 <url>\n    Bypass skip link (sfl, ouo, linkvertise, adfly, dan lainnya) untuk me…\n8. .move2link <url>\n    Bypass shortlink Move2Link untuk mendapatkan link tujuan akhirnya\n9. .sub2unlock <url>\n    Bypass link sub2unlock dan langsung dapat link tujuan aslinya\n━━━━━━━━━━━━━━━━\nHalaman 1/1\nDetail perintah: .help <perintah>",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1796606081622,
-          "exp": 1796631281622
-        },
-        {
-          "bt": [],
           "id": "mxckw1pb3a70a0",
           "u": "0c29c77e3a97",
           "t": ".menu upload",
