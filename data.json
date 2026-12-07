@@ -4694,9 +4694,9 @@
       "regIp": "103.248.8.59",
       "createdAt": "2026-11-16T18:15:03.383Z",
       "lastLogin": "2026-11-16T18:17:35.325Z",
-      "banned": false,
-      "bannedAt": null,
-      "bannedReason": "",
+      "banned": true,
+      "bannedAt": "2026-12-07T14:50:08.194Z",
+      "bannedReason": "IP 103.248.8.59 dipakai untuk mendaftar akun baru",
       "extra": 0,
       "window": {
         "start": 0,
@@ -6209,6 +6209,23 @@
       "banned": false,
       "bannedAt": null,
       "bannedReason": "",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
+    },
+    "anonymousanonim983@gmail.com": {
+      "name": "anonim anonymous",
+      "email": "anonymousanonim983@gmail.com",
+      "pass": "s1$ebaddeaf06975e55f59e6f2de63ec183$e4de58388c01a4529d657ac8c2ac8783fe99e1224f684be5ade3cf3a484c1279",
+      "apikey": "rin_6f1ce990646b1b2be0",
+      "cap": "free",
+      "ip": "103.248.8.59",
+      "regIp": "103.248.8.59",
+      "createdAt": "2026-12-07T14:50:08.194Z",
+      "lastLogin": "2026-12-07T14:50:08.194Z",
       "extra": 0,
       "window": {
         "start": 0,
