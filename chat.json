@@ -6528,6 +6528,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxbmt4wh9bf3ad",
           "u": "71beee6f2174",
           "t": "hai",
@@ -6544,12 +6545,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796548866065,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxbmx4c22c9800",
           "u": "admin",
           "t": "iya",
@@ -6566,12 +6567,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796549051954,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxbsjman9a1b08",
           "u": "f0dc5660ab6c",
           "t": "Download UC ada ngk",
@@ -6588,12 +6589,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796558499743,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxbsjvqeceed79",
           "u": "f0dc5660ab6c",
           "t": "Endpoint nya",
@@ -6610,12 +6611,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796558511974,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxbt7fq938cec1",
           "u": "admin",
           "t": "ada",
@@ -6637,12 +6638,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796559610977,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxbt7kpq9f1131",
           "u": "admin",
           "t": "hayo vidio apa",
@@ -6659,7 +6660,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1796559617438,
           "exp": 0
@@ -14127,45 +14127,8 @@
       "at": 1793078710015
     }
   },
-  "status": [
-    {
-      "id": "mxb39x3nd6fdf8",
-      "u": "5964e5e8dbba",
-      "t": "",
-      "i": "b1b2118094ccd1a986bd.png",
-      "vd": "",
-      "c": "dhanyy-chat.vercel.app tes doang",
-      "bg": 0,
-      "ed": {
-        "s": 0,
-        "e": 0,
-        "rot": 0,
-        "cr": {
-          "x": 0,
-          "y": 0,
-          "w": 1,
-          "h": 1
-        },
-        "f": "none",
-        "b": 0,
-        "tx": []
-      },
-      "ts": 1796516056787,
-      "exp": 1796602456787,
-      "v": [
-        "admin",
-        "71beee6f2174"
-      ],
-      "lk": []
-    }
-  ],
-  "statusImgs": {
-    "b1b2118094ccd1a986bd.png": {
-      "u": "5964e5e8dbba",
-      "ts": 1796516056387,
-      "used": true
-    }
-  },
+  "status": [],
+  "statusImgs": {},
   "stickers": {
     "admin": [
       {
