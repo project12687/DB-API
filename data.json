@@ -531,7 +531,7 @@
       "pass": "s1$8ceb488b887fff07dc42f6aefde7314f$9e5f38a69a2e28c3f86ce5146553c408ae796b367b885f230be3c048752bcdab",
       "apikey": "malkistmanusiaharimau",
       "cap": "vip",
-      "vipUntil": "2026-12-04T02:55:43.597Z",
+      "vipUntil": null,
       "ip": "103.231.236.93",
       "regIp": "103.231.236.93",
       "createdAt": "2026-10-12T07:09:17.264Z",
