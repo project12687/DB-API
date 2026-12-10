@@ -1,0 +1,26 @@
+{
+  "rch": {
+    "success": 1,
+    "failed": 0,
+    "totalMs": 830
+  },
+  "vote": {
+    "success": 0,
+    "failed": 0,
+    "totalMs": 0
+  },
+  "history": [
+    {
+      "id": "6d4ecd",
+      "type": "rch",
+      "status": "success",
+      "ms": 830,
+      "link": "https://whatsapp.com/channel/0029VbAYjQgKrWQulDTYcg2K/2139",
+      "arg": "👍",
+      "note": "Berhasil diproses WhatsApp.",
+      "source": "api",
+      "at": "2026-12-10T23:51:31.610Z"
+    }
+  ],
+  "updatedAt": "2026-12-10T23:51:31.610Z"
+}
