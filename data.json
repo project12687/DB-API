@@ -6404,6 +6404,23 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "shirazgibran@gmail.com": {
+      "name": "Shiraz Gibran",
+      "email": "shirazgibran@gmail.com",
+      "pass": "s1$f89173988d4b39b2b8d68b7ceca703b1$4be315ca5cb4a7787d93bfb0868c45ee559171eafc77963822cf33a88c71b244",
+      "apikey": "rin_fc9c22b7b68ebeec86",
+      "cap": "free",
+      "ip": "182.8.179.67",
+      "regIp": "182.8.179.67",
+      "createdAt": "2026-12-10T14:39:39.313Z",
+      "lastLogin": "2026-12-10T14:39:39.313Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
