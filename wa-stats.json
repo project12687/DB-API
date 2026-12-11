@@ -5,11 +5,22 @@
     "totalMs": 7311
   },
   "vote": {
-    "success": 6,
+    "success": 7,
     "failed": 1,
-    "totalMs": 42810
+    "totalMs": 42936
   },
   "history": [
+    {
+      "id": "b577dd",
+      "type": "vote",
+      "status": "success",
+      "ms": 126,
+      "link": "https://whatsapp.com/channel/0029Vb8lxxC7j6g0deTDfT0L/183",
+      "arg": "a (server 2)",
+      "note": "Berhasil diproses WhatsApp.",
+      "source": "api",
+      "at": "2026-12-11T22:41:32.498Z"
+    },
     {
       "id": "289db4",
       "type": "vote",
@@ -242,5 +253,5 @@
       "at": "2026-12-10T23:51:31.610Z"
     }
   ],
-  "updatedAt": "2026-12-11T22:41:32.376Z"
+  "updatedAt": "2026-12-11T22:41:32.498Z"
 }
