@@ -542,7 +542,7 @@
       "extra": 0,
       "window": {
         "start": 1796900740877,
-        "hits": 5,
+        "hits": 6,
         "reacts": 0
       }
     },
@@ -6432,10 +6432,14 @@
       "pass": "s1$b375cc5f63309a19c51facc42bbf5b8d$85d8b31a0944ab4e58eeac6b3d7ffafad5e5376a9ade2a1aa29ae59e476aedfd",
       "apikey": "rin_c89f115947493e3026",
       "cap": "free",
+      "vipUntil": null,
       "ip": "197.57.118.108",
       "regIp": "197.57.118.108",
       "createdAt": "2026-12-11T00:03:13.256Z",
       "lastLogin": "2026-12-11T00:03:13.256Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
         "start": 0,
