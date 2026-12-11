@@ -6,10 +6,21 @@
   },
   "vote": {
     "success": 5,
-    "failed": 0,
-    "totalMs": 2114
+    "failed": 1,
+    "totalMs": 42421
   },
   "history": [
+    {
+      "id": "bed1b6",
+      "type": "vote",
+      "status": "failed",
+      "ms": 40307,
+      "link": "https://whatsapp.com/channel/0029VbA7CFzK5cDM3PdJqi12/116",
+      "arg": "b",
+      "note": "Tidak ada balasan dari WhatsApp dalam 40 detik.",
+      "source": "api",
+      "at": "2026-12-11T11:14:57.011Z"
+    },
     {
       "id": "3f6917",
       "type": "vote",
@@ -132,5 +143,5 @@
       "at": "2026-12-10T23:51:31.610Z"
     }
   ],
-  "updatedAt": "2026-12-11T07:21:42.216Z"
+  "updatedAt": "2026-12-11T11:14:57.011Z"
 }
