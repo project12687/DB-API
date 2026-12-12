@@ -6635,6 +6635,23 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "alipanjay888@gmail.com": {
+      "name": "alip anjay",
+      "email": "alipanjay888@gmail.com",
+      "pass": "s1$996e2bfdaff97bd985764d98a09fda23$8e040ec0cb4b0ceaf39011e5854472bd510aa5e9b11d32fb9e605457bb115dc2",
+      "apikey": "rin_fe55561cbfd24ade38",
+      "cap": "free",
+      "ip": "160.187.196.66",
+      "regIp": "160.187.196.66",
+      "createdAt": "2026-12-12T12:43:01.363Z",
+      "lastLogin": "2026-12-12T12:43:01.363Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
