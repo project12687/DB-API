@@ -6,10 +6,21 @@
   },
   "vote": {
     "success": 13,
-    "failed": 8,
+    "failed": 9,
     "totalMs": 44316
   },
   "history": [
+    {
+      "id": "0a1826",
+      "type": "vote",
+      "status": "failed",
+      "ms": 0,
+      "link": "https://whatsapp.com/channel/0029VbA6HM92kNFn6MUjpi2K/250",
+      "arg": "b (server 2)",
+      "note": "WhatsApp bot belum terhubung. Admin perlu pairing lewat bot Telegram.",
+      "source": "api",
+      "at": "2026-12-14T01:35:32.111Z"
+    },
     {
       "id": "0b9690",
       "type": "vote",
@@ -968,5 +979,5 @@
       "at": "2026-12-10T23:51:31.610Z"
     }
   ],
-  "updatedAt": "2026-12-14T01:35:32.108Z"
+  "updatedAt": "2026-12-14T01:35:32.111Z"
 }
