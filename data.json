@@ -3978,8 +3978,8 @@
       "extra": 0,
       "window": {
         "start": 1797236844718,
-        "hits": 2,
-        "reacts": 0
+        "hits": 3,
+        "reacts": 1
       }
     },
     "muhamaddani8768@gmail.com": {
@@ -7091,10 +7091,14 @@
       "passEnc": "v1.4ncvmiP8JLLr4-0l.xjR-1jUb41l6XegF50CXdg.VCeWjvY2nMIKEmw-",
       "apikey": "rin_23710e59d3bcfda815",
       "cap": "free",
+      "vipUntil": null,
       "ip": "2402:8780:1031:6697:2c60:7bb6:1a9e:3d28",
       "regIp": "2402:8780:1031:6697:2c60:7bb6:1a9e:3d28",
       "createdAt": "2026-12-14T08:35:23.747Z",
       "lastLogin": "2026-12-14T08:35:23.747Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
         "start": 0,
