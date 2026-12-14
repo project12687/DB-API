@@ -7127,6 +7127,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "aldiasw371@gmail.com": {
+      "name": "Aldi",
+      "email": "aldiasw371@gmail.com",
+      "pass": "s1$054428d9149d5af114612535e5225d92$e9284bd016e91f80cda4599eabee939e5322abf8e5590a47f391f73232337eb1",
+      "passEnc": "v1.v9bRZsafBv1l0ZrU.8ttu4tIT5fAIhtKO-laV0Q.yRSB-FN14rQs6g",
+      "apikey": "rin_f686d1dad92659369d",
+      "cap": "free",
+      "ip": "103.191.196.53",
+      "regIp": "103.191.196.53",
+      "createdAt": "2026-12-14T09:12:11.426Z",
+      "lastLogin": "2026-12-14T09:12:11.426Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
