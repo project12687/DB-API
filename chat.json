@@ -14649,12 +14649,85 @@
           "s": 0,
           "ts": 1797326200786,
           "exp": 1797351400786
+        },
+        {
+          "id": "mxohm9ymafbcf5",
+          "u": "f71a34319c0c",
+          "t": ".tt",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797326208238,
+          "exp": 1797351408238
+        },
+        {
+          "id": "mxohma8k8d106b",
+          "u": "bot",
+          "t": "❓ Perintah .tt tidak ditemukan.\n\nMaksud kamu:\n▸ .tts <text>\n▸ .ttdm 📷\n▸ .ttqc <name> | <text>\n▸ .tts2 <text>\n▸ .ttmp3 <url>\n▸ .ttkomen <username> | <text>\n\nKetik .menu untuk daftar lengkap.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": ".tts",
+              "c": ".help tts"
+            },
+            {
+              "l": ".ttdm",
+              "c": ".help ttdm"
+            },
+            {
+              "l": ".ttqc",
+              "c": ".help ttqc"
+            },
+            {
+              "l": ".tts2",
+              "c": ".help tts2"
+            },
+            {
+              "l": ".ttmp3",
+              "c": ".help ttmp3"
+            },
+            {
+              "l": ".ttkomen",
+              "c": ".help ttkomen"
+            },
+            {
+              "l": "📋 Menu",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1797326208596,
+          "exp": 1797351408596
         }
       ],
-      "lastTs": 1797326200786,
+      "lastTs": 1797326208596,
       "timer": 0,
       "unread": {
-        "bot": 6
+        "bot": 7
       }
     }
   },
@@ -15268,7 +15341,7 @@
         "g": 0
       },
       "2026-12-15": {
-        "m": 13,
+        "m": 15,
         "c": 0,
         "u": 1,
         "g": 0
