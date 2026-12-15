@@ -26,6 +26,11 @@
     },
     "blocked": {},
     "users": {
+      "f71a34319c0c": {
+        "n": 6,
+        "first": 1797326155700,
+        "last": 1797326200786
+      },
       "0c29c77e3a97": {
         "n": 54,
         "first": 1794435299530,
@@ -140,11 +145,6 @@
         "n": 12,
         "first": 1794435748277,
         "last": 1794435861900
-      },
-      "f71a34319c0c": {
-        "n": 6,
-        "first": 1797326155700,
-        "last": 1797326200786
       }
     },
     "stats": {
@@ -3876,6 +3876,27 @@
         "muted": [],
         "clr": {},
         "rr": 1796606152194,
+        "swm": "",
+        "swp": "br"
+      }
+    },
+    "930b561126e9": {
+      "key": "fidzzsjjh@gmail.com",
+      "username": "zeprhx",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1797341203433,
+      "updatedAt": 1797341203433,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
         "swm": "",
         "swp": "br"
       }
@@ -14134,22 +14155,6 @@
       ],
       "msgs": [
         {
-          "id": "mxohkvyifb07dc",
-          "u": "bot",
-          "t": "Halo, ditss! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 470 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "📋 Menu",
@@ -14168,11 +14173,28 @@
               "c": ".menu download"
             }
           ],
+          "id": "mxohkvyifb07dc",
+          "u": "bot",
+          "t": "Halo, ditss! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 470 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1797326143434,
           "exp": 1797351343434
         },
         {
+          "bt": [],
           "id": "mxohl54s9c7d3e",
           "u": "f71a34319c0c",
           "t": ".menu",
@@ -14189,12 +14211,97 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797326155324,
           "exp": 1797351355324
         },
         {
+          "bt": [
+            {
+              "l": "🤖 AI Chat",
+              "c": ".menu ai"
+            },
+            {
+              "l": "🎨 AI Image",
+              "c": ".menu aiimage"
+            },
+            {
+              "l": "🐉 Donghive",
+              "c": ".menu donghive"
+            },
+            {
+              "l": "🎞️ Veloflix",
+              "c": ".menu veloflix"
+            },
+            {
+              "l": "🖼️ Canvas",
+              "c": ".menu canvas"
+            },
+            {
+              "l": "📥 Downloader",
+              "c": ".menu download"
+            },
+            {
+              "l": "🎲 Fun",
+              "c": ".menu fun"
+            },
+            {
+              "l": "🎮 Game",
+              "c": ".menu game"
+            },
+            {
+              "l": "📰 Info",
+              "c": ".menu info"
+            },
+            {
+              "l": "📖 Komik",
+              "c": ".menu komik"
+            },
+            {
+              "l": "📗 Komiku",
+              "c": ".menu komiku"
+            },
+            {
+              "l": "🛠️ Maker",
+              "c": ".menu maker"
+            },
+            {
+              "l": "🔎 Search",
+              "c": ".menu search"
+            },
+            {
+              "l": "🕵️ Stalker",
+              "c": ".menu stalker"
+            },
+            {
+              "l": "🧰 Tools",
+              "c": ".menu tools"
+            },
+            {
+              "l": "☁️ Uploader",
+              "c": ".menu upload"
+            },
+            {
+              "l": "📦 Anichi",
+              "c": ".menu anichi"
+            },
+            {
+              "l": "📦 Animepahe",
+              "c": ".menu animepahe"
+            },
+            {
+              "l": "📦 Bypass",
+              "c": ".menu bypass"
+            },
+            {
+              "l": "📦 Melolo",
+              "c": ".menu melolo"
+            },
+            {
+              "l": "📦 Nimegami",
+              "c": ".menu nimegami"
+            }
+          ],
           "id": "mxohl5fc3095d4",
           "u": "bot",
           "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, ditss! 👋\n│ 470 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 51  ➜  .menu ai\n🎨 AI Image · 52  ➜  .menu aiimage\n🐉 Donghive · 3  ➜  .menu donghive\n🎞️ Veloflix · 4  ➜  .menu veloflix\n🖼️ Canvas · 78  ➜  .menu canvas\n📥 Downloader · 39  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 17  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 28  ➜  .menu search\n🕵️ Stalker · 16  ➜  .menu stalker\n🧰 Tools · 55  ➜  .menu tools\n☁️ Uploader · 17  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 9  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
@@ -14211,97 +14318,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "🤖 AI Chat",
-              "c": ".menu ai"
-            },
-            {
-              "l": "🎨 AI Image",
-              "c": ".menu aiimage"
-            },
-            {
-              "l": "🐉 Donghive",
-              "c": ".menu donghive"
-            },
-            {
-              "l": "🎞️ Veloflix",
-              "c": ".menu veloflix"
-            },
-            {
-              "l": "🖼️ Canvas",
-              "c": ".menu canvas"
-            },
-            {
-              "l": "📥 Downloader",
-              "c": ".menu download"
-            },
-            {
-              "l": "🎲 Fun",
-              "c": ".menu fun"
-            },
-            {
-              "l": "🎮 Game",
-              "c": ".menu game"
-            },
-            {
-              "l": "📰 Info",
-              "c": ".menu info"
-            },
-            {
-              "l": "📖 Komik",
-              "c": ".menu komik"
-            },
-            {
-              "l": "📗 Komiku",
-              "c": ".menu komiku"
-            },
-            {
-              "l": "🛠️ Maker",
-              "c": ".menu maker"
-            },
-            {
-              "l": "🔎 Search",
-              "c": ".menu search"
-            },
-            {
-              "l": "🕵️ Stalker",
-              "c": ".menu stalker"
-            },
-            {
-              "l": "🧰 Tools",
-              "c": ".menu tools"
-            },
-            {
-              "l": "☁️ Uploader",
-              "c": ".menu upload"
-            },
-            {
-              "l": "📦 Anichi",
-              "c": ".menu anichi"
-            },
-            {
-              "l": "📦 Animepahe",
-              "c": ".menu animepahe"
-            },
-            {
-              "l": "📦 Bypass",
-              "c": ".menu bypass"
-            },
-            {
-              "l": "📦 Melolo",
-              "c": ".menu melolo"
-            },
-            {
-              "l": "📦 Nimegami",
-              "c": ".menu nimegami"
-            }
-          ],
           "s": 0,
           "ts": 1797326155704,
           "exp": 1797351355704
         },
         {
+          "bt": [],
           "id": "mxohle24f2348e",
           "u": "f71a34319c0c",
           "t": ".menu ai",
@@ -14318,12 +14340,21 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797326166892,
           "exp": 1797351366892
         },
         {
+          "bt": [
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu ai 2"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "mxohlebye75117",
           "u": "bot",
           "t": "🤖 AI CHAT · 51 perintah\nNgobrol dan tanya jawab dengan berbagai AI.\n━━━━━━━━━━━━━━━━\n1. .aicostum <text> | <prompt>\n    Chat dengan AI karakter buatan sendiri\n2. .algolia <text>\n    Tanya jawab dengan Algolia Agent, asisten AI untuk pertanyaan seputar…\n3. .asyntai <prompt>\n    Chat dengan AI Asyntai\n4. .blackbox-ai <text>\n    Ngobrol dengan Blackbox AI, asisten cepat dan akurat yang jago soal c…\n5. .chatbot <text>\n    Chatbot AI yang bisa lanjut percakapan pakai session dan opsional men…\n6. .chatgpt <text>\n    Tanya jawab dengan ChatGPT, bisa pakai teks saja atau ditambah gambar…\n7. .clara <text>\n    Ngobrol dengan Clara AI, sahabat dekat yang perhatian, lembut, dan ja…\n8. .claudehaiku <text>\n    Tanya jawab dengan AI Claude Haiku 4.5 yang cepat dan ringkas\n9. .darkgpt <text>\n    Tanya jawab dengan DarkGPT, akun dibuat dan diperbarui otomatis oleh…\n10. .deepai <text>\n    Tanya jawab dengan DeepAI Chat, asisten AI serba bisa untuk pertanyaa…\n11. .deepaiv1\n    DeepAI gratis: chat AI (pilih model), buat gambar dari teks (pilih st…\n12. .deepseek <text>\n    Tanya jawab dengan DeepSeek AI\n13. .deepseekv2 <text>\n    Tanya jawab dengan DeepSeek AI, bisa pilih model, atur system prompt,…\n14. .dola <text>\n    Ngobrol dengan Dola AI\n15. .dravyn-ai <text>\n    Ngobrol dengan Dravyn AI, AI yang jujur, objektif, dan seimbang, sela…\n━━━━━━━━━━━━━━━━\nHalaman 1/4 · ketik .menu ai 2\nDetail perintah: .help <perintah>",
@@ -14340,21 +14371,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu ai 2"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1797326167246,
           "exp": 1797351367246
         },
         {
+          "bt": [],
           "id": "mxohln1k881a72",
           "u": "f71a34319c0c",
           "t": ".menu ai 2",
@@ -14371,12 +14393,25 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797326178536,
           "exp": 1797351378536
         },
         {
+          "bt": [
+            {
+              "l": "⬅️ Sebelumnya",
+              "c": ".menu ai 1"
+            },
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu ai 3"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "mxohlnbc2a6eb5",
           "u": "bot",
           "t": "🤖 AI CHAT · 51 perintah\nNgobrol dan tanya jawab dengan berbagai AI.\n━━━━━━━━━━━━━━━━\n16. .easemate <text>\n    Ngobrol dengan EaseMate AI: pilih model, tulis pesan, dan boleh serta…\n17. .elyvyn <text>\n    Ngobrol dengan Elyvyn, AI yang bijak, sabar, dan edukatif, pandai men…\n18. .ethan <text>\n    Ngobrol dengan Ethan AI, sosok dewasa yang tenang dan bijaksana, coco…\n19. .feelbetter <text>\n    Tanya jawab dan curhat dengan FeelBetter AI, jawabannya santai dan he…\n20. .free-ai <text>\n    Ngobrol dengan Free AI\n21. .gemini <text>\n    Tanya jawab dengan Google Gemini AI, bisa pilih model, lanjut percaka…\n22. .gemini2.5-pro <text>\n    Ngobrol dengan Gemini 2.5 Pro, AI yang pintar dan kreatif\n23. .geminiv2 <text>\n    Tanya jawab dengan Google Gemini (versi 2) dengan dukungan lanjut per…\n24. .gpt <text>\n    Tanya jawab dengan AI Gpt dengan fast respon atau cepat\n25. .grockai <text>\n    Ngobrol dengan Grok AI, AI yang lucu, berani, dan jujur apa adanya\n26. .guru <text>\n    Belajar bersama Guru AI yang sabar dan berwawasan luas: matematika, s…\n27. .harness-ai <text>\n    Tanya jawab dengan Harness AI seputar dokumentasi API dan platform Ha…\n28. .honcho <text>\n    Tanya jawab dengan Honcho AI (Claude Sonnet), asisten AI serba bisa u…\n29. .klyra <text>\n    Ngobrol dengan Klyra, AI yang ceria, hangat, dan suportif, selalu mem…\n30. .lorka-ai <text>\n    Chat dengan Lorka AI, bisa menganalisis gambar atau dokumen dan mengi…\n━━━━━━━━━━━━━━━━\nHalaman 2/4 · ketik .menu ai 3\nDetail perintah: .help <perintah>",
@@ -14393,25 +14428,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "⬅️ Sebelumnya",
-              "c": ".menu ai 1"
-            },
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu ai 3"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1797326178888,
           "exp": 1797351378888
         },
         {
+          "bt": [],
           "id": "mxohlrszb62bd6",
           "u": "f71a34319c0c",
           "t": ".menu ai 3",
@@ -14428,12 +14450,25 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797326184707,
           "exp": 1797351384707
         },
         {
+          "bt": [
+            {
+              "l": "⬅️ Sebelumnya",
+              "c": ".menu ai 2"
+            },
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu ai 4"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "mxohls2r51e896",
           "u": "bot",
           "t": "🤖 AI CHAT · 51 perintah\nNgobrol dan tanya jawab dengan berbagai AI.\n━━━━━━━━━━━━━━━━\n31. .lyvren-chat <text>\n    Ngobrol dengan Lyvren Chat, AI yang tenang, cerdas, dan mendalam, men…\n32. .maya <text>\n    Ngobrol dengan Maya AI, perempuan muda yang cerdas, kreatif, dan sant…\n33. .meta-ai <text>\n    Ngobrol dengan Meta AI, asisten yang ramah, hangat, dan membantu\n34. .myvra-ai <text>\n    Ngobrol dengan Myvra AI, asisten yang ramah, pintar, dan empatik deng…\n35. .notegpt <text>\n    Tanya jawab dengan NoteGPT AI, bisa pilih model dan aktifkan pencaria…\n36. .notrack-ai <text>\n    Tanya jawab dengan NoTrack AI\n37. .nova <text>\n    Ngobrol dengan Nova AI, pendamping imajinatif yang suka ide unik, sen…\n38. .noxora-ai <text>\n    Ngobrol dengan Noxora AI, AI yang logis, fokus, dan efisien dengan ja…\n39. .obscurify <text>\n    Ngobrol dengan Obscurify AI (dengan pencarian web)\n40. .openai <text>\n    Ngobrol dengan OpenAI, AI yang pintar, ramah, dan langsung ke hasil\n41. .orrvyn-chat <text>\n    Ngobrol dengan Orrvyn Chat, AI yang interaktif, adaptif, dan friendly…\n42. .overchat <text>\n    Tanya jawab dengan Overchat AI memakai model GPT-4o\n43. .plai-chat <text>\n    Ngobrol dengan Plai Chat\n44. .pollinations-ai <text>\n    Chat AI Pollinations dengan pilihan mode berpikir: standard (cepat),…\n45. .quelyx-ai <text>\n    Ngobrol dengan Quelyx AI, AI generasi baru yang cepat, pintar, dan up…\n━━━━━━━━━━━━━━━━\nHalaman 3/4 · ketik .menu ai 4\nDetail perintah: .help <perintah>",
@@ -14450,25 +14485,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "⬅️ Sebelumnya",
-              "c": ".menu ai 2"
-            },
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu ai 4"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1797326185059,
           "exp": 1797351385059
         },
         {
+          "bt": [],
           "id": "mxohm1e2d2406b",
           "u": "f71a34319c0c",
           "t": ".menu",
@@ -14485,28 +14507,11 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797326197130,
           "exp": 1797351397130
         },
         {
-          "id": "mxohm1ow4f1b0a",
-          "u": "bot",
-          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, ditss! 👋\n│ 470 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 51  ➜  .menu ai\n🎨 AI Image · 52  ➜  .menu aiimage\n🐉 Donghive · 3  ➜  .menu donghive\n🎞️ Veloflix · 4  ➜  .menu veloflix\n🖼️ Canvas · 78  ➜  .menu canvas\n📥 Downloader · 39  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 17  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 28  ➜  .menu search\n🕵️ Stalker · 16  ➜  .menu stalker\n🧰 Tools · 55  ➜  .menu tools\n☁️ Uploader · 17  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 9  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "🤖 AI Chat",
@@ -14593,11 +14598,28 @@
               "c": ".menu nimegami"
             }
           ],
+          "id": "mxohm1ow4f1b0a",
+          "u": "bot",
+          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, ditss! 👋\n│ 470 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 51  ➜  .menu ai\n🎨 AI Image · 52  ➜  .menu aiimage\n🐉 Donghive · 3  ➜  .menu donghive\n🎞️ Veloflix · 4  ➜  .menu veloflix\n🖼️ Canvas · 78  ➜  .menu canvas\n📥 Downloader · 39  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 17  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 28  ➜  .menu search\n🕵️ Stalker · 16  ➜  .menu stalker\n🧰 Tools · 55  ➜  .menu tools\n☁️ Uploader · 17  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 9  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1797326197520,
           "exp": 1797351397520
         },
         {
+          "bt": [],
           "id": "mxohm3xv1a526a",
           "u": "f71a34319c0c",
           "t": ".menu download",
@@ -14614,12 +14636,21 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797326200435,
           "exp": 1797351400435
         },
         {
+          "bt": [
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu download 2"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "mxohm47m64ba83",
           "u": "bot",
           "t": "📥 DOWNLOADER · 39 perintah\nUnduh video, musik, dan file dari berbagai platform.\n━━━━━━━━━━━━━━━━\n1. .aio <url>\n    Download video/foto/audio dari banyak platform sekaligus lewat satu l…\n2. .aio-omdwon <url>\n    Download video/foto/audio dari banyak platform (TikTok, Instagram, Yo…\n3. .aio2 <url>\n    Download video, foto, atau audio dari banyak platform (TikTok, YouTub…\n4. .aio3 <url>\n    Download video, audio, dan foto dari YouTube, Instagram, Facebook, Ti…\n5. .am-dl <url>\n    Download project atau preset Alight Motion dalam bentuk file zip\n6. .bilibili <url>\n    Download video dari Bilibili lewat link video\n7. .capcut <url>\n    Download video template CapCut lengkap dengan info template dari link…\n8. .cocofun <url>\n    Download video CocoFun tanpa watermark\n9. .download-applemusic <url>\n    Download lagu Apple Music dalam format MP3/M4A lewat link lagu atau j…\n10. .download-snackvideo <url>\n    Unduh video SnackVideo tanpa watermark lengkap dengan username, capti…\n11. .download-soundcloud <url>\n    Mengambil link audio lagu SoundCloud beserta judul, artis, durasi, da…\n12. .facebook <url>\n    Download video atau foto Facebook (HD dan SD) beserta audio MP3 nya\n13. .gdrive <url>\n    Download file dari Google Drive (link publik)\n14. .instagram <url>\n    Download foto, video, carousel, dan reel Instagram lewat link posting…\n15. .instagram2 <url>\n    Download foto, video, dan reel Instagram (versi 2) lengkap dengan inf…\n━━━━━━━━━━━━━━━━\nHalaman 1/3 · ketik .menu download 2\nDetail perintah: .help <perintah>",
@@ -14636,21 +14667,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu download 2"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1797326200786,
           "exp": 1797351400786
         },
         {
+          "bt": [],
           "id": "mxohm9ymafbcf5",
           "u": "f71a34319c0c",
           "t": ".tt",
@@ -14667,28 +14689,11 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797326208238,
           "exp": 1797351408238
         },
         {
-          "id": "mxohma8k8d106b",
-          "u": "bot",
-          "t": "❓ Perintah .tt tidak ditemukan.\n\nMaksud kamu:\n▸ .tts <text>\n▸ .ttdm 📷\n▸ .ttqc <name> | <text>\n▸ .tts2 <text>\n▸ .ttmp3 <url>\n▸ .ttkomen <username> | <text>\n\nKetik .menu untuk daftar lengkap.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": ".tts",
@@ -14719,11 +14724,28 @@
               "c": ".menu"
             }
           ],
+          "id": "mxohma8k8d106b",
+          "u": "bot",
+          "t": "❓ Perintah .tt tidak ditemukan.\n\nMaksud kamu:\n▸ .tts <text>\n▸ .ttdm 📷\n▸ .ttqc <name> | <text>\n▸ .tts2 <text>\n▸ .ttmp3 <url>\n▸ .ttkomen <username> | <text>\n\nKetik .menu untuk daftar lengkap.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1797326208596,
           "exp": 1797351408596
         },
         {
+          "bt": [],
           "id": "mxohml23576033",
           "u": "f71a34319c0c",
           "t": ".tiktok",
@@ -14740,12 +14762,17 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797326222619,
           "exp": 1797351422619
         },
         {
+          "bt": [
+            {
+              "l": ".help tiktok",
+              "c": ".help tiktok"
+            }
+          ],
           "id": "mxohmlbx668b66",
           "u": "bot",
           "t": "⚠️ Parameter belum lengkap untuk .tiktok\n\nWajib diisi: url\nCara pakai: .tiktok <url>\nContoh: .tiktok https://vt.tiktok.com/xxxxx/",
@@ -14762,12 +14789,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": ".help tiktok",
-              "c": ".help tiktok"
-            }
-          ],
           "s": 0,
           "ts": 1797326222973,
           "exp": 1797351422973
@@ -15392,7 +15413,7 @@
       "2026-12-15": {
         "m": 17,
         "c": 0,
-        "u": 1,
+        "u": 2,
         "g": 0
       }
     }
