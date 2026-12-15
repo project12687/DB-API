@@ -142,13 +142,13 @@
         "last": 1794435861900
       },
       "f71a34319c0c": {
-        "n": 3,
+        "n": 4,
         "first": 1797326155700,
-        "last": 1797326178887
+        "last": 1797326185059
       }
     },
     "stats": {
-      "total": 189,
+      "total": 190,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -164,10 +164,10 @@
         "2026-11-30": 7,
         "2026-12-06": 6,
         "2026-12-07": 3,
-        "2026-12-15": 3
+        "2026-12-15": 4
       },
       "cmds": {
-        "menu": 122,
+        "menu": 123,
         "help": 7,
         "gpt": 6,
         "fakedana": 4,
@@ -14410,12 +14410,69 @@
           "s": 0,
           "ts": 1797326178888,
           "exp": 1797351378888
+        },
+        {
+          "id": "mxohlrszb62bd6",
+          "u": "f71a34319c0c",
+          "t": ".menu ai 3",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797326184707,
+          "exp": 1797351384707
+        },
+        {
+          "id": "mxohls2r51e896",
+          "u": "bot",
+          "t": "🤖 AI CHAT · 51 perintah\nNgobrol dan tanya jawab dengan berbagai AI.\n━━━━━━━━━━━━━━━━\n31. .lyvren-chat <text>\n    Ngobrol dengan Lyvren Chat, AI yang tenang, cerdas, dan mendalam, men…\n32. .maya <text>\n    Ngobrol dengan Maya AI, perempuan muda yang cerdas, kreatif, dan sant…\n33. .meta-ai <text>\n    Ngobrol dengan Meta AI, asisten yang ramah, hangat, dan membantu\n34. .myvra-ai <text>\n    Ngobrol dengan Myvra AI, asisten yang ramah, pintar, dan empatik deng…\n35. .notegpt <text>\n    Tanya jawab dengan NoteGPT AI, bisa pilih model dan aktifkan pencaria…\n36. .notrack-ai <text>\n    Tanya jawab dengan NoTrack AI\n37. .nova <text>\n    Ngobrol dengan Nova AI, pendamping imajinatif yang suka ide unik, sen…\n38. .noxora-ai <text>\n    Ngobrol dengan Noxora AI, AI yang logis, fokus, dan efisien dengan ja…\n39. .obscurify <text>\n    Ngobrol dengan Obscurify AI (dengan pencarian web)\n40. .openai <text>\n    Ngobrol dengan OpenAI, AI yang pintar, ramah, dan langsung ke hasil\n41. .orrvyn-chat <text>\n    Ngobrol dengan Orrvyn Chat, AI yang interaktif, adaptif, dan friendly…\n42. .overchat <text>\n    Tanya jawab dengan Overchat AI memakai model GPT-4o\n43. .plai-chat <text>\n    Ngobrol dengan Plai Chat\n44. .pollinations-ai <text>\n    Chat AI Pollinations dengan pilihan mode berpikir: standard (cepat),…\n45. .quelyx-ai <text>\n    Ngobrol dengan Quelyx AI, AI generasi baru yang cepat, pintar, dan up…\n━━━━━━━━━━━━━━━━\nHalaman 3/4 · ketik .menu ai 4\nDetail perintah: .help <perintah>",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "⬅️ Sebelumnya",
+              "c": ".menu ai 2"
+            },
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu ai 4"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1797326185059,
+          "exp": 1797351385059
         }
       ],
-      "lastTs": 1797326178888,
+      "lastTs": 1797326185059,
       "timer": 0,
       "unread": {
-        "bot": 3
+        "bot": 4
       }
     }
   },
@@ -15029,7 +15086,7 @@
         "g": 0
       },
       "2026-12-15": {
-        "m": 7,
+        "m": 9,
         "c": 0,
         "u": 1,
         "g": 0
