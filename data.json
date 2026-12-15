@@ -7259,6 +7259,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "shaolinmonks89@gmail.com": {
+      "name": "Shaolin Monks",
+      "email": "shaolinmonks89@gmail.com",
+      "pass": "s1$9da762a3a3f33c00191dcc6c705ed0df$6d26e95e7c5b2cf56bc09fd55cc54fd5ea64e074386504255697b647ca2b7dad",
+      "passEnc": "v1.MCELNN2fpb03vXx7.5XwgJMcs3lBCNCGEUaS0gw.00YfO6K6rov45LDetWg1v0Wg",
+      "apikey": "rin_b81fdb6cae2acf5884",
+      "cap": "free",
+      "ip": "103.126.174.39",
+      "regIp": "103.126.174.39",
+      "createdAt": "2026-12-15T05:12:55.280Z",
+      "lastLogin": "2026-12-15T05:12:55.280Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
