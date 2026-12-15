@@ -14182,55 +14182,6 @@
       ],
       "msgs": [
         {
-          "bt": [],
-          "id": "mxohml23576033",
-          "u": "f71a34319c0c",
-          "t": ".tiktok",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1797326222619,
-          "exp": 1797351422619
-        },
-        {
-          "bt": [
-            {
-              "l": ".help tiktok",
-              "c": ".help tiktok"
-            }
-          ],
-          "id": "mxohmlbx668b66",
-          "u": "bot",
-          "t": "⚠️ Parameter belum lengkap untuk .tiktok\n\nWajib diisi: url\nCara pakai: .tiktok <url>\nContoh: .tiktok https://vt.tiktok.com/xxxxx/",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1797326222973,
-          "exp": 1797351422973
-        },
-        {
           "id": "mxoto75t1c2ec6",
           "u": "f71a34319c0c",
           "t": ".tiktik https://vt.tiktok.com/ZSGf5o9Hn/",
