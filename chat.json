@@ -142,13 +142,13 @@
         "last": 1794435861900
       },
       "f71a34319c0c": {
-        "n": 1,
+        "n": 2,
         "first": 1797326155700,
-        "last": 1797326155700
+        "last": 1797326167245
       }
     },
     "stats": {
-      "total": 187,
+      "total": 188,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -164,10 +164,10 @@
         "2026-11-30": 7,
         "2026-12-06": 6,
         "2026-12-07": 3,
-        "2026-12-15": 1
+        "2026-12-15": 2
       },
       "cmds": {
-        "menu": 120,
+        "menu": 121,
         "help": 7,
         "gpt": 6,
         "fakedana": 4,
@@ -14300,12 +14300,66 @@
           "s": 0,
           "ts": 1797326155704,
           "exp": 1797351355704
+        },
+        {
+          "id": "mxohle24f2348e",
+          "u": "f71a34319c0c",
+          "t": ".menu ai",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797326166892,
+          "exp": 1797351366892
+        },
+        {
+          "id": "mxohlebye75117",
+          "u": "bot",
+          "t": "🤖 AI CHAT · 51 perintah\nNgobrol dan tanya jawab dengan berbagai AI.\n━━━━━━━━━━━━━━━━\n1. .aicostum <text> | <prompt>\n    Chat dengan AI karakter buatan sendiri\n2. .algolia <text>\n    Tanya jawab dengan Algolia Agent, asisten AI untuk pertanyaan seputar…\n3. .asyntai <prompt>\n    Chat dengan AI Asyntai\n4. .blackbox-ai <text>\n    Ngobrol dengan Blackbox AI, asisten cepat dan akurat yang jago soal c…\n5. .chatbot <text>\n    Chatbot AI yang bisa lanjut percakapan pakai session dan opsional men…\n6. .chatgpt <text>\n    Tanya jawab dengan ChatGPT, bisa pakai teks saja atau ditambah gambar…\n7. .clara <text>\n    Ngobrol dengan Clara AI, sahabat dekat yang perhatian, lembut, dan ja…\n8. .claudehaiku <text>\n    Tanya jawab dengan AI Claude Haiku 4.5 yang cepat dan ringkas\n9. .darkgpt <text>\n    Tanya jawab dengan DarkGPT, akun dibuat dan diperbarui otomatis oleh…\n10. .deepai <text>\n    Tanya jawab dengan DeepAI Chat, asisten AI serba bisa untuk pertanyaa…\n11. .deepaiv1\n    DeepAI gratis: chat AI (pilih model), buat gambar dari teks (pilih st…\n12. .deepseek <text>\n    Tanya jawab dengan DeepSeek AI\n13. .deepseekv2 <text>\n    Tanya jawab dengan DeepSeek AI, bisa pilih model, atur system prompt,…\n14. .dola <text>\n    Ngobrol dengan Dola AI\n15. .dravyn-ai <text>\n    Ngobrol dengan Dravyn AI, AI yang jujur, objektif, dan seimbang, sela…\n━━━━━━━━━━━━━━━━\nHalaman 1/4 · ketik .menu ai 2\nDetail perintah: .help <perintah>",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu ai 2"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1797326167246,
+          "exp": 1797351367246
         }
       ],
-      "lastTs": 1797326155704,
+      "lastTs": 1797326167246,
       "timer": 0,
       "unread": {
-        "bot": 1
+        "bot": 2,
+        "f71a34319c0c": 1
       }
     }
   },
@@ -14919,7 +14973,7 @@
         "g": 0
       },
       "2026-12-15": {
-        "m": 3,
+        "m": 5,
         "c": 0,
         "u": 1,
         "g": 0
