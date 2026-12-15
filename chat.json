@@ -174,8 +174,8 @@
         "nova": 3,
         "clara": 3,
         "aio": 3,
-        "brat": 2,
         "tiktok": 3,
+        "brat": 2,
         "tobotak": 2,
         "tochibi": 2,
         "fakeff": 2,
@@ -6648,6 +6648,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxoqkri2527613",
           "u": "930b561126e9",
           "t": "admin mana mau share sfl",
@@ -6664,12 +6665,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341254202,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxoqlkbf92e3a2",
           "u": "admin",
           "t": "ey",
@@ -6691,12 +6692,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341291547,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxoqlpbc9c9f87",
           "u": "admin",
           "t": "pm aja",
@@ -6713,7 +6714,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341298024,
           "exp": 0
@@ -14182,6 +14182,7 @@
       ],
       "msgs": [
         {
+          "bt": [],
           "id": "mxoto75t1c2ec6",
           "u": "f71a34319c0c",
           "t": ".tiktik https://vt.tiktok.com/ZSGf5o9Hn/",
@@ -14198,12 +14199,25 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797346453313,
           "exp": 1797371653313
         },
         {
+          "bt": [
+            {
+              "l": ".tiktok",
+              "c": ".help tiktok"
+            },
+            {
+              "l": ".tiktok2",
+              "c": ".help tiktok2"
+            },
+            {
+              "l": "📋 Menu",
+              "c": ".menu"
+            }
+          ],
           "id": "mxoto7fz1b27c1",
           "u": "bot",
           "t": "❓ Perintah .tiktik tidak ditemukan.\n\nMaksud kamu:\n▸ .tiktok <url>\n▸ .tiktok2 <url>\n\nKetik .menu untuk daftar lengkap.",
@@ -14220,25 +14234,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": ".tiktok",
-              "c": ".help tiktok"
-            },
-            {
-              "l": ".tiktok2",
-              "c": ".help tiktok2"
-            },
-            {
-              "l": "📋 Menu",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1797346453679,
           "exp": 1797371653679
         },
         {
+          "bt": [],
           "id": "mxotoev8806b28",
           "u": "f71a34319c0c",
           "t": ".tiktok https://vt.tiktok.com/ZSGf5o9Hn/",
@@ -14255,12 +14256,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797346463300,
           "exp": 1797371663300
         },
         {
+          "bt": [],
           "id": "mxotomi946463f",
           "u": "bot",
           "t": "✅ .tiktok\n━━━━━━━━━━━━━━━━\n• Title: Apakah kita bisa menggendong 3 immortal ini\n• Duration: 117\n• Cover: https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oAfWqejUIsDLVWTENGFfiIZFDb6yIAC3CzEoJA~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=v3_cbc6006d&x-expires=1797429600&x-signature=PRGjp9f0ZOTvXyFy7Dq0X4nuyJ4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover\n• Music title: original sound - biagi.mastyc02\n▸ Downloads\n  ▸ No watermark\n    • Url: https://v19.tiktokcdn-us.com/e2b837396130a747f9d8b4d76c716f7b/6b21a976/video/tos/alisg/tos-alisg-pve-0037c001/oEzJnDfIbLFCDjifIA3WyoWHGMjeLA0gEEVCQd/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=812&ft=6-lyqjju9owxRR5JN3PE5Wsl9cA8Gdy-NLrO3PXTXmoag3&mime_type=video_mp4&rc=NDpmZGQ6OjhlOmVnOjk7N0Bpam1laHU5cnI0ZjMzODczNEBiXzUuMy5hXzMxLzAvXzVeYSNhcTZmMmRrY19hLS1kMTF…",
@@ -14277,7 +14278,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797346473201,
           "exp": 1797371673201
@@ -14298,6 +14298,7 @@
       ],
       "msgs": [
         {
+          "bt": [],
           "id": "mxoqltyr3b0f86",
           "u": "admin",
           "t": "mana",
@@ -14314,12 +14315,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341304051,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxoqlyuya4d783",
           "u": "930b561126e9",
           "t": "sek",
@@ -14336,12 +14337,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341310394,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxoqmgjx929b41",
           "u": "930b561126e9",
           "t": "/*\n * sfl-full.js - safelink resolver in a single file, no proxy.\n * usage: node sfl-full.js <url> [--headless] [--debug] [--timeout=120000]\n */\n'use strict';\n\nconst fs = require('fs');\nconst path = require('path');\nconst crypto = require('crypto');\nconst { connect } = require('puppeteer-real-browser');\nconst { createCursor } = require('ghost-cursor');\n\nconst CHALLENGE_TITLE = /^just a moment/i;\nconst BLOCKED_TITLE = /^(access denied|attention required|sorry, you have been blocked)/i;\nconst CHALLENGE_TEXT = /verifying you are human|verify you are human|needs to review the security of your connection|performing security verification/i;\nconst BLOCKED_TEXT = /error\\s*(?:code)?\\s*:?\\s*10\\d\\d|you have been blocked|banned the autonomous system number|used cloudflare to restrict access/i;\nconst ERROR_CODE = /error\\s*(?:code)?\\s*:?\\s*(10\\d\\d)/i;\nconst GATEWAY_HINT = /sfl\\.gl|safelinku|khaddavi|comun\\.id|cloudflare/i;\n\nconst sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));\nconst randomInt = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;\n\nfunction headerValue(headers, name) {\n  if (!headers) return null;\n  if (typeof headers.get === 'function') return headers.get(name);\n  const key = Object.keys(headers).find((k) => k.toLowerCase() === name.toLowerCase());\n  return key ? headers[key] : null;\n}\n\nfunction classifyCloudflare(html, meta = {}) {\n  const body = html || '';\n  const mitigated = String(headerValue(meta.headers, 'cf-mitigated') || '').toLowerCase() === 'challenge';\n  const blockMatch = body.match(/error\\s*(?:code)?\\s*:?\\s*(10\\d\\d)/i);\n  const blocked = blockMatch\n    || /banned the autonomous system number|used cloudflare to restrict access|you have been blocked|sorry, you have been blocked/i.test(body);\n  if (blocked) {\n    const e = new Error('cf-blocked' + (blockMatch ? ' ' + blockMatch[1] : ''));\n    e.code = 'CF_BLOCKED';\n    e.cf = blockMatch ? blockMatch[1] : null;\n    return e;\n  }\n  if (mitigated) {\n    const e = new Error('cf-challenge');\n    e.code = 'CF_CHALLENGE';\n    return e;\n  }\n  if (/<title>\\s*(just a moment|attention required)/i.test(body)\n    || /verifying you are human|verify you are human|needs to review the security of your connection|performing security verification|challenge-platform\\/h\\/[gb]\\//i.test(body)) {\n    const e = new Error('cf-challenge');\n    e.code = 'CF_CHALLENGE';\n    return e;\n  }\n  return null;\n}\n\nfunction isFinalDestination(url) {\n  if (!url) return false;\n  if (!/^https?:\\/\\//i.test(url)) return false;\n  if (GATEWAY_HINT.test(url)) return false;\n  if (/\\/ready\\/go|\\/redirect\\.php|\\/api\\/|\\/safelinku\\//i.test(url)) return false;\n  return true;\n}\n\nfunction extractFinalFromHtml(html) {\n  if (!html) return null;\n  const patterns = [\n    /window\\.location\\.href\\s*=\\s*[\"']([^\"']+)[\"']/i,\n    /window\\.location\\.replace\\(\\s*[\"']([^\"']+)[\"']\\s*\\)/i,\n    /location\\.href\\s*=\\s*[\"']([^\"']+)[\"']/i,\n    /location\\.replace\\(\\s*[\"']([^\"']+)[\"']\\s*\\)/i,\n    /location\\.assign\\(\\s*[\"']([^\"']+)[\"']\\s*\\)/i,\n    /<meta[^>]+http-equiv=[\"']refresh[\"'][^>]+content=[\"'][^\"']*url=([^\"']+)[\"']/i\n  ];\n  for (const re of patterns) {\n    const m = html.match(re);\n    if (!m) continue;\n    const u = m[1]\n      .replace(/\\\\\\//g, '/')\n      .replace(/\\\\u0026/g, '&')\n      .replace(/&amp;/g, '&')\n      .replace(/\\\\u003d/g, '=')\n      .replace(/\\\\u003f/g, '?');\n    if (/^https?:\\/\\//i.test(u)) return u;\n  }\n  return null;\n}\n\nfunction extractClickTarget(html) {\n  if (!html) return null;\n  const attr = html.match(/data-(?:target|href|url)=[\"'](https?:\\/\\/[^\"']+)[\"']/i);\n  if (attr && isFinalDestination(attr[1])) return attr[1];\n  const anchor = html.match(/<a[^>]+href=[\"'](https?:\\/\\/[^\"']+)[\"']/i);\n  if (anchor && isFinalDestination(anchor[1])) return anchor[1];\n  return null;\n}\n\nfunction detectSafelink(html) {\n  if (!html) return null;\n  const form = html.match(/<form[^>]+action=[\"']([^\"']+)[\"'][^>]*>/i);\n  const ray = html.match(/name=[\"']ray_id[\"']\\s+value=[\"']([^\"']+)[\"']/i);\n  const alias = html.match(/name=[\"']alias[\"']\\s+value=[\"']([^\"']+)[\"']/i);\n  if (!form || !ray) return null;\n  return { action: form[1], rayId: ray[1], alias: alias ? alias[1] : null };\n}\n\nclass Resolver {\n  constructor(options = {}) {\n    this.headless = options.headless ?? false;\n    this.timeout = options.timeout ?? 120000;\n    this.pollInterval = options.pollInterval ?? 1500;\n    this.firstClickDelay = options.firstClickDelay ?? 3000;\n    this.retryClickDelay = options.retryClickDelay ?? 9000;\n    this.maxClicks = options.maxClicks ?? 3;\n    this.debug = Boolean(options.debug);\n    this.args = options.args || [\n      '--window-size=1366,768',\n      '--disable-blink-features=AutomationControlled',\n      '--enable-unsafe-swiftshader',\n      '--use-angle=swiftshader',\n      '--ignore-gpu-blocklist'\n    ];\n    this.connectOption = { defaultViewport: null };\n    this.session = null;\n    this.page = null;\n    this.cursor = null;\n    this.cdp = null;\n    this.lastResponse = null;\n    this.deviceFile = path.join(__dirname, '.device-token');\n  }\n\n  log(...args) {\n    if (this.debug) process.stderr.write(args.map((a) => (typeof a === 'string' ? a : JSON.stringify(a))).join(' ') + '\\n');\n  }\n\n  async init() {\n    if (this.session) return this.session;\n    this.session = await connect({\n      headless: this.headless,\n      turnstile: false,\n      args: this.args,\n      connectOption: this.connectOption\n    });\n    this.page = this.session.page;\n    this.cursor = createCursor(this.page, undefined, true);\n    return this.session;\n  }\n\n  deviceToken() {\n    const fromEnv = process.env.SFL_DEVICE_TOKEN;\n    if (fromEnv && /^[0-9a-f]{64}$/i.test(fromEnv)) return fromEnv;\n    try {\n      const saved = fs.readFileSync(this.deviceFile, 'utf8').trim();\n      if (/^[0-9a-f]{64}$/i.test(saved)) return saved;\n    } catch (error) {}\n    const fresh = crypto.randomBytes(32).toString('hex');\n    try {\n      fs.writeFileSync(this.deviceFile, fresh, { mode: 0o600 });\n    } catch (error) {}\n    return fresh;\n  }\n\n  async findChallengeIframe(interactiveOnly = false) {\n    if (!this.cdp) this.cdp = await this.page.createCDPSession();\n    try {\n      await this.cdp.send('DOM.enable');\n      const { nodes } = await this.cdp.send('DOM.getFlattenedDocument', { depth: -1, pierce: true });\n      for (const node of nodes) {\n        if (node.nodeName !== 'IFRAME' || !node.attributes) continue;\n        const attrs = node.attributes.join(' ');\n        if (!attrs.includes('challenges.cloudflare.com') && !attrs.includes('turnstile')) continue;\n        const { model } = await this.cdp.send('DOM.getBoxModel', { backendNodeId: node.backendNodeId });\n        const c = model.content;\n        const width = c[2] - c[0];\n        const height = c[7] - c[1];\n        if (width < 10 || height < 10) continue;\n        if (interactiveOnly && (width < 290 || height < 60)) continue;\n        return { x: c[0], y: c[1], width, height };\n      }\n      return null;\n    } catch (error) {\n      return null;\n    }\n  }\n\n  async snapshot() {\n    let data = { title: '', text: '' };\n    try {\n      data = await this.page.evaluate(() => ({\n        title: document.title,\n        text: (document.body ? document.body.innerText : '').slice(0, 4000)\n      }));\n    } catch (error) {}\n    const challenged = CHALLENGE_TITLE.test(data.title) || CHALLENGE_TEXT.test(data.text);\n    const blocked = BLOCKED_TITLE.test(data.title) || BLOCKED_TEXT.test(data.text);\n    const codeMatch = data.text.match(ERROR_CODE) || data.title.match(ERROR_CODE);\n    const mitigated = String(headerValue(this.lastResponse && this.lastResponse.headers, 'cf-mitigated') || '').toLowerCase() === 'challenge';\n    const isChallenge = (challenged || mitigated) && !blocked;\n    const box = isChallenge ? await this.findChallengeIframe() : null;\n    return {\n      title: data.title,\n      challenged: isChallenge,\n      blocked,\n      code: codeMatch ? codeMatch[1] : null,\n      pending: isChallenge,\n      mitigated,\n      box,\n      url: this.page.url()\n    };\n  }\n\n  async clickBox(box) {\n    await sleep(randomInt(900, 2200));\n    const target = {\n      x: box.x + 28 + randomInt(-5, 6),\n      y: box.y + box.height / 2 + randomInt(-7, 7)\n    };\n    const approach = {\n      x: target.x + randomInt(60, 140) * (Math.random() < 0.5 ? -1 : 1),\n      y: target.y + randomInt(40, 120) * (Math.random() < 0.5 ? -1 : 1)\n    };\n    await this.cursor.moveTo(approach, { moveDelay: randomInt(150, 400) }).catch(() => {});\n    await sleep(randomInt(200, 600));\n    await this.cursor.moveTo(target, { moveDelay: randomInt(100, 300) }).catch(() => {});\n    await sleep(randomInt(120, 350));\n    await this.cursor.click(undefined, { hesitate: randomInt(60, 200), waitForClick: randomInt(50, 140) }).catch(() => {});\n    return true;\n  }\n\n  async solve(url, referer) {\n    await this.init();\n    const start = Date.now();\n    let status = 0;\n    const mainFrame = this.page.mainFrame();\n    const onResponse = (response) => {\n      try {\n        if (response.request().resourceType() === 'document' && response.frame() === mainFrame) {\n          status = response.status();\n          this.lastResponse = { status, headers: response.headers(), url: response.url() };\n        }\n      } catch (error) {}\n    };\n    this.page.on('response', onResponse);\n    this.lastResponse = null;\n    try {\n      const response = await this.page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000, referer });\n      if (response) status = response.status();\n    } catch (error) {}\n    let lastClick = 0;\n    let iframeSeenAt = 0;\n    let clicks = 0;\n    let widgetClicked = false;\n    let stable = 0;\n    const firstClickDelay = this.firstClickDelay + randomInt(-800, 1200);\n    let result = null;\n    while (Date.now() - start < this.timeout) {\n      const current = await this.snapshot();\n      if (current.blocked) {\n        result = { ok: false, reason: 'cf-blocked' + (current.code ? ' ' + current.code : ''), code: current.code, url: current.url, status };\n        break;\n      }\n      if (!current.pending) {\n        stable += 1;\n        if (stable >= 2) {\n          if (!widgetClicked) {\n            const box = await this.findChallengeIframe(true);\n            if (box) {\n              widgetClicked = true;\n              await sleep(randomInt(1500, 3200));\n              await this.clickBox(box);\n            }\n          }\n          const cookies = await this.page.cookies();\n          result = {\n            ok: true,\n            url: current.url,\n            title: current.title,\n            status,\n            clicks,\n            clearance: cookies.some((c) => c.name === 'cf_clearance'),\n            elapsed: Date.now() - start\n          };\n          break;\n        }\n      } else {\n        stable = 0;\n        const now = Date.now();\n        if (current.box) {\n          if (!iframeSeenAt) iframeSeenAt = now;\n          const dwell = now - iframeSeenAt;\n          const sinceClick = now - lastClick;\n          if (clicks === 0 && dwell >= firstClickDelay) {\n            lastClick = now;\n            clicks += 1;\n            await this.clickBox(current.box);\n          } else if (clicks > 0 && sinceClick >= this.retryClickDelay) {\n            if (clicks >= this.maxClicks) {\n              clicks = 0;\n              iframeSeenAt = 0;\n              lastClick = now;\n              await this.page.reload({ waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});\n            } else {\n              lastClick = now;\n              clicks += 1;\n              await this.clickBox(current.box);\n            }\n          }\n        } else {\n          iframeSeenAt = 0;\n        }\n      }\n      await sleep(this.pollInterval);\n    }\n    this.page.off('response', onResponse);\n    if (result) return result;\n    return { ok: false, reason: 'cf-timeout', url: this.page.url(), status };\n  }\n\n  async html() {\n    try {\n      return await this.page.content();\n    } catch (error) {\n      return '';\n    }\n  }\n\n  async token() {\n    const suffix = this.deviceToken();\n    try {\n      return await this.page.evaluate((s) => {\n        const m = document.cookie.match(/(?:^|;\\s*)XSRF-TOKEN=([^;]+)/);\n        if (!m) return null;\n        const raw = decodeURIComponent(m[1]);\n        return raw.slice(0, 39) + '#' + s;\n      }, suffix);\n    } catch (error) {\n      return null;\n    }\n  }\n\n  async postJson(url, payload) {\n    const tok = await this.token();\n    const res = await this.page.evaluate(async (u, body, t) => {\n      const headers = {\n        'Content-Type': 'application/json',\n        'Accept': '*/*',\n        'X-Requested-With': 'XMLHttpRequest',\n        'ngrok-skip-browser-warning': 'true',\n        'Sec-Fetch-Site': 'same-origin',\n        'Sec-Fetch-Mode': 'cors',\n        'Sec-Fetch-Dest': 'empty'\n      };\n      if (t) headers['X-Token-Auth'] = t;\n      const r = await fetch(u, { method: 'POST', credentials: 'include', headers, body: JSON.stringify(body) });\n      const text = await r.text();\n      return { status: r.status, text };\n    }, url, payload, tok);\n    let data = null;\n    try { data = JSON.parse(res.text); } catch (error) {}\n    if (res.status >= 400 || !data) {\n      throw new Error(url + ' ' + res.status + ': ' + res.text.slice(0, 160));\n    }\n    return data;\n  }\n\n  async viewport() {\n    try {\n      return await this.page.evaluate(() => ({ width: window.innerWidth, height: window.innerHeight }));\n    } catch (error) {\n      return { width: 420, height: 838 };\n    }\n  }\n\n  async clickContinue() {\n    try {\n      return await this.page.evaluate(() => {\n        const label = /continue|lanjut|get link|klaim|claim|lewati|skip|go to link|buka link|open link|download/i;\n        const nodes = Array.from(document.querySelectorAll('button, a, input[type=\"button\"], input[type=\"submit\"], div[role=\"button\"]'));\n        for (const node of nodes) {\n          const text = String(node.innerText || node.value || '').trim();\n          if (!text || text.length > 48) continue;\n          if (!label.test(text)) continue;\n          if (node.disabled) continue;\n          const rect = node.getBoundingClientRect();\n          if (rect.width < 24 || rect.height < 12) continue;\n          node.click();\n          return text;\n        }\n        return null;\n      });\n    } catch (error) {\n      return null;\n    }\n  }\n\n  async close() {\n    if (!this.session) return;\n    await this.session.browser.close().catch(() => {});\n    this.session = null;\n    this.page = null;\n    this.cursor = null;\n    this.cdp = null;\n  }\n}\n\nasync function resolve(startUrl, options = {}) {\n  const start = Date.now();\n  const input = /^https?:\\/\\//i.test(startUrl.trim()) ? startUrl.trim() : 'https://' + startUrl.trim();\n  const r = new Resolver({ headless: options.headless, timeout: options.timeout, debug: options.debug });\n  const hops = [];\n  await r.init();\n  try {\n    const solved = await r.solve(input);\n    if (!solved.ok) {\n      return { input, error: solved.reason, cf: solved.code || null, finalUrl: solved.url, transport: 'browser', hops: 0, elapsed_ms: Date.now() - start };\n    }\n    let html = await r.html();\n    let current = r.page.url();\n    hops.push({ url: current, type: 'http', status: solved.status, clearance: solved.clearance });\n\n    const sl = detectSafelink(html);\n    const gateway = new URL(sl ? sl.action : current, current).origin;\n\n    if (sl) {\n      const alias = sl.alias ? '&alias=' + encodeURIComponent(sl.alias) : '';\n      const redirectUrl = gateway + '/redirect.php?ray_id=' + encodeURIComponent(sl.rayId) + alias;\n      const visit = await r.solve(redirectUrl, current);\n      if (!visit.ok) {\n        return { input, error: visit.reason, cf: visit.code || null, finalUrl: visit.url, transport: 'browser', hops: hops.length, elapsed_ms: Date.now() - start };\n      }\n      hops.push({ url: r.page.url(), type: 'redirect', status: visit.status });\n\n      await sleep(randomInt(700, 1400));\n      const step1 = await r.postJson(gateway + '/api/session', { _token: await r.token() });\n      if (typeof step1.step !== 'undefined') hops.push({ url: gateway + '/api/session', type: 'api', step: step1.step });\n\n      await sleep(randomInt(700, 1400));\n      const verify = await r.postJson(gateway + '/api/verify', { _a: 0 });\n      if (!verify.target) throw new Error('verify tanpa target');\n\n      let target = verify.target;\n      if (!/^https?:\\/\\//i.test(target)) target = new URL(target, gateway).href;\n      const r3 = await r.solve(target, r.page.url());\n      if (!r3.ok) {\n        return { input, error: r3.reason, cf: r3.code || null, finalUrl: r3.url, transport: 'browser', hops: hops.length, elapsed_ms: Date.now() - start };\n      }\n      const r3Html = await r.html();\n      const early = extractFinalFromHtml(r3Html);\n      if (early && isFinalDestination(early)) {\n        hops.push({ url: early, type: 'final' });\n        return { input, ok: true, finalUrl: early, transport: 'browser', hops: hops.length, history: hops, elapsed_ms: Date.now() - start };\n      }\n\n      await sleep(randomInt(900, 1800));\n      const step2 = await r.postJson(gateway + '/api/session', { _token: await r.token() });\n      if (typeof step2.step !== 'undefined') hops.push({ url: gateway + '/api/session', type: 'api', step: step2.step });\n\n      await sleep(randomInt(1300, 2600));\n      const vp = await r.viewport();\n      const key = process.env.SFL_KEY ? Number(process.env.SFL_KEY) : randomInt(400, 1000);\n      const payload = { key, size: `${(vp.width + key) * 2}.${(vp.height + key) * 2}`, ado: null };\n      const go = await r.postJson(gateway + '/api/go', payload);\n      if (!go.url) throw new Error('go tanpa url');\n\n      let readyUrl = go.url;\n      if (!/^https?:\\/\\//i.test(readyUrl)) readyUrl = new URL(readyUrl, gateway).href;\n      hops.push({ url: readyUrl, type: 'ready' });\n\n      const r6 = await r.solve(readyUrl, r.page.url());\n      if (!r6.ok) {\n        return { input, error: r6.reason, cf: r6.code || null, finalUrl: r6.url, transport: 'browser', hops: hops.length, elapsed_ms: Date.now() - start };\n      }\n      const r6Html = await r.html();\n      const direct = extractFinalFromHtml(r6Html);\n      if (direct && isFinalDestination(direct)) {\n        hops.push({ url: direct, type: 'final' });\n        return { input, ok: true, finalUrl: direct, transport: 'browser', hops: hops.length, history: hops, elapsed_ms: Date.now() - start };\n      }\n      const clickTarget = extractClickTarget(r6Html);\n      if (clickTarget) {\n        hops.push({ url: clickTarget, type: 'final' });\n        return { input, ok: true, finalUrl: clickTarget, transport: 'browser', hops: hops.length, history: hops, elapsed_ms: Date.now() - start };\n      }\n      const label = await r.clickContinue();\n      if (label) {\n        await sleep(2500);\n        const landed = r.page.url();\n        if (isFinalDestination(landed)) {\n          hops.push({ url: landed, type: 'final' });\n          return { input, ok: true, finalUrl: landed, transport: 'browser', hops: hops.length, history: hops, elapsed_ms: Date.now() - start };\n        }\n      }\n      if (isFinalDestination(readyUrl)) {\n        hops.push({ url: readyUrl, type: 'final' });\n        return { input, ok: true, finalUrl: readyUrl, transport: 'browser', hops: hops.length, history: hops, elapsed_ms: Date.now() - start };\n      }\n      throw new Error('ready page tanpa destination');\n    }\n\n    const final = extractFinalFromHtml(html);\n    if (final && isFinalDestination(final)) {\n      hops.push({ url: final, type: 'final' });\n      return { input, ok: true, finalUrl: final, transport: 'browser', hops: hops.length, history: hops, elapsed_ms: Date.now() - start };\n    }\n    if (isFinalDestination(current)) {\n      return { input, ok: true, finalUrl: current, transport: 'browser', hops: hops.length, history: hops, elapsed_ms: Date.now() - start };\n    }\n    throw new Error('tidak ada safelink maupun destination di halaman');\n  } catch (e) {\n    return { input, error: e.message, finalUrl: r.page ? r.page.url() : input, transport: 'browser', hops: hops.length, elapsed_ms: Date.now() - start };\n  } finally {\n    await r.close();\n  }\n}\n\nmodule.exports = { resolve, Resolver, classifyCloudflare, isFinalDestination, extractFinalFromHtml, detectSafelink };\n\nif (require.main === module) {\n  const args = process.argv.slice(2);\n  const url = args.find((a) => !a.startsWith('--'));\n  const timeoutArg = args.find((a) => a.startsWith('--timeout='));\n  const options = {\n    headless: args.includes('--headless'),\n    debug: args.includes('--debug'),\n    timeout: timeoutArg ? Number(timeoutArg.slice('--timeout='.length)) : 120000\n  };\n  if (!url) {\n    console.error('usage: node sfl-full.js <url> [--headless] [--debug] [--timeout=120000]');\n    process.exit(1);\n  }\n  resolve(url, options).then((r) => {\n    console.log(JSON.stringify(r, null, 2));\n    if (r.error) process.exitCode = 1;\n  });\n}",
@@ -14358,12 +14359,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341333325,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxoqnkdm66bc49",
           "u": "admin",
           "t": "liat code nya ada yang kepotong ga",
@@ -14380,12 +14381,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341384938,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxoqojehe897a2",
           "u": "930b561126e9",
           "t": "aman",
@@ -14402,12 +14403,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341430329,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxoqpnvf60a8ff",
           "u": "admin",
           "t": "sfl kan ad CF sekarang",
@@ -14424,12 +14425,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341482779,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxoqr4zmac8a01",
           "u": "930b561126e9",
           "t": "iya makanya pake puppeteer-real-browser",
@@ -14446,12 +14447,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341551618,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxoqrv24db40fc",
           "u": "930b561126e9",
           "t": "kalo masih kena uam gw revisi",
@@ -14468,12 +14469,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341585404,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxoqsdflbaeb58",
           "u": "admin",
           "t": "sek",
@@ -14490,12 +14491,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341609217,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxoqt2kk6892b2",
           "u": "admin",
           "t": "besok buka web chat ini lagi nanti gw kasih tau work ga nya",
@@ -14512,12 +14513,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341641796,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxoqthxk19156d",
           "u": "930b561126e9",
           "t": "okeh",
@@ -14534,15 +14535,38 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797341661704,
           "exp": 0
+        },
+        {
+          "id": "mxp8h02i4c4089",
+          "u": "admin",
+          "t": "eror di debug",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797371311770,
+          "exp": 0
         }
       ],
-      "lastTs": 1797341661704,
+      "lastTs": 1797371311770,
       "timer": 0,
-      "unread": {}
+      "unread": {
+        "930b561126e9": 1
+      }
     },
     "d_930b561126e9_bot": {
       "id": "d_930b561126e9_bot",
@@ -14932,12 +14956,6 @@
   ],
   "stats": {
     "daily": {
-      "2026-10-28": {
-        "m": 123,
-        "c": 17,
-        "u": 13,
-        "g": 2
-      },
       "2026-10-29": {
         "m": 18,
         "c": 0,
@@ -15170,6 +15188,12 @@
         "m": 37,
         "c": 0,
         "u": 2,
+        "g": 0
+      },
+      "2026-12-16": {
+        "m": 1,
+        "c": 0,
+        "u": 0,
         "g": 0
       }
     }
