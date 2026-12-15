@@ -14898,9 +14898,31 @@
           "s": 0,
           "ts": 1797346463300,
           "exp": 1797371663300
+        },
+        {
+          "id": "mxotomi946463f",
+          "u": "bot",
+          "t": "✅ .tiktok\n━━━━━━━━━━━━━━━━\n• Title: Apakah kita bisa menggendong 3 immortal ini\n• Duration: 117\n• Cover: https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oAfWqejUIsDLVWTENGFfiIZFDb6yIAC3CzEoJA~tplv-tiktokx-cropcenter-q:300:400:q70.jpeg?dr=8596&refresh_token=v3_cbc6006d&x-expires=1797429600&x-signature=PRGjp9f0ZOTvXyFy7Dq0X4nuyJ4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1d1a97fc&idc=useast5&biz_tag=tt_video&s=AWEME_DETAIL&sc=cover\n• Music title: original sound - biagi.mastyc02\n▸ Downloads\n  ▸ No watermark\n    • Url: https://v19.tiktokcdn-us.com/e2b837396130a747f9d8b4d76c716f7b/6b21a976/video/tos/alisg/tos-alisg-pve-0037c001/oEzJnDfIbLFCDjifIA3WyoWHGMjeLA0gEEVCQd/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=812&ft=6-lyqjju9owxRR5JN3PE5Wsl9cA8Gdy-NLrO3PXTXmoag3&mime_type=video_mp4&rc=NDpmZGQ6OjhlOmVnOjk7N0Bpam1laHU5cnI0ZjMzODczNEBiXzUuMy5hXzMxLzAvXzVeYSNhcTZmMmRrY19hLS1kMTF…",
+          "i": "",
+          "v": "",
+          "vd": "f266e9d16b4b76f2a2b6.mp4",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797346473201,
+          "exp": 1797371673201
         }
       ],
-      "lastTs": 1797346463300,
+      "lastTs": 1797346473201,
       "timer": 0,
       "unread": {
         "bot": 10
@@ -15824,7 +15846,7 @@
         "g": 0
       },
       "2026-12-15": {
-        "m": 36,
+        "m": 37,
         "c": 0,
         "u": 2,
         "g": 0
