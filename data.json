@@ -7267,15 +7267,19 @@
       "passEnc": "v1.MCELNN2fpb03vXx7.5XwgJMcs3lBCNCGEUaS0gw.00YfO6K6rov45LDetWg1v0Wg",
       "apikey": "rin_b81fdb6cae2acf5884",
       "cap": "free",
+      "vipUntil": null,
       "ip": "103.126.174.39",
       "regIp": "103.126.174.39",
       "createdAt": "2026-12-15T05:12:55.280Z",
       "lastLogin": "2026-12-15T05:12:55.280Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
-        "start": 0,
-        "hits": 0,
-        "reacts": 0
+        "start": 1797311847947,
+        "hits": 1,
+        "reacts": 1
       }
     }
   }
