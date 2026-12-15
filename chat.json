@@ -14722,12 +14722,61 @@
           "s": 0,
           "ts": 1797326208596,
           "exp": 1797351408596
+        },
+        {
+          "id": "mxohml23576033",
+          "u": "f71a34319c0c",
+          "t": ".tiktok",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797326222619,
+          "exp": 1797351422619
+        },
+        {
+          "id": "mxohmlbx668b66",
+          "u": "bot",
+          "t": "⚠️ Parameter belum lengkap untuk .tiktok\n\nWajib diisi: url\nCara pakai: .tiktok <url>\nContoh: .tiktok https://vt.tiktok.com/xxxxx/",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": ".help tiktok",
+              "c": ".help tiktok"
+            }
+          ],
+          "s": 0,
+          "ts": 1797326222973,
+          "exp": 1797351422973
         }
       ],
-      "lastTs": 1797326208596,
+      "lastTs": 1797326222973,
       "timer": 0,
       "unread": {
-        "bot": 7
+        "bot": 8
       }
     }
   },
@@ -15341,7 +15390,7 @@
         "g": 0
       },
       "2026-12-15": {
-        "m": 15,
+        "m": 17,
         "c": 0,
         "u": 1,
         "g": 0
