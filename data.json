@@ -6524,9 +6524,9 @@
       "regIp": "114.125.41.85",
       "createdAt": "2026-12-08T03:06:33.449Z",
       "lastLogin": "2026-12-08T03:06:33.449Z",
-      "banned": false,
-      "bannedAt": null,
-      "bannedReason": "",
+      "banned": true,
+      "bannedAt": "2026-12-15T12:41:10.905Z",
+      "bannedReason": "IP 114.125.59.166 dipakai untuk mendaftar akun baru",
       "extra": 0,
       "window": {
         "start": 1797257660872,
@@ -7297,6 +7297,24 @@
       "banned": false,
       "bannedAt": null,
       "bannedReason": "",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
+    },
+    "shiroyukijs@gmail.com": {
+      "name": "Shiro Yuki",
+      "email": "shiroyuki.js@gmail.com",
+      "pass": "s1$d8ddf18b858817b1c067393d669edac5$9c5ca13b709a7d60b60d98c8662f905b853ba00b295e8041f972b5cba721107f",
+      "passEnc": "v1.JP0WslSABVpWfemk.IpWSdRk8XiOC4cGcW-pfBw.4Cls80OtfdS3OJzJoNtY",
+      "apikey": "rin_64a7b8eeefd43c6d82",
+      "cap": "free",
+      "ip": "114.125.59.166",
+      "regIp": "114.125.59.166",
+      "createdAt": "2026-12-15T12:41:10.905Z",
+      "lastLogin": "2026-12-15T12:41:10.905Z",
       "extra": 0,
       "window": {
         "start": 0,
