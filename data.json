@@ -7531,15 +7531,19 @@
       "passEnc": "v1.e7yRdOTKGQjgZ3gs.tY587A0FCALQw1NMlt4NoA.lHcTOeEsIngdhvd4F14j",
       "apikey": "rin_d47a52d03d5e51478b",
       "cap": "free",
+      "vipUntil": null,
       "ip": "103.121.100.183",
       "regIp": "103.121.100.183",
       "createdAt": "2026-12-16T17:51:45.878Z",
       "lastLogin": "2026-12-16T17:51:45.878Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
-        "start": 0,
-        "hits": 0,
-        "reacts": 0
+        "start": 1797443595930,
+        "hits": 1,
+        "reacts": 1
       }
     }
   }
