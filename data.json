@@ -7457,6 +7457,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "armift42@gmail.com": {
+      "name": "armi",
+      "email": "armift42@gmail.com",
+      "pass": "s1$58f9c5570ed08fa02eff0b9a61d348f1$9046b277086873ce47d16f0a72a3bee579c7b49142d9d2888c6d5fb6dc87dd00",
+      "passEnc": "v1.b2KgGnAwa5aPSkXR.fHbcfkjsSQXjGSjItjMGQw.8Dwzsff9",
+      "apikey": "rin_b499ad19fc5bbcf690",
+      "cap": "free",
+      "ip": "114.10.144.136",
+      "regIp": "114.10.144.136",
+      "createdAt": "2026-12-16T13:57:46.441Z",
+      "lastLogin": "2026-12-16T13:57:46.441Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
