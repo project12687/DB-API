@@ -26,6 +26,11 @@
     },
     "blocked": {},
     "users": {
+      "c24550b94559": {
+        "n": 2,
+        "first": 1797384428977,
+        "last": 1797384437544
+      },
       "f71a34319c0c": {
         "n": 7,
         "first": 1797326155700,
@@ -145,11 +150,6 @@
         "n": 12,
         "first": 1794435748277,
         "last": 1794435861900
-      },
-      "c24550b94559": {
-        "n": 2,
-        "first": 1797384428977,
-        "last": 1797384437544
       }
     },
     "stats": {
@@ -6717,6 +6717,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxpgb7p0963cc5",
           "u": "c24550b94559",
           "t": "min ada ga endpoint mp4 to url?, maaf saya member baru",
@@ -6733,12 +6734,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797384478644,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxpij3sk187a08",
           "u": "admin",
           "t": "ada di kategt bagian upload",
@@ -6760,12 +6761,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797388206068,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxpij6ktc2e5df",
           "u": "admin",
           "t": "kategori",
@@ -6782,7 +6783,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797388209677,
           "exp": 0
@@ -14505,6 +14505,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxp8h02i4c4089",
           "u": "admin",
           "t": "eror di debug",
@@ -14521,12 +14522,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797371311770,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxp8h1xa42b581",
           "u": "admin",
           "t": "waiting for dynamic debugging port in chrome-err.log",
@@ -14543,7 +14544,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797371314174,
           "exp": 0
@@ -14572,229 +14572,7 @@
         "bot",
         "c24550b94559"
       ],
-      "msgs": [
-        {
-          "id": "mxpg9w4vb4eade",
-          "u": "bot",
-          "t": "Halo, juhari! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 472 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [
-            {
-              "l": "📋 Menu",
-              "c": ".menu"
-            },
-            {
-              "l": "🎨 AI Image",
-              "c": ".menu aiimage"
-            },
-            {
-              "l": "🤖 AI Chat",
-              "c": ".menu ai"
-            },
-            {
-              "l": "📥 Downloader",
-              "c": ".menu download"
-            }
-          ],
-          "s": 0,
-          "ts": 1797384417007,
-          "exp": 1797409617007
-        },
-        {
-          "id": "mxpga5387352a3",
-          "u": "c24550b94559",
-          "t": ".menu",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [],
-          "s": 0,
-          "ts": 1797384428612,
-          "exp": 1797409628612
-        },
-        {
-          "id": "mxpga5de2b69ad",
-          "u": "bot",
-          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, juhari! 👋\n│ 472 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 52  ➜  .menu ai\n🎨 AI Image · 52  ➜  .menu aiimage\n🐉 Donghive · 3  ➜  .menu donghive\n🎞️ Veloflix · 4  ➜  .menu veloflix\n🖼️ Canvas · 79  ➜  .menu canvas\n📥 Downloader · 39  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 17  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 28  ➜  .menu search\n🕵️ Stalker · 16  ➜  .menu stalker\n🧰 Tools · 55  ➜  .menu tools\n☁️ Uploader · 17  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 9  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [
-            {
-              "l": "🤖 AI Chat",
-              "c": ".menu ai"
-            },
-            {
-              "l": "🎨 AI Image",
-              "c": ".menu aiimage"
-            },
-            {
-              "l": "🐉 Donghive",
-              "c": ".menu donghive"
-            },
-            {
-              "l": "🎞️ Veloflix",
-              "c": ".menu veloflix"
-            },
-            {
-              "l": "🖼️ Canvas",
-              "c": ".menu canvas"
-            },
-            {
-              "l": "📥 Downloader",
-              "c": ".menu download"
-            },
-            {
-              "l": "🎲 Fun",
-              "c": ".menu fun"
-            },
-            {
-              "l": "🎮 Game",
-              "c": ".menu game"
-            },
-            {
-              "l": "📰 Info",
-              "c": ".menu info"
-            },
-            {
-              "l": "📖 Komik",
-              "c": ".menu komik"
-            },
-            {
-              "l": "📗 Komiku",
-              "c": ".menu komiku"
-            },
-            {
-              "l": "🛠️ Maker",
-              "c": ".menu maker"
-            },
-            {
-              "l": "🔎 Search",
-              "c": ".menu search"
-            },
-            {
-              "l": "🕵️ Stalker",
-              "c": ".menu stalker"
-            },
-            {
-              "l": "🧰 Tools",
-              "c": ".menu tools"
-            },
-            {
-              "l": "☁️ Uploader",
-              "c": ".menu upload"
-            },
-            {
-              "l": "📦 Anichi",
-              "c": ".menu anichi"
-            },
-            {
-              "l": "📦 Animepahe",
-              "c": ".menu animepahe"
-            },
-            {
-              "l": "📦 Bypass",
-              "c": ".menu bypass"
-            },
-            {
-              "l": "📦 Melolo",
-              "c": ".menu melolo"
-            },
-            {
-              "l": "📦 Nimegami",
-              "c": ".menu nimegami"
-            }
-          ],
-          "s": 0,
-          "ts": 1797384428978,
-          "exp": 1797409628978
-        },
-        {
-          "id": "mxpgabpl7830f1",
-          "u": "c24550b94559",
-          "t": ".menu upload",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [],
-          "s": 0,
-          "ts": 1797384437193,
-          "exp": 1797409637193
-        },
-        {
-          "id": "mxpgabzfb82329",
-          "u": "bot",
-          "t": "☁️ UPLOADER · 17 perintah\nUpload file ke hosting dan dapatkan link.\n━━━━━━━━━━━━━━━━\n1. .aceimg 📷\n    Upload gambar ke AceImg lalu dapat link langsung\n2. .aisense 📷\n    Upload file ke AISense lalu dapat link langsung\n3. .alyaurl 📷\n    Upload file ke Alyaurl lalu dapat link langsung\n4. .deploy 📷\n    Upload file lalu dapat link permanen yang siap dibagikan menggunakan…\n5. .fileditch 📷\n    Upload file ke FileDitch lalu dapat link langsung\n6. .kappa 📷\n    Upload file ke kappa.lol, link permanen\n7. .nekohime 📷\n    Upload file ke cdn.nekohime.site lalu dapat link langsung\n8. .picsurf 📷\n    Upload gambar ke pic.surf lalu dapat link langsung\n9. .poners 📷\n    Upload gambar, video, audio, pdf, zip dan file lain ke pone.rs lalu d…\n10. .quax 📷\n    Upload gambar, video, audio, pdf, zip dan file lain, lalu dapat link…\n11. .tmpfiles 📷\n    Upload file ke tmpfiles.org, hasilnya link download langsung\n12. .top4top 📷\n    Upload file ke Top4top lalu dapat link langsung permanen\n13. .uguu 📷\n    Upload file ke Uguu lalu dapat link langsung\n14. .upload-text <text>\n    Upload teks atau kode ke server lalu dapat link langsung (raw) yang b…\n15. .uploadee 📷\n    Upload gambar atau file ke Upload.ee lalu dapat link langsung permane…\n━━━━━━━━━━━━━━━━\nHalaman 1/2 · ketik .menu upload 2\nDetail perintah: .help <perintah>",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu upload 2"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
-          "s": 0,
-          "ts": 1797384437547,
-          "exp": 1797409637547
-        }
-      ],
+      "msgs": [],
       "lastTs": 1797384437547,
       "timer": 0,
       "unread": {
