@@ -3969,6 +3969,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "e1428f34295c": {
+      "key": "riezallofficial@gmail.com",
+      "username": "Rizaldev Inc.",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1797463736017,
+      "updatedAt": 1797463736017,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -6690,6 +6711,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxq1igmy856206",
           "u": "c24550b94559",
           "t": "tapi habis upload mp4 dan dapat kan link itu link nya ga bisa di buka, malah ada html akhirnya",
@@ -6711,12 +6733,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797420088762,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxq2qr0h2614e2",
           "u": "admin",
           "t": "banyak tuh uploader tinggal tes aja",
@@ -6738,12 +6760,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797422155073,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxq2vd29e1f2b6",
           "u": "c24550b94559",
           "t": "yang mana min, tadi saya ambil salah satu, tapi masih dpt link nya, itu link ga membuka video, dan akhirnya juga mp4.html gitu",
@@ -6760,12 +6782,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797422370273,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxq3dnal299467",
           "u": "admin",
           "t": "di luar logika ini",
@@ -6787,7 +6809,6 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797423223341,
           "exp": 0
@@ -14990,12 +15011,6 @@
   ],
   "stats": {
     "daily": {
-      "2026-10-29": {
-        "m": 18,
-        "c": 0,
-        "u": 9,
-        "g": 1
-      },
       "2026-10-30": {
         "m": 39,
         "c": 16,
@@ -15228,6 +15243,12 @@
         "m": 14,
         "c": 0,
         "u": 3,
+        "g": 0
+      },
+      "2026-12-17": {
+        "m": 0,
+        "c": 0,
+        "u": 1,
         "g": 0
       }
     }
