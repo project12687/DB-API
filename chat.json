@@ -14562,6 +14562,58 @@
       "lastTs": 1797341305714,
       "timer": 0,
       "unread": {}
+    },
+    "d_bot_c24550b94559": {
+      "id": "d_bot_c24550b94559",
+      "type": "dm",
+      "mem": [
+        "bot",
+        "c24550b94559"
+      ],
+      "msgs": [
+        {
+          "id": "mxpg9w4vb4eade",
+          "u": "bot",
+          "t": "Halo, juhari! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 472 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "📋 Menu",
+              "c": ".menu"
+            },
+            {
+              "l": "🎨 AI Image",
+              "c": ".menu aiimage"
+            },
+            {
+              "l": "🤖 AI Chat",
+              "c": ".menu ai"
+            },
+            {
+              "l": "📥 Downloader",
+              "c": ".menu download"
+            }
+          ],
+          "s": 0,
+          "ts": 1797384417007,
+          "exp": 1797409617007
+        }
+      ],
+      "lastTs": 1797384417007,
+      "timer": 0,
+      "unread": {}
     }
   },
   "blocked": {
@@ -15174,7 +15226,7 @@
         "g": 0
       },
       "2026-12-16": {
-        "m": 2,
+        "m": 3,
         "c": 0,
         "u": 3,
         "g": 0
