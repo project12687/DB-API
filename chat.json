@@ -4021,33 +4021,6 @@
       "msgs": [
         {
           "bt": [],
-          "id": "mvx56q0n7974fd",
-          "u": "a2577d8d0484",
-          "t": "@Rin bikin room chat kaya gini databasenya pake apaan?",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [
-            {
-              "id": "admin",
-              "n": "Rin"
-            }
-          ],
-          "s": 0,
-          "ts": 1793495958071,
-          "exp": 0
-        },
-        {
-          "bt": [],
           "id": "mvx72uye6f4a7b",
           "u": "admin",
           "t": "firebase",
@@ -6833,9 +6806,36 @@
           "s": 0,
           "ts": 1797485454992,
           "exp": 0
+        },
+        {
+          "id": "mxr4jzr1dfbb16",
+          "u": "admin",
+          "t": "buat anti limit aja pake endpoint am dan ada fitur lainnya kayak Netflix token dan rch lebih puas vote juga",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": {
+            "id": "mxr4fhjkb8a49e",
+            "w": "4b9433e33497",
+            "t": "vip buat apa bang",
+            "k": ""
+          },
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797485665213,
+          "exp": 0
         }
       ],
-      "lastTs": 1797485454992,
+      "lastTs": 1797485665213,
       "timer": 0,
       "unread": {}
     },
@@ -15267,7 +15267,7 @@
         "g": 0
       },
       "2026-12-17": {
-        "m": 1,
+        "m": 2,
         "c": 0,
         "u": 2,
         "g": 0
