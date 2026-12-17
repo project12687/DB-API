@@ -5,11 +5,22 @@
     "totalMs": 77703
   },
   "vote": {
-    "success": 29,
+    "success": 30,
     "failed": 21,
-    "totalMs": 49728
+    "totalMs": 49963
   },
   "history": [
+    {
+      "id": "4a6406",
+      "type": "vote",
+      "status": "success",
+      "ms": 235,
+      "link": "https://whatsapp.com/channel/0029VbCquHxKWEKx2W9D5G0e/232",
+      "arg": "a (server 1)",
+      "note": "Berhasil diproses WhatsApp.",
+      "source": "api",
+      "at": "2026-12-17T12:25:04.567Z"
+    },
     {
       "id": "f48073",
       "type": "vote",
@@ -1098,18 +1109,7 @@
       "note": "Berhasil diproses WhatsApp.",
       "source": "api",
       "at": "2026-12-14T09:32:38.036Z"
-    },
-    {
-      "id": "762c2f",
-      "type": "vote",
-      "status": "success",
-      "ms": 261,
-      "link": "https://whatsapp.com/channel/0029VbEXD3t9hXF8AQbuqo3V/228",
-      "arg": "b (server 1)",
-      "note": "Berhasil diproses WhatsApp.",
-      "source": "api",
-      "at": "2026-12-14T09:32:37.777Z"
     }
   ],
-  "updatedAt": "2026-12-17T12:23:39.231Z"
+  "updatedAt": "2026-12-17T12:25:04.567Z"
 }
