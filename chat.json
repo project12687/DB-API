@@ -14684,6 +14684,7 @@
       ],
       "msgs": [
         {
+          "bt": [],
           "id": "mxrk1u5n77c4ff",
           "u": "0c29c77e3a97",
           "t": "Halo min",
@@ -14700,12 +14701,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797511692011,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxrk2854e53647",
           "u": "0c29c77e3a97",
           "t": "Api key ku kok ga bisa dipake ya",
@@ -14722,12 +14723,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797511710136,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxrk5gwkca4de2",
           "u": "0c29c77e3a97",
           "t": "",
@@ -14744,12 +14745,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797511861460,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxrk5ni2a111ea",
           "u": "0c29c77e3a97",
           "t": "",
@@ -14766,12 +14767,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797511870010,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxrkh6ap0a0a02",
           "u": "admin",
           "t": "lawak beda lagi lah itu harus buy VIP rch nanti dapat apikey nua",
@@ -14788,7 +14789,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797512407585,
           "exp": 0
@@ -14809,6 +14809,7 @@
       ],
       "msgs": [
         {
+          "bt": [],
           "id": "mxrkilcj434e17",
           "u": "3d12eb2b0e9f",
           "t": "gabisa tuh wok, udah gw bandingin sama api lain",
@@ -14825,12 +14826,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797512473747,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxrl6f3w76018e",
           "u": "admin",
           "t": "iyaa juga ya",
@@ -14847,12 +14848,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797513585404,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxrm939zd5bfaa",
           "u": "3d12eb2b0e9f",
           "t": "ip vps: 49.12.82.34",
@@ -14869,12 +14870,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797515389655,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxrmcgzv303ee9",
           "u": "admin",
           "t": "ga ada",
@@ -14891,12 +14892,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797515547403,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxrmchrt314ce0",
           "u": "3d12eb2b0e9f",
           "t": "lah itu kalo bisa fetch mah ga bakal gw chat wok, web api lain juga bisa2 aja",
@@ -14918,12 +14919,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797515548409,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxrmcwa90bb889",
           "u": "admin",
           "t": "bisa di buat fitur jga",
@@ -14940,12 +14941,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797515567217,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxrmd4y7eeef0f",
           "u": "admin",
           "t": "cuma lu doang kayak gitu",
@@ -14962,12 +14963,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797515578447,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxrmdn3o47abc9",
           "u": "3d12eb2b0e9f",
           "t": "coba buatin whitelist ip di web nya",
@@ -14984,12 +14985,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797515601972,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxrmetfzd8dd18",
           "u": "3d12eb2b0e9f",
           "t": "vps temen gw Nat sama Region eu juga ga bisa fetch",
@@ -15006,12 +15007,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797515656847,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxrmhoen8b6971",
           "u": "3d12eb2b0e9f",
           "t": "kena klodpler bot attack",
@@ -15028,7 +15029,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797515790287,
           "exp": 0
@@ -15036,9 +15036,7 @@
       ],
       "lastTs": 1797515790287,
       "timer": 0,
-      "unread": {
-        "admin": 3
-      }
+      "unread": {}
     }
   },
   "blocked": {
