@@ -2352,7 +2352,7 @@
         "pins": [],
         "muted": [],
         "clr": {},
-        "rr": 1796295582503,
+        "rr": 1797489361919,
         "swm": "",
         "swp": "br"
       }
@@ -6759,6 +6759,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxr4fhjkb8a49e",
           "u": "4b9433e33497",
           "t": "vip buat apa bang",
@@ -6775,12 +6776,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797485454992,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxr4jzr1dfbb16",
           "u": "admin",
           "t": "buat anti limit aja pake endpoint am dan ada fitur lainnya kayak Netflix token dan rch lebih puas vote juga",
@@ -6802,12 +6803,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797485665213,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxr6r85bf0325e",
           "u": "70e8dbfb6615",
           "t": "Hai",
@@ -6824,7 +6825,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797489361919,
           "exp": 0
