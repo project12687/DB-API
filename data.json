@@ -7545,6 +7545,24 @@
         "hits": 1,
         "reacts": 1
       }
+    },
+    "akunplaystorekosongsatu@gmail.com": {
+      "name": "Cengzi",
+      "email": "akunplaystorekosongsatu@gmail.com",
+      "pass": "s1$d4dba769b05ce22ad5095f46c630c8ae$e1297372e88b956471f2cd7f8201c541a56e09ae2dc6a73a004699a7d608bd1c",
+      "passEnc": "v1.iDk0q-7L67V9z4ux.HlWcvxowsMjgnKBOJR-dZA.oL7qOKRm",
+      "apikey": "rin_4db8fb08d07badd584",
+      "cap": "free",
+      "ip": "180.252.227.246",
+      "regIp": "180.252.227.246",
+      "createdAt": "2026-12-17T00:36:38.926Z",
+      "lastLogin": "2026-12-17T00:36:38.926Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
