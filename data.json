@@ -5782,8 +5782,8 @@
       "extra": 0,
       "window": {
         "start": 1797424016237,
-        "hits": 1,
-        "reacts": 0
+        "hits": 2,
+        "reacts": 1
       }
     },
     "ojisan192@gmail.com": {
@@ -7553,10 +7553,14 @@
       "passEnc": "v1.iDk0q-7L67V9z4ux.HlWcvxowsMjgnKBOJR-dZA.oL7qOKRm",
       "apikey": "rin_4db8fb08d07badd584",
       "cap": "free",
+      "vipUntil": null,
       "ip": "180.252.227.246",
       "regIp": "180.252.227.246",
       "createdAt": "2026-12-17T00:36:38.926Z",
       "lastLogin": "2026-12-17T00:36:38.926Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
         "start": 0,
