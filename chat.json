@@ -4032,6 +4032,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "861567a4a413": {
+      "key": "ardiyantoputramayfarlando2905@gmail.com",
+      "username": "d^=b[,7'",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1797527513099,
+      "updatedAt": 1797527513099,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -15493,12 +15514,6 @@
   ],
   "stats": {
     "daily": {
-      "2026-10-30": {
-        "m": 39,
-        "c": 16,
-        "u": 7,
-        "g": 2
-      },
       "2026-10-31": {
         "m": 19,
         "c": 0,
@@ -15731,6 +15746,12 @@
         "m": 18,
         "c": 0,
         "u": 3,
+        "g": 0
+      },
+      "2026-12-18": {
+        "m": 0,
+        "c": 0,
+        "u": 1,
         "g": 0
       }
     }
