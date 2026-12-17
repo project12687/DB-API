@@ -7589,6 +7589,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "hitoudeveloper@gmail.com": {
+      "name": "Hitou",
+      "email": "hitoudeveloper@gmail.com",
+      "pass": "s1$a1c3ad7d45034a9a8c930e07ddc08e52$96475306e9afa9cd415dc60f32e88839650c4d3d347ce88c283b4f877a97d1c3",
+      "passEnc": "v1.fm5zhYh3uzziG3y7.7r0LHXtRfQdRqjZkf8Yd9A.F45hQLDh35_iFX8",
+      "apikey": "rin_1073bab050564d148a",
+      "cap": "free",
+      "ip": "103.84.230.17",
+      "regIp": "103.84.230.17",
+      "createdAt": "2026-12-17T05:27:18.157Z",
+      "lastLogin": "2026-12-17T05:27:18.157Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
