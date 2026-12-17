@@ -1492,8 +1492,8 @@
       "extra": 0,
       "window": {
         "start": 1797449246814,
-        "hits": 8,
-        "reacts": 2
+        "hits": 9,
+        "reacts": 3
       }
     },
     "frennkysz@gmail.com": {
@@ -7553,10 +7553,14 @@
       "passEnc": "v1.cUQHcmE78Eyxx2PR.ey0fxD66XtmpbGeFpwwrig.NXyQEbEgY7Be",
       "apikey": "rin_ab32992358caa3bc53",
       "cap": "free",
+      "vipUntil": null,
       "ip": "2404:c0:960a:720e:27a9:4c13:7cac:d477",
       "regIp": "2404:c0:960a:720e:27a9:4c13:7cac:d477",
       "createdAt": "2026-12-17T12:55:26.399Z",
       "lastLogin": "2026-12-17T12:55:26.399Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
         "start": 0,
