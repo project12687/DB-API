@@ -7567,6 +7567,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "banduk@gmail.com": {
+      "name": "Banduk",
+      "email": "banduk@gmail.com",
+      "pass": "s1$9745d3c0c3625918e3ea91a687a7a393$d5a22f6b83e57b61aad2737e9da7b2d72d30c3015cd32040129d29e07b11bc64",
+      "passEnc": "v1.ZV6AdrunxK0OU4lA.Z8_IeHVskeNAPp62RFWbKQ.E2HyrnL-P28caw",
+      "apikey": "rin_525a20058646501bb5",
+      "cap": "free",
+      "ip": "2001:448a:70b0:7cb6:2c61:3e0:8e8:b3bc",
+      "regIp": "2001:448a:70b0:7cb6:2c61:3e0:8e8:b3bc",
+      "createdAt": "2026-12-17T03:37:30.961Z",
+      "lastLogin": "2026-12-17T03:37:30.961Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
