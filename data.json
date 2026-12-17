@@ -7545,6 +7545,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "mandcute123@gmail.com": {
+      "name": "Ali",
+      "email": "mand.cute123@gmail.com",
+      "pass": "s1$f595994fac2bbcb5002040ec82bba31a$a24ef2da7f9646ac2388b535fe50173a5c443303d7ee402c92dfaf1863793f41",
+      "passEnc": "v1.cUQHcmE78Eyxx2PR.ey0fxD66XtmpbGeFpwwrig.NXyQEbEgY7Be",
+      "apikey": "rin_ab32992358caa3bc53",
+      "cap": "free",
+      "ip": "2404:c0:960a:720e:27a9:4c13:7cac:d477",
+      "regIp": "2404:c0:960a:720e:27a9:4c13:7cac:d477",
+      "createdAt": "2026-12-17T12:55:26.399Z",
+      "lastLogin": "2026-12-17T12:55:26.399Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
