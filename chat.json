@@ -14620,6 +14620,18 @@
       "unread": {
         "bot": 2
       }
+    },
+    "d_70e8dbfb6615_c24550b94559": {
+      "id": "d_70e8dbfb6615_c24550b94559",
+      "type": "dm",
+      "mem": [
+        "70e8dbfb6615",
+        "c24550b94559"
+      ],
+      "msgs": [],
+      "lastTs": 0,
+      "timer": 0,
+      "unread": {}
     }
   },
   "blocked": {
