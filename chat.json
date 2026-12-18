@@ -27,9 +27,9 @@
     "blocked": {},
     "users": {
       "c24550b94559": {
-        "n": 3,
+        "n": 4,
         "first": 1797384428977,
-        "last": 1797620568969
+        "last": 1797620581239
       },
       "f71a34319c0c": {
         "n": 7,
@@ -153,7 +153,7 @@
       }
     },
     "stats": {
-      "total": 196,
+      "total": 197,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -171,10 +171,10 @@
         "2026-12-07": 3,
         "2026-12-15": 7,
         "2026-12-16": 2,
-        "2026-12-19": 1
+        "2026-12-19": 2
       },
       "cmds": {
-        "menu": 128,
+        "menu": 129,
         "help": 7,
         "gpt": 6,
         "fakedana": 4,
@@ -14915,12 +14915,65 @@
           "s": 0,
           "ts": 1797620568970,
           "exp": 1797645768970
+        },
+        {
+          "id": "mxtcvpcof8cbba",
+          "u": "c24550b94559",
+          "t": ".menu search",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797620580888,
+          "exp": 1797645780888
+        },
+        {
+          "id": "mxtcvpmh230d95",
+          "u": "bot",
+          "t": "🔎 SEARCH · 28 perintah\nPencarian lagu, video, stiker, resep, dan lainnya.\n━━━━━━━━━━━━━━━━\n1. .amfinder <url>\n    Cari preset Alight Motion (link preset 5MB dan XML) dari link video e…\n2. .apkmod <text>\n    Cari aplikasi dan game MOD APK di liteapks\n3. .capcut-comment <url>\n    Ambil daftar komentar dari template CapCut lewat link template atau I…\n4. .cariloker <q>\n    Cari lowongan kerja remote atau work from home dari Himalayas berdasa…\n5. .cc-search <q>\n    Mencari template video di CapCut berdasarkan kata kunci, lengkap deng…\n6. .cekplat <plat>\n    Cek wilayah, daerah, dan kantor Samsat dari plat nomor kendaraan Indo…\n7. .emas\n    Harga emas dunia dan estimasi harga Antam per gram lengkap dengan gra…\n8. .github-srch <q>\n    Mencari file di GitHub berdasarkan kata kunci, lengkap dengan info fi…\n9. .google <q>\n    Cari berita dan informasi terbaru dari Google, lengkap dengan sumber,…\n10. .ihsg\n    Info IHSG (Indeks Harga Saham Gabungan) terkini lengkap dengan grafik…\n11. .kodepos <q>\n    Cek kode pos Indonesia berdasarkan nama kelurahan, desa, atau kecamat…\n12. .lyrics <q>\n    Mencari lirik lagu berdasarkan judul (bisa ditambah nama artis)\n13. .nasa-landsat <name>\n    Tulis namamu dengan potongan citra satelit NASA Landsat\n14. .npm <q>\n    Mencari package di NPM registry berdasarkan kata kunci\n15. .pinterest <q>\n    Mencari gambar dan video di Pinterest berdasarkan kata kunci yang dim…\n━━━━━━━━━━━━━━━━\nHalaman 1/2 · ketik .menu search 2\nDetail perintah: .help <perintah>",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu search 2"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1797620581241,
+          "exp": 1797645781241
         }
       ],
-      "lastTs": 1797620568970,
+      "lastTs": 1797620581241,
       "timer": 0,
       "unread": {
-        "bot": 3
+        "bot": 4
       }
     },
     "d_70e8dbfb6615_c24550b94559": {
@@ -15982,7 +16035,7 @@
         "g": 0
       },
       "2026-12-19": {
-        "m": 3,
+        "m": 5,
         "c": 0,
         "u": 1,
         "g": 0
