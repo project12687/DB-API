@@ -1,8 +1,8 @@
 {
   "rch": {
     "success": 130,
-    "failed": 70,
-    "totalMs": 88633
+    "failed": 71,
+    "totalMs": 128974
   },
   "vote": {
     "success": 37,
@@ -10,6 +10,17 @@
     "totalMs": 52381
   },
   "history": [
+    {
+      "id": "44345b",
+      "type": "rch",
+      "status": "failed",
+      "ms": 40341,
+      "link": "https://whatsapp.com/channel/0029Vafim2P77qVNwRFY173w/562",
+      "arg": "🥀,🍂 (server 1)",
+      "note": "Tidak ada balasan dari WhatsApp dalam 40 detik.",
+      "source": "api",
+      "at": "2026-12-18T06:52:41.064Z"
+    },
     {
       "id": "01d203",
       "type": "rch",
@@ -1098,18 +1109,7 @@
       "note": "WhatsApp bot belum terhubung. Admin perlu pairing lewat bot Telegram.",
       "source": "api",
       "at": "2026-12-16T00:20:16.555Z"
-    },
-    {
-      "id": "384123",
-      "type": "rch",
-      "status": "failed",
-      "ms": 0,
-      "link": "https://whatsapp.com/channel/0029Vb2XAbm1NCrZHf9l2j3K/18032",
-      "arg": "😱,🔥,🥳,🥰 (server 1)",
-      "note": "WhatsApp bot belum terhubung. Admin perlu pairing lewat bot Telegram.",
-      "source": "api",
-      "at": "2026-12-16T00:20:16.458Z"
     }
   ],
-  "updatedAt": "2026-12-18T03:41:12.131Z"
+  "updatedAt": "2026-12-18T06:52:41.064Z"
 }
