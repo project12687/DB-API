@@ -7861,15 +7861,19 @@
       "passEnc": "v1.9TrWenlWOLNmyv5H.Vrj47rKtmCvVOy9g0lH0Qg._O4M7Ty1yXRk1TE",
       "apikey": "rin_34e5e73e9aaa6786af",
       "cap": "free",
+      "vipUntil": null,
       "ip": "2400:9800:6ea:5aa2:18f2:50a0:1cb8:b6a",
       "regIp": "2400:9800:6ea:5aa2:18f2:50a0:1cb8:b6a",
       "createdAt": "2026-12-18T10:43:32.269Z",
       "lastLogin": "2026-12-18T10:43:32.269Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
-        "start": 0,
-        "hits": 0,
-        "reacts": 0
+        "start": 1797590742513,
+        "hits": 1,
+        "reacts": 1
       }
     }
   }
