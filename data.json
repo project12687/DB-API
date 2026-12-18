@@ -1970,9 +1970,9 @@
       "regIp": "103.186.90.12",
       "createdAt": "2026-10-26T11:42:53.467Z",
       "lastLogin": "2026-10-26T11:42:53.467Z",
-      "banned": false,
-      "bannedAt": null,
-      "bannedReason": "",
+      "banned": true,
+      "bannedAt": "2026-12-18T03:51:35.750Z",
+      "bannedReason": "IP 103.186.90.12 dipakai untuk mendaftar akun baru",
       "extra": 0,
       "window": {
         "start": 0,
@@ -7671,6 +7671,24 @@
       "banned": false,
       "bannedAt": null,
       "bannedReason": "",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
+    },
+    "kontolzo@gmail.com": {
+      "name": "kntl",
+      "email": "kontolzo@gmail.com",
+      "pass": "s1$91d251b4f86debbff84bc6e59fdc5126$0e46be876a2906de7b61c3feefa6cd5ffbcdc96c30a30a7eda6a27bd2901d92e",
+      "passEnc": "v1.t4uuUAPK92U1e2xD.aAUKIA-fDOvSA9eXK9j9oA.nX3n9mU6WVPejQ",
+      "apikey": "rin_1a7ce754308f2ae243",
+      "cap": "free",
+      "ip": "103.186.90.12",
+      "regIp": "103.186.90.12",
+      "createdAt": "2026-12-18T03:51:35.750Z",
+      "lastLogin": "2026-12-18T03:51:35.750Z",
       "extra": 0,
       "window": {
         "start": 0,
