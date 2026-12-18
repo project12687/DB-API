@@ -4137,6 +4137,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "b9b0f4e5b1b4": {
+      "key": "tkurumiofficial@gmail.com",
+      "username": "masha",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1797616935699,
+      "updatedAt": 1797616935699,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -15556,12 +15577,6 @@
   ],
   "stats": {
     "daily": {
-      "2026-10-31": {
-        "m": 19,
-        "c": 0,
-        "u": 11,
-        "g": 0
-      },
       "2026-11-01": {
         "m": 34,
         "c": 6,
@@ -15794,6 +15809,12 @@
         "m": 11,
         "c": 0,
         "u": 5,
+        "g": 0
+      },
+      "2026-12-19": {
+        "m": 0,
+        "c": 0,
+        "u": 1,
         "g": 0
       }
     }
