@@ -3444,9 +3444,9 @@
       "regIp": "45.251.6.225",
       "createdAt": "2026-11-01T03:00:23.136Z",
       "lastLogin": "2026-11-01T03:00:23.136Z",
-      "banned": false,
-      "bannedAt": null,
-      "bannedReason": "",
+      "banned": true,
+      "bannedAt": "2026-12-18T16:58:47.882Z",
+      "bannedReason": "IP 45.251.6.225 dipakai untuk mendaftar akun baru",
       "extra": 0,
       "window": {
         "start": 1793589058294,
@@ -7891,6 +7891,24 @@
       "banned": false,
       "bannedAt": null,
       "bannedReason": "",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
+    },
+    "missmoon0546@gmail.com": {
+      "name": "Yoshi",
+      "email": "missmoon0546@gmail.com",
+      "pass": "s1$779687d7d28c96941d3e871990de2af8$e65865b865295b889155d8f2cef171607d4eaa553aee2fb09799d808afa22e88",
+      "passEnc": "v1.1rrnLgETulnlQWyO.a2yTAdJoHotjvf1G-FFWjw.ktdrfd1JheWE1E3ifj8l",
+      "apikey": "rin_b941d8f94159c9eba5",
+      "cap": "free",
+      "ip": "45.251.6.225",
+      "regIp": "45.251.6.225",
+      "createdAt": "2026-12-18T16:58:47.882Z",
+      "lastLogin": "2026-12-18T16:58:47.882Z",
       "extra": 0,
       "window": {
         "start": 0,
