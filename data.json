@@ -7699,6 +7699,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "ilmitopplyer@gmail.com": {
+      "name": "Krozz",
+      "email": "ilmitopplyer@gmail.com",
+      "pass": "s1$8a415eaa23e392dfcd7d7914229cd260$04a519a5c782d9580087f5bad51e5d35621b24a3c84f678a176e6a7ae7fe7419",
+      "passEnc": "v1.gWVeIKAaL8HUGPrQ.ypSIgNYJBbUfTcHV9gHgGQ.FA_kGGE-gA",
+      "apikey": "rin_c87e5640a8a40d2113",
+      "cap": "free",
+      "ip": "103.255.156.38",
+      "regIp": "103.255.156.38",
+      "createdAt": "2026-12-18T04:21:50.185Z",
+      "lastLogin": "2026-12-18T04:21:50.185Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
