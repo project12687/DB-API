@@ -7875,6 +7875,24 @@
         "hits": 1,
         "reacts": 1
       }
+    },
+    "askarafasyajelekbanget@gmail.com": {
+      "name": "Ahsan",
+      "email": "askarafasyajelekbanget@gmail.com",
+      "pass": "s1$4be1ba9c7f9133f23e5f90a9dcc20308$a357331d873f695c726d536680b3513d90fb4e2dd71d48cb5b722946cdead818",
+      "passEnc": "v1.w0_lf2CG78xsRd-i.nJ2JOylM01_BOSDXQz8BTw.KNVKiIbsH8_gKEQ",
+      "apikey": "rin_f6a6a2410fbc4bd3d8",
+      "cap": "free",
+      "ip": "125.163.232.126",
+      "regIp": "125.163.232.126",
+      "createdAt": "2026-12-18T13:59:28.095Z",
+      "lastLogin": "2026-12-18T13:59:28.095Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
