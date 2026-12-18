@@ -7721,6 +7721,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "zuccherocuan@gmail.com": {
+      "name": "zucchero",
+      "email": "zuccherocuan@gmail.com",
+      "pass": "s1$b67938bc46b3454afbacfdf751461ca1$f6f124a4c4213f68978505d01c1e3f317bc3bedc82d102edf4412401710ab2fe",
+      "passEnc": "v1.r6iZIU5WK432Qg7e.h5cVLQ543ZB-vr8pf_RD1Q.E5DDlHjMhmfdSF7O8-YA",
+      "apikey": "rin_538c9976d391b54001",
+      "cap": "free",
+      "ip": "61.5.25.249",
+      "regIp": "61.5.25.249",
+      "createdAt": "2026-12-18T05:04:05.361Z",
+      "lastLogin": "2026-12-18T05:04:05.361Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
