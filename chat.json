@@ -14896,11 +14896,35 @@
           "s": 0,
           "ts": 1797654007443,
           "exp": 0
+        },
+        {
+          "id": "mxtwsicg1c5ce7",
+          "u": "930b561126e9",
+          "t": "const { Ayosolve } = require(\"solveku\");\n\nconst solver = new Ayosolve({ headless: true });\nconst res = await solver.turnstileMin({\n  url: \"https://zelapi.eu.cc/login\",\n  sitekey: \"0x4AAAAAAGDxOob1VEVOSu5B\",\n  timeoutMs: 60000,\n});\nconsole.log(res.value, res.success);",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797654024160,
+          "exp": 0
         }
       ],
-      "lastTs": 1797654007443,
+      "lastTs": 1797654024160,
       "timer": 0,
-      "unread": {}
+      "unread": {
+        "admin": 1
+      }
     },
     "d_930b561126e9_bot": {
       "id": "d_930b561126e9_bot",
@@ -16266,7 +16290,7 @@
         "g": 0
       },
       "2026-12-19": {
-        "m": 23,
+        "m": 24,
         "c": 0,
         "u": 3,
         "g": 0
