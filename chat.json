@@ -15159,12 +15159,34 @@
           "s": 0,
           "ts": 1797654565589,
           "exp": 0
+        },
+        {
+          "id": "mxtx45s0f025cb",
+          "u": "930b561126e9",
+          "t": "const { Ayosolve } = require(\"ayosolve\");\n\nconst SITEKEY = \"0x4AAAAAADNEi_2N24gpQqY0\";\nconst PAGE_URL = \"https://izen.lol/\";\nconst API_URL = \"https://izen.lol/api/bypass\";\n\nconst targetUrl = process.argv[2];\nif (!targetUrl) {\n    console.log(JSON.stringify({ status: \"error\", message: \"usage: node izen.js <url>\" }));\n    process.exit(1);\n}\n\n(async () => {\n    const solver = new Ayosolve({ headless: true });\n    try {\n        const result = await solver.turnstileMin({\n            url: PAGE_URL,\n            sitekey: SITEKEY,\n        });\n\n        if (!result.value || result.value === \"CAPTCHA_FAIL\") {\n            throw new Error(\"gagal mendapatkan token Turnstile\");\n        }\n\n        const resp = await fetch(API_URL, {\n            method: \"POST\",\n            headers: {\n                \"Content-Type\": \"application/json\",\n                \"User-Agent\": \"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\",\n                \"Origin\": \"https://izen.lol\",\n                \"Referer\": \"https://izen.lol/\",\n            },\n            body: JSON.stringify({\n                url: targetUrl,\n                captchaToken: result.value,\n            }),\n        });\n\n        const data = await resp.json();\n        console.log(JSON.stringify(data));\n    } catch (err) {\n        console.log(JSON.stringify({ status: \"error\", message: err.message }));\n        process.exit(1);\n    } finally {\n        await solver.close();\n    }\n})();",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797654567744,
+          "exp": 0
         }
       ],
-      "lastTs": 1797654565589,
+      "lastTs": 1797654567744,
       "timer": 0,
       "unread": {
-        "admin": 4
+        "admin": 5
       }
     },
     "d_930b561126e9_bot": {
@@ -16562,7 +16584,7 @@
         "g": 0
       },
       "2026-12-19": {
-        "m": 34,
+        "m": 35,
         "c": 0,
         "u": 4,
         "g": 0
