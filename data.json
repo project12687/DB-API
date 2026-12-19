@@ -7949,10 +7949,32 @@
       "passEnc": "v1.REuI8CJoRb0YNhLc.tR43LzVqU3NqeXSRm_m-Fw.jdvJggDQ6yS-n5J9Lw",
       "apikey": "rin_cb25f09a2cc7f4b29a",
       "cap": "free",
+      "vipUntil": null,
       "ip": "103.141.108.154",
       "regIp": "103.141.108.154",
       "createdAt": "2026-12-19T01:12:23.125Z",
       "lastLogin": "2026-12-19T01:12:23.125Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
+    },
+    "mathaoduoyu@gmail.com": {
+      "name": "mathaoduoyu",
+      "email": "mathaoduoyu@gmail.com",
+      "pass": "s1$1530353b37f5e993b1934c5e64f67872$58f4a0aadd2a06ddc26347f2126377a5f3071a57cefc9572d56d58fb4956d6e5",
+      "passEnc": "v1.R_oHb-EUSzd0GeKD.l0BuXYbtQkf1DkS3in_GTg.nSzd5u4M6Ij573f0F-20Dw",
+      "apikey": "rin_306f0716d0774c9dc2",
+      "cap": "free",
+      "ip": "114.12.1.94",
+      "regIp": "114.12.1.94",
+      "createdAt": "2026-12-19T01:24:51.867Z",
+      "lastLogin": "2026-12-19T01:24:51.867Z",
       "extra": 0,
       "window": {
         "start": 0,
