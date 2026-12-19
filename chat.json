@@ -4159,6 +4159,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "435ca081b77e": {
+      "key": "ya7977517@gmail.com",
+      "username": "Adit Ya",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1797647518073,
+      "updatedAt": 1797647518073,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -6723,6 +6744,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxsa35xb8e84f1",
           "u": "c24550b94559",
           "t": "@Rin kok yt download mp4/mp3 gabisa ya, terblokir mulu",
@@ -6744,12 +6766,12 @@
               "n": "Rin"
             }
           ],
-          "bt": [],
           "s": 0,
           "ts": 1797555423935,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxsa6xm1994fed",
           "u": "c24550b94559",
           "t": "",
@@ -6766,12 +6788,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797555599785,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxsa8hhg545cef",
           "u": "admin",
           "t": "loh itu mah dari web yt nya bukan web gw",
@@ -6793,12 +6815,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797555672196,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxsa8r5x9332e2",
           "u": "admin",
           "t": "gw mah bisa' aja",
@@ -6815,12 +6837,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797555684741,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxsa9sorf126c3",
           "u": "c24550b94559",
           "t": "emang kalau buat fitur itu bisa? ga error?",
@@ -6837,12 +6859,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797555733371,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxsag4c59bfddd",
           "u": "admin",
           "t": "bisa aja",
@@ -6859,12 +6881,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797556028405,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxsbrgfh52718a",
           "u": "c08ad8da3873",
           "t": "pa",
@@ -6881,12 +6903,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797558236909,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxsdyd42b1fca5",
           "u": "c24550b94559",
           "t": "error cuy, ga ke download",
@@ -6908,12 +6930,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797561918434,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxskh67t2c7350",
           "u": "5964e5e8dbba",
           "t": ".removebg",
@@ -6935,12 +6957,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797572873657,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxskhv9oe7b4b1",
           "u": "5964e5e8dbba",
           "t": "yeah",
@@ -6957,7 +6979,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797572906124,
           "exp": 0
@@ -14749,22 +14770,6 @@
       ],
       "msgs": [
         {
-          "id": "mxtcvcp0dc437d",
-          "u": "bot",
-          "t": "Halo, juhari! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 476 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "📋 Menu",
@@ -14783,11 +14788,28 @@
               "c": ".menu download"
             }
           ],
+          "id": "mxtcvcp0dc437d",
+          "u": "bot",
+          "t": "Halo, juhari! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 476 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1797620564484,
           "exp": 1797645764484
         },
         {
+          "bt": [],
           "id": "mxtcvfvo3dfd0b",
           "u": "c24550b94559",
           "t": ".menu",
@@ -14804,28 +14826,11 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797620568612,
           "exp": 1797645768612
         },
         {
-          "id": "mxtcvg5m12cad6",
-          "u": "bot",
-          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, juhari! 👋\n│ 476 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 52  ➜  .menu ai\n🎨 AI Image · 52  ➜  .menu aiimage\n🐉 Donghive · 3  ➜  .menu donghive\n🎞️ Veloflix · 4  ➜  .menu veloflix\n🖼️ Canvas · 82  ➜  .menu canvas\n📥 Downloader · 39  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 17  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 28  ➜  .menu search\n🕵️ Stalker · 16  ➜  .menu stalker\n🧰 Tools · 56  ➜  .menu tools\n☁️ Uploader · 17  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 9  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "🤖 AI Chat",
@@ -14912,11 +14917,28 @@
               "c": ".menu nimegami"
             }
           ],
+          "id": "mxtcvg5m12cad6",
+          "u": "bot",
+          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, juhari! 👋\n│ 476 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 52  ➜  .menu ai\n🎨 AI Image · 52  ➜  .menu aiimage\n🐉 Donghive · 3  ➜  .menu donghive\n🎞️ Veloflix · 4  ➜  .menu veloflix\n🖼️ Canvas · 82  ➜  .menu canvas\n📥 Downloader · 39  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 17  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 28  ➜  .menu search\n🕵️ Stalker · 16  ➜  .menu stalker\n🧰 Tools · 56  ➜  .menu tools\n☁️ Uploader · 17  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 9  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1797620568970,
           "exp": 1797645768970
         },
         {
+          "bt": [],
           "id": "mxtcvpcof8cbba",
           "u": "c24550b94559",
           "t": ".menu search",
@@ -14933,12 +14955,21 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797620580888,
           "exp": 1797645780888
         },
         {
+          "bt": [
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu search 2"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "mxtcvpmh230d95",
           "u": "bot",
           "t": "🔎 SEARCH · 28 perintah\nPencarian lagu, video, stiker, resep, dan lainnya.\n━━━━━━━━━━━━━━━━\n1. .amfinder <url>\n    Cari preset Alight Motion (link preset 5MB dan XML) dari link video e…\n2. .apkmod <text>\n    Cari aplikasi dan game MOD APK di liteapks\n3. .capcut-comment <url>\n    Ambil daftar komentar dari template CapCut lewat link template atau I…\n4. .cariloker <q>\n    Cari lowongan kerja remote atau work from home dari Himalayas berdasa…\n5. .cc-search <q>\n    Mencari template video di CapCut berdasarkan kata kunci, lengkap deng…\n6. .cekplat <plat>\n    Cek wilayah, daerah, dan kantor Samsat dari plat nomor kendaraan Indo…\n7. .emas\n    Harga emas dunia dan estimasi harga Antam per gram lengkap dengan gra…\n8. .github-srch <q>\n    Mencari file di GitHub berdasarkan kata kunci, lengkap dengan info fi…\n9. .google <q>\n    Cari berita dan informasi terbaru dari Google, lengkap dengan sumber,…\n10. .ihsg\n    Info IHSG (Indeks Harga Saham Gabungan) terkini lengkap dengan grafik…\n11. .kodepos <q>\n    Cek kode pos Indonesia berdasarkan nama kelurahan, desa, atau kecamat…\n12. .lyrics <q>\n    Mencari lirik lagu berdasarkan judul (bisa ditambah nama artis)\n13. .nasa-landsat <name>\n    Tulis namamu dengan potongan citra satelit NASA Landsat\n14. .npm <q>\n    Mencari package di NPM registry berdasarkan kata kunci\n15. .pinterest <q>\n    Mencari gambar dan video di Pinterest berdasarkan kata kunci yang dim…\n━━━━━━━━━━━━━━━━\nHalaman 1/2 · ketik .menu search 2\nDetail perintah: .help <perintah>",
@@ -14955,16 +14986,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu search 2"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1797620581241,
           "exp": 1797645781241
@@ -15360,6 +15381,7 @@
       ],
       "msgs": [
         {
+          "bt": [],
           "id": "mxsbs41b84d462",
           "u": "c08ad8da3873",
           "t": "oi",
@@ -15376,7 +15398,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797558267503,
           "exp": 0
@@ -16037,7 +16058,7 @@
       "2026-12-19": {
         "m": 5,
         "c": 0,
-        "u": 1,
+        "u": 2,
         "g": 0
       }
     }
