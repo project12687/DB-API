@@ -8037,10 +8037,32 @@
       "passEnc": "v1.BvDpI3FGtXFvjBAF.3XjZ4YUe6mVd9iUZtl7Pwg.Fnf8-S85u9Qpk3mC",
       "apikey": "rin_d4eafe628dd27bca1a",
       "cap": "free",
+      "vipUntil": null,
       "ip": "103.105.78.217",
       "regIp": "103.105.78.217",
       "createdAt": "2026-12-19T02:23:54.542Z",
       "lastLogin": "2026-12-19T02:23:54.542Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
+    },
+    "ya7977517@gmail.com": {
+      "name": "Adit Ya",
+      "email": "ya7977517@gmail.com",
+      "pass": "s1$4667d7ee8228e9180604e4d383190641$f21895b5da1d766a17da5875d47155284c3ae9fcfab3ebc0a9f6016de9aa865e",
+      "passEnc": "v1.J9o5WonegjmC9ZZJ.wMB8xhFYeI--Kf4cQSbNkA.3kxplrsMydSpZVPV0Q",
+      "apikey": "rin_c40dcbc708d9177b9f",
+      "cap": "free",
+      "ip": "203.153.20.162",
+      "regIp": "203.153.20.162",
+      "createdAt": "2026-12-19T02:31:54.514Z",
+      "lastLogin": "2026-12-19T02:31:54.514Z",
       "extra": 0,
       "window": {
         "start": 0,
