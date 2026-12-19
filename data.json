@@ -3098,8 +3098,8 @@
       "extra": 0,
       "window": {
         "start": 1797648830155,
-        "hits": 4,
-        "reacts": 4
+        "hits": 5,
+        "reacts": 5
       }
     },
     "pagebot06@gmail.com": {
@@ -8169,10 +8169,14 @@
       "passEnc": "v1.EJYGz8vbBZu8xpg1.FLwU34aE-MDjMvoEuFjPMg.U8ELZnKUXBhG",
       "apikey": "rin_3c2a9d8d18a83d2b01",
       "cap": "free",
+      "vipUntil": null,
       "ip": "103.51.204.134",
       "regIp": "103.51.204.134",
       "createdAt": "2026-12-19T17:38:18.288Z",
       "lastLogin": "2026-12-19T17:38:18.288Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
         "start": 0,
