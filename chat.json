@@ -14787,12 +14787,34 @@
           "s": 0,
           "ts": 1797651248561,
           "exp": 0
+        },
+        {
+          "id": "mxtv5hr20683c4",
+          "u": "930b561126e9",
+          "t": "btw kalo mau nambah endpoint solve turnstile pake sitekey + web pake solveku aja",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797651270686,
+          "exp": 0
         }
       ],
-      "lastTs": 1797651248561,
+      "lastTs": 1797651270686,
       "timer": 0,
       "unread": {
-        "admin": 2
+        "admin": 3
       }
     },
     "d_930b561126e9_bot": {
@@ -16159,7 +16181,7 @@
         "g": 0
       },
       "2026-12-19": {
-        "m": 19,
+        "m": 20,
         "c": 0,
         "u": 2,
         "g": 0
