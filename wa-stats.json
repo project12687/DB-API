@@ -1,8 +1,8 @@
 {
   "rch": {
     "success": 172,
-    "failed": 85,
-    "totalMs": 354799
+    "failed": 86,
+    "totalMs": 354941
   },
   "vote": {
     "success": 45,
@@ -10,6 +10,17 @@
     "totalMs": 56743
   },
   "history": [
+    {
+      "id": "fba1ab",
+      "type": "rch",
+      "status": "failed",
+      "ms": 142,
+      "link": "https://whatsapp.com/channel/0029Vb9Jp480bIdj02Fbn72q/123",
+      "arg": "🗿,🔥,🙌🏻,🤔 (server 2)",
+      "note": "WhatsApp membalas gagal.",
+      "source": "api",
+      "at": "2026-12-20T13:38:24.162Z"
+    },
     {
       "id": "fff10d",
       "type": "rch",
@@ -1098,18 +1109,7 @@
       "note": "Berhasil diproses WhatsApp.",
       "source": "api",
       "at": "2026-12-17T12:54:08.633Z"
-    },
-    {
-      "id": "87475d",
-      "type": "rch",
-      "status": "success",
-      "ms": 55,
-      "link": "https://whatsapp.com/channel/0029VbBKFTBJUM2WuXLpKA1p/409",
-      "arg": "🔥 (server 2)",
-      "note": "Berhasil diproses WhatsApp.",
-      "source": "api",
-      "at": "2026-12-17T12:43:40.513Z"
     }
   ],
-  "updatedAt": "2026-12-20T13:38:24.021Z"
+  "updatedAt": "2026-12-20T13:38:24.162Z"
 }
