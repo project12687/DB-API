@@ -4306,6 +4306,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "aec54b6aee81": {
+      "key": "lycorisuzen@gmail.com",
+      "username": "Kai",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1797809008192,
+      "updatedAt": 1797809008192,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -7083,6 +7104,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxv9l8nh83d758",
           "u": "02fbc0340e75",
           "t": "jir ada roomchat",
@@ -7099,7 +7121,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797735986189,
           "exp": 0
@@ -15685,6 +15706,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu3cma45c3ce1",
           "u": "admin",
           "t": "sfl ya",
@@ -15701,12 +15723,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797665040076,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu3jcywce656a",
           "u": "930b561126e9",
           "t": "yup",
@@ -15723,12 +15745,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797665354600,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu4aa6i96d1bb",
           "u": "admin",
           "t": "malam gw test",
@@ -15745,7 +15767,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797666610698,
           "exp": 0
@@ -15912,6 +15933,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxug8f8d7ca0dc",
           "u": "0c29c77e3a97",
           "t": "Salah tempat ternyata, harus nya di premium yah 😅",
@@ -15928,12 +15950,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797686679324,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxujdxwyc66ec5",
           "u": "admin",
           "t": "iyaa",
@@ -15950,7 +15972,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797691975666,
           "exp": 0
@@ -16231,6 +16252,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxv2qqrm59376b",
           "u": "70e8dbfb6615",
           "t": "Apa",
@@ -16247,7 +16269,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797724485634,
           "exp": 0
@@ -16532,6 +16553,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxvz71dt2bf5ce",
           "u": "435ca081b77e",
           "t": "Pakai ai apa min",
@@ -16548,12 +16570,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797778993601,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxvz7mlz4fd75d",
           "u": "435ca081b77e",
           "t": "Gw dari kemaren belum bisa salin",
@@ -16570,12 +16592,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797779021111,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxvz854v5b4d95",
           "u": "435ca081b77e",
           "t": "Terus gw pakai hp w satu lagi tetep ga bisa di salin",
@@ -16592,12 +16614,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797779045119,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxvzc5xe478c58",
           "u": "admin",
           "t": "ya klo output Langsung gambar ya itu base 64",
@@ -16614,12 +16636,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797779232770,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxvzc8zt9dd0f4",
           "u": "admin",
           "t": "pake Claude",
@@ -16636,7 +16658,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797779236745,
           "exp": 0
@@ -16657,6 +16678,7 @@
       ],
       "msgs": [
         {
+          "bt": [],
           "id": "mxu4weelef84c9",
           "u": "424f4f03fd60",
           "t": "min",
@@ -16673,12 +16695,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797667642605,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu4wgob961736",
           "u": "424f4f03fd60",
           "t": "min",
@@ -16695,12 +16717,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797667645547,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu4wpusd86254",
           "u": "424f4f03fd60",
           "t": "mau beli vip yang permanen 17k kan",
@@ -16717,12 +16739,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797667657444,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu5a8kr857a92",
           "u": "admin",
           "t": "iyaa",
@@ -16739,12 +16761,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797668288235,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu5age74bf425",
           "u": "admin",
           "t": "18k sekarang gw lupa ganti",
@@ -16766,12 +16788,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797668298367,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu5fb6jd533c0",
           "u": "admin",
           "t": "kirim bukti TF + kirim Gmail yang terdaftar",
@@ -16788,12 +16810,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797668524891,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu5fo1ne57278",
           "u": "admin",
           "t": "pencet lama terus pilih unduh aja untuk gambar qris nya",
@@ -16810,12 +16832,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797668541563,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu756dv9ababd",
           "u": "424f4f03fd60",
           "t": "cara ambil link api nya kaya gimana",
@@ -16832,12 +16854,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797671411347,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu7g6t385c61e",
           "u": "admin",
           "t": "harus di coba dulu baru ada",
@@ -16854,12 +16876,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797671925111,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu7jvqa476297",
           "u": "424f4f03fd60",
           "t": "oke otw TF, ouh iya kalo yang permanen ini pake batasan apa ga",
@@ -16876,12 +16898,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797672097378,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu7mb1cf47ec3",
           "u": "admin",
           "t": "kecuali yang rch sama vote ada",
@@ -16898,12 +16920,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797672210528,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu7mwwk7e5fc5",
           "u": "424f4f03fd60",
           "t": "ouh oke min",
@@ -16920,12 +16942,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797672238868,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu7o5ge149fca",
           "u": "424f4f03fd60",
           "t": "ni min, gmailnya banggus888@gmail.com",
@@ -16942,12 +16964,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797672296606,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxu7r9s627ee14",
           "u": "admin",
           "t": "𝗩𝗜𝗣 𝗘𝗡𝗗𝗣𝗢𝗜𝗡𝗧 𝗗𝗢𝗡𝗘 ✅\n\n𝗨𝗦𝗘𝗥𝗡𝗔𝗠𝗘 : banggus\n𝗚𝗠𝗔𝗜𝗟 : banggus888@gmail.com\n𝗦𝗧𝗔𝗧𝗨𝗦 : 𝗩𝗜𝗣\n𝗘𝗫𝗣𝗜𝗥𝗘𝗗 : Permanen\n\n𝗨𝗥𝗟 :\nhttps://apiii-xrina.my.id/profil\n\nsilahkan refresh nanti jadi vip\n\n𝗡𝗢𝗧𝗘 :\nJika ketauan share fitur atau edopoint lain nya menggunakan apikey premium ini maka bakal kena delete,dan no refund",
@@ -16964,12 +16986,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797672442182,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxuhpo7s248212",
           "u": "424f4f03fd60",
           "t": "api endpoint kok ga bisa min untuk minta respon kalo di taro web lain",
@@ -16986,12 +17008,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797689163736,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxujdqq837974c",
           "u": "admin",
           "t": "bisaa",
@@ -17008,7 +17030,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797691966352,
           "exp": 0
@@ -17272,12 +17293,6 @@
   ],
   "stats": {
     "daily": {
-      "2026-11-02": {
-        "m": 13,
-        "c": 3,
-        "u": 3,
-        "g": 0
-      },
       "2026-11-03": {
         "m": 22,
         "c": 0,
@@ -17510,6 +17525,12 @@
         "m": 7,
         "c": 0,
         "u": 2,
+        "g": 0
+      },
+      "2026-12-21": {
+        "m": 0,
+        "c": 0,
+        "u": 1,
         "g": 0
       }
     }
