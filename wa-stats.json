@@ -1,8 +1,8 @@
 {
   "rch": {
     "success": 168,
-    "failed": 84,
-    "totalMs": 312538
+    "failed": 85,
+    "totalMs": 352879
   },
   "vote": {
     "success": 45,
@@ -10,6 +10,17 @@
     "totalMs": 56743
   },
   "history": [
+    {
+      "id": "40a237",
+      "type": "rch",
+      "status": "failed",
+      "ms": 40341,
+      "link": "https://whatsapp.com/channel/0029Vb84LzpEAKWFbqjQu13E/1481",
+      "arg": "💋,🔥,🍒,🌹 (server 1)",
+      "note": "Tidak ada balasan dari WhatsApp dalam 40 detik.",
+      "source": "api",
+      "at": "2026-12-20T10:37:04.091Z"
+    },
     {
       "id": "e20710",
       "type": "rch",
@@ -1098,18 +1109,7 @@
       "note": "Berhasil diproses WhatsApp.",
       "source": "api",
       "at": "2026-12-17T12:26:28.560Z"
-    },
-    {
-      "id": "d56e1b",
-      "type": "vote",
-      "status": "success",
-      "ms": 245,
-      "link": "https://whatsapp.com/channel/0029VbDv7WI4yltYtee2kH25/125",
-      "arg": "a (server 1)",
-      "note": "Berhasil diproses WhatsApp.",
-      "source": "api",
-      "at": "2026-12-17T12:26:28.361Z"
     }
   ],
-  "updatedAt": "2026-12-20T08:57:05.192Z"
+  "updatedAt": "2026-12-20T10:37:04.091Z"
 }
