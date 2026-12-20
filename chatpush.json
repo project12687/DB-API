@@ -144,18 +144,6 @@
         }
       },
       "at": 1797724542470
-    },
-    "f9e2ddd93539b127d167feb124cfbdf7": {
-      "uid": "02fbc0340e75",
-      "role": "u",
-      "sub": {
-        "endpoint": "https://jmt17.google.com/fcm/send/eZt2hZ2EfuI:APA91bH6xSYtpMCj1q1rl8MZ7wfHjsqdp8eFS-gcCoXuLC1PrUy9fKjFSwKSoyKhWoDl4C0Aki0InJWQdGolzoGxJ_FRAM403Aaa0krBNNixsQzdJNIMl27r2GGqWeYTT9XhF5J6-xWn",
-        "keys": {
-          "p256dh": "BM80RgFRO_7aeMxyBK5nz2QFekEgOnpo1YnxDypLsGtpC-ULP0-n8_49RFJvHYezq-mJDOoA_l04UdLXC_eKKfE",
-          "auth": "eItai1CCQqkU3IM-Dwyl9w"
-        }
-      },
-      "at": 1797736037759
     }
   }
 }
