@@ -3576,9 +3576,9 @@
       "regIp": "103.120.76.130",
       "createdAt": "2026-11-02T01:49:38.170Z",
       "lastLogin": "2026-11-02T01:49:38.170Z",
-      "banned": false,
-      "bannedAt": null,
-      "bannedReason": "",
+      "banned": true,
+      "bannedAt": "2026-12-21T10:53:56.628Z",
+      "bannedReason": "IP 103.120.76.130 dipakai untuk mendaftar akun baru",
       "extra": 0,
       "window": {
         "start": 0,
@@ -8397,6 +8397,24 @@
       "banned": false,
       "bannedAt": null,
       "bannedReason": "",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
+    },
+    "selverjepang70@gmail.com": {
+      "name": "Ino.Digital",
+      "email": "selverjepang70@gmail.com",
+      "pass": "s1$14c00b8132ae6d28dc4b32392832f288$bd6e2bc3ccf3b4897573134b6b5b1e38b6f5bea2e8a846c8ec406277d77bf0db",
+      "passEnc": "v1.mxjnMy9cmnuwXpdJ.cKWMp0UhSvfFLbNNI8wqCQ.jJwrxlrpBdHjlQ",
+      "apikey": "rin_64110a43e16b87bac1",
+      "cap": "free",
+      "ip": "103.120.76.130",
+      "regIp": "103.120.76.130",
+      "createdAt": "2026-12-21T10:53:56.628Z",
+      "lastLogin": "2026-12-21T10:53:56.628Z",
       "extra": 0,
       "window": {
         "start": 0,
