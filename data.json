@@ -7872,7 +7872,7 @@
       "extra": 0,
       "window": {
         "start": 1797852418411,
-        "hits": 403,
+        "hits": 404,
         "reacts": 1
       }
     },
@@ -8499,10 +8499,14 @@
       "passEnc": "v1.bOv0_QdMnpF2sc_J.48CI-LAWhycfd_Zi1HDNfQ.ZUH64oPBQ3M",
       "apikey": "rin_8605094fc32c5c28ad",
       "cap": "free",
+      "vipUntil": null,
       "ip": "2402:5680:9a31:b2f9::1",
       "regIp": "2402:5680:9a31:b2f9::1",
       "createdAt": "2026-12-21T23:23:48.692Z",
       "lastLogin": "2026-12-21T23:23:48.692Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
         "start": 0,
