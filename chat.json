@@ -4358,33 +4358,6 @@
       "msgs": [
         {
           "bt": [],
-          "id": "mw0suez0aa8e9b",
-          "u": "0ced869dcfa3",
-          "t": "Engga, bill nya tetep juli, gw udah tes di 2 akun sama semua, yang bagian prem",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": {
-            "id": "mw0rsrt589374a",
-            "w": "admin",
-            "t": "DONE FIX - am-send - am-verify ( bill November) ADD - /search/sticker-tiktok - /ai/deepsee",
-            "k": ""
-          },
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1793717093196,
-          "exp": 0
-        },
-        {
-          "bt": [],
           "id": "mw0suskl5a26d6",
           "u": "0ced869dcfa3",
           "t": "Sistemnya acak apa gimana bill nya",
@@ -7145,9 +7118,36 @@
           "s": 0,
           "ts": 1797735986189,
           "exp": 0
+        },
+        {
+          "id": "mxxasm3acc9fef",
+          "u": "b2f08a23f9af",
+          "t": "mau minta saran itu berbagi code fitur nya juga bang jangan api nya wkwkw",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": {
+            "id": "mw8k18zhd9e158",
+            "w": "admin",
+            "t": "nanti deh nyari",
+            "k": ""
+          },
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797858942166,
+          "exp": 0
         }
       ],
-      "lastTs": 1797735986189,
+      "lastTs": 1797858942166,
       "timer": 0,
       "unread": {}
     },
@@ -17549,7 +17549,7 @@
         "g": 0
       },
       "2026-12-21": {
-        "m": 0,
+        "m": 1,
         "c": 0,
         "u": 2,
         "g": 0
