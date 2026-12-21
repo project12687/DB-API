@@ -1,7 +1,7 @@
 {
   "rch": {
     "success": 196,
-    "failed": 108,
+    "failed": 109,
     "totalMs": 402998
   },
   "vote": {
@@ -10,6 +10,17 @@
     "totalMs": 58650
   },
   "history": [
+    {
+      "id": "52234b",
+      "type": "rch",
+      "status": "failed",
+      "ms": 0,
+      "link": "https://whatsapp.com/channel/0029VbBztUwCHDygeYqswm1h/106",
+      "arg": "🥀,😹,😋,🥰 (server 1)",
+      "note": "WhatsApp bot belum terhubung. Admin perlu pairing lewat bot Telegram.",
+      "source": "api",
+      "at": "2026-12-21T11:43:38.407Z"
+    },
     {
       "id": "2dab58",
       "type": "rch",
@@ -1098,18 +1109,7 @@
       "note": "Berhasil diproses WhatsApp.",
       "source": "api",
       "at": "2026-12-19T07:52:56.297Z"
-    },
-    {
-      "id": "4598d1",
-      "type": "rch",
-      "status": "success",
-      "ms": 345,
-      "link": "https://whatsapp.com/channel/0029Vb84LzpEAKWFbqjQu13E/1476",
-      "arg": "😭,🗿 (server 1)",
-      "note": "Berhasil diproses WhatsApp.",
-      "source": "api",
-      "at": "2026-12-19T07:52:55.991Z"
     }
   ],
-  "updatedAt": "2026-12-21T11:42:54.268Z"
+  "updatedAt": "2026-12-21T11:43:38.407Z"
 }
