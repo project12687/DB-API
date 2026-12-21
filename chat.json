@@ -4379,28 +4379,6 @@
       "msgs": [
         {
           "bt": [],
-          "id": "mw0szf0f83f3ea",
-          "u": "admin",
-          "t": "engga",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1793717326527,
-          "exp": 0
-        },
-        {
-          "bt": [],
           "id": "mw0szwsi862858",
           "u": "admin",
           "t": "November tuh udah 4 akun gw crate November demua",
@@ -7166,9 +7144,31 @@
           "s": 0,
           "ts": 1797867499233,
           "exp": 0
+        },
+        {
+          "id": "mxxfwfjf35d96c",
+          "u": "21dfec1cea87",
+          "t": "Cara buat room global/chat global kek gini gimana jir",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797867518379,
+          "exp": 0
         }
       ],
-      "lastTs": 1797867499233,
+      "lastTs": 1797867518379,
       "timer": 0,
       "unread": {}
     },
@@ -17570,7 +17570,7 @@
         "g": 0
       },
       "2026-12-21": {
-        "m": 2,
+        "m": 3,
         "c": 0,
         "u": 3,
         "g": 0
