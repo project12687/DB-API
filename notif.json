@@ -1,3 +1,14 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "21d09bd08a26b28d",
+      "type": "info",
+      "title": "Maintenance server",
+      "message": "Server rch dan vote maintenance pukul 11.50 WIB.  Server akan aktif pada sore hari, Terima kasih sudah bersabar.",
+      "link": "https://whatsapp.com/channel/0029Vb6EHtR5Ui2gHMW9zX2x",
+      "pinned": false,
+      "createdAt": "2026-12-21T04:58:29.249Z",
+      "expiresAt": null
+    }
+  ]
 }
