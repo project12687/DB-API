@@ -5,11 +5,22 @@
     "totalMs": 402998
   },
   "vote": {
-    "success": 50,
+    "success": 51,
     "failed": 23,
-    "totalMs": 58450
+    "totalMs": 58650
   },
   "history": [
+    {
+      "id": "9315a8",
+      "type": "vote",
+      "status": "success",
+      "ms": 200,
+      "link": "https://whatsapp.com/channel/0029VaAIaji7tkjEvJXidY2l/8866",
+      "arg": "b (server 2)",
+      "note": "Berhasil diproses WhatsApp.",
+      "source": "api",
+      "at": "2026-12-21T03:36:40.363Z"
+    },
     {
       "id": "276680",
       "type": "vote",
@@ -1098,18 +1109,7 @@
       "note": "Tidak ada balasan dari WhatsApp dalam 40 detik.",
       "source": "api",
       "at": "2026-12-18T06:52:41.064Z"
-    },
-    {
-      "id": "01d203",
-      "type": "rch",
-      "status": "success",
-      "ms": 52,
-      "link": "https://whatsapp.com/channel/0029Vb7sY2tInlqMP3rRBH3m/2390",
-      "arg": "😂,☕,😨,🩲 (server 2)",
-      "note": "Berhasil diproses WhatsApp.",
-      "source": "api",
-      "at": "2026-12-18T03:41:12.131Z"
     }
   ],
-  "updatedAt": "2026-12-21T03:36:40.164Z"
+  "updatedAt": "2026-12-21T03:36:40.363Z"
 }
