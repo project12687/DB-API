@@ -4363,7 +4363,8 @@
         "grp": true,
         "blocks": [],
         "pins": [
-          "d_21dfec1cea87_admin"
+          "d_21dfec1cea87_admin",
+          "room"
         ],
         "muted": [],
         "clr": {},
