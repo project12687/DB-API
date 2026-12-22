@@ -4365,7 +4365,7 @@
         "pins": [],
         "muted": [],
         "clr": {},
-        "rr": 1797867518379,
+        "rr": 1797867773256,
         "swm": "",
         "swp": "br"
       }
@@ -7096,6 +7096,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxxasm3acc9fef",
           "u": "b2f08a23f9af",
           "t": "mau minta saran itu berbagi code fitur nya juga bang jangan api nya wkwkw",
@@ -7117,12 +7118,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797858942166,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxxfw0rl9c46ff",
           "u": "21dfec1cea87",
           "t": "P",
@@ -7139,12 +7140,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797867499233,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxxfwfjf35d96c",
           "u": "21dfec1cea87",
           "t": "Cara buat room global/chat global kek gini gimana jir",
@@ -7161,12 +7162,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797867518379,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxxg1w7cb6bbc7",
           "u": "admin",
           "t": "yaaa gampang aja",
@@ -7188,7 +7189,6 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797867773256,
           "exp": 0
