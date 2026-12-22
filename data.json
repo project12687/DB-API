@@ -8557,6 +8557,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "akuntreeinone@gmail.com": {
+      "name": "Naykey",
+      "email": "akuntreeinone@gmail.com",
+      "pass": "s1$b7493ba2c4017a8c8e72e4d0c48771c1$01a7e578c4c2d7d975c6bb2ba360ae834d860423555cb716064aff75c71d6f74",
+      "passEnc": "v1.cUvTibRS3tXpB3i5.5edHqQyR3C1pGR1lVr-b2g.-Kkk_yWA",
+      "apikey": "rin_2a95cd2988412c894c",
+      "cap": "free",
+      "ip": "36.73.70.25",
+      "regIp": "36.73.70.25",
+      "createdAt": "2026-12-22T14:10:25.853Z",
+      "lastLogin": "2026-12-22T14:10:25.853Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
