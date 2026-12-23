@@ -17572,59 +17572,6 @@
       ],
       "msgs": [
         {
-          "id": "mxzenu6w290b51",
-          "u": "cf2f830bf210",
-          "t": ".menu search",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [],
-          "s": 0,
-          "ts": 1797986370200,
-          "exp": 1798011570200
-        },
-        {
-          "id": "mxzenugoad3f24",
-          "u": "bot",
-          "t": "🔎 SEARCH · 29 perintah\nPencarian lagu, video, stiker, resep, dan lainnya.\n━━━━━━━━━━━━━━━━\n1. .amfinder <url>\n    Cari preset Alight Motion (link preset 5MB dan XML) dari link video e…\n2. .apkmod <text>\n    Cari aplikasi dan game MOD APK di liteapks\n3. .capcut-comment <url>\n    Ambil daftar komentar dari template CapCut lewat link template atau I…\n4. .cariloker <q>\n    Cari lowongan kerja remote atau work from home dari Himalayas berdasa…\n5. .cc-search <q>\n    Mencari template video di CapCut berdasarkan kata kunci, lengkap deng…\n6. .cekplat <plat>\n    Cek wilayah, daerah, dan kantor Samsat dari plat nomor kendaraan Indo…\n7. .emas\n    Harga emas dunia dan estimasi harga Antam per gram lengkap dengan gra…\n8. .github-srch <q>\n    Mencari file di GitHub berdasarkan kata kunci, lengkap dengan info fi…\n9. .google <q>\n    Cari berita dan informasi terbaru dari Google, lengkap dengan sumber,…\n10. .ihsg\n    Info IHSG (Indeks Harga Saham Gabungan) terkini lengkap dengan grafik…\n11. .kodepos <q>\n    Cek kode pos Indonesia berdasarkan nama kelurahan, desa, atau kecamat…\n12. .lyrics <q>\n    Mencari lirik lagu berdasarkan judul (bisa ditambah nama artis)\n13. .nasa-landsat <name>\n    Tulis namamu dengan potongan citra satelit NASA Landsat\n14. .npm <q>\n    Mencari package di NPM registry berdasarkan kata kunci\n15. .pinterest <q>\n    Mencari gambar dan video di Pinterest berdasarkan kata kunci yang dim…\n━━━━━━━━━━━━━━━━\nHalaman 1/2 · ketik .menu search 2\nDetail perintah: .help <perintah>",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "bt": [
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu search 2"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
-          "s": 0,
-          "ts": 1797986370552,
-          "exp": 1798011570552
-        },
-        {
           "id": "mxzeod7ca21e20",
           "u": "cf2f830bf210",
           "t": ".pinterest russian girl",
