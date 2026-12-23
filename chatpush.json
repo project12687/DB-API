@@ -131,7 +131,7 @@
           "auth": "njiZbSzbsVHyDPNXkENO4w"
         }
       },
-      "at": 1797681042317
+      "at": 1798043745122
     },
     "f68e32b89e51e790068505c0687b2f31": {
       "uid": "70e8dbfb6615",
@@ -156,18 +156,6 @@
         }
       },
       "at": 1798007421158
-    },
-    "370599cc9ba52720a913a19b996aad20": {
-      "uid": "2732fd1346e1",
-      "role": "u",
-      "sub": {
-        "endpoint": "https://fcm.googleapis.com/fcm/send/cbsh44Prc5s:APA91bE9aKeyD--jJWHkjpHjtFULdBWZkgoWAvMRh227qT4Icom9ywV0UZgs0P3ecZ0Ka_aAJkvuDveRKh1vM6VtU6mqHWEKxZThk9kPcsljp-N5IXLONKAagg2sqlK5p2iMfp6YigBs",
-        "keys": {
-          "p256dh": "BO05VVdVXthKFYP9YDKrIaK8uU1V9XBzSfUtSUA_NQ2T7E02EMfC6lADG2XCB2VeFEsfJllzSmbguWmNmqzlDYg",
-          "auth": "2xTVr7PuNy3OfcpIyyy4Ng"
-        }
-      },
-      "at": 1798026767775
     }
   }
 }
