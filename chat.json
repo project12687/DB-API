@@ -152,13 +152,13 @@
         "last": 1794435861900
       },
       "cf2f830bf210": {
-        "n": 1,
+        "n": 2,
         "first": 1797986313413,
-        "last": 1797986313413
+        "last": 1797986321523
       }
     },
     "stats": {
-      "total": 198,
+      "total": 199,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -177,10 +177,10 @@
         "2026-12-15": 7,
         "2026-12-16": 2,
         "2026-12-19": 2,
-        "2026-12-23": 1
+        "2026-12-23": 2
       },
       "cmds": {
-        "menu": 130,
+        "menu": 131,
         "help": 7,
         "gpt": 6,
         "fakedana": 4,
@@ -17501,12 +17501,88 @@
           "s": 0,
           "ts": 1797986319192,
           "exp": 1798011519192
+        },
+        {
+          "id": "mxzemr3te8ca09",
+          "u": "bot",
+          "t": "Halo! Aku bot yang bekerja dengan perintah berawalan titik.\nKetik .menu untuk melihat semua fitur.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "📋 Menu",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1797986319545,
+          "exp": 1798011519545
+        },
+        {
+          "id": "mxzemsd1c9c187",
+          "u": "cf2f830bf210",
+          "t": ".menu donghive",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797986321173,
+          "exp": 1798011521173
+        },
+        {
+          "id": "mxzemsmta50b6f",
+          "u": "bot",
+          "t": "🐉 DONGHIVE · 3 perintah\nDonghua dan seri animasi China.\n━━━━━━━━━━━━━━━━\n1. .catalog\n    Katalog donghua (anime China) terbaru dari Donghive, lengkap dengan p…\n2. .donghive-episode <url>\n    Data sebuah episode di Donghive: judul, link series, dan link embed\n3. .series <url>\n    Detail sebuah series di Donghive: judul, poster, sinopsis, genre, sta…\n━━━━━━━━━━━━━━━━\nHalaman 1/1\nDetail perintah: .help <perintah>",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1797986321525,
+          "exp": 1798011521525
         }
       ],
-      "lastTs": 1797986319192,
+      "lastTs": 1797986321525,
       "timer": 0,
       "unread": {
-        "bot": 2
+        "bot": 3
       }
     }
   },
@@ -18075,7 +18151,7 @@
         "g": 0
       },
       "2026-12-23": {
-        "m": 4,
+        "m": 7,
         "c": 0,
         "u": 1,
         "g": 0
