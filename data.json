@@ -8733,6 +8733,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "chelavie6@gmail.com": {
+      "name": "livie",
+      "email": "chelavie6@gmail.com",
+      "pass": "s1$cbf12b36700fb1af5907aa65811c9803$fdf85920d0e7e6abcd2b0ada99fbf30ea0b1d9a6cda52679878dd711751b6f35",
+      "passEnc": "v1.BT6X53bSQGRiX4Ka.28sp962VWh7ZlaqlazH-8Q.CrI1lRVllnA",
+      "apikey": "rin_17d9119561b0d6f763",
+      "cap": "free",
+      "ip": "114.10.100.212",
+      "regIp": "114.10.100.212",
+      "createdAt": "2026-12-23T04:48:40.546Z",
+      "lastLogin": "2026-12-23T04:48:40.546Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
