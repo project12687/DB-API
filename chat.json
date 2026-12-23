@@ -2097,7 +2097,7 @@
       "createdAt": 1793236205048,
       "updatedAt": 1793244638415,
       "pref": {
-        "bubble": "kapsul",
+        "bubble": "klasik",
         "snd": true,
         "prev": true,
         "grp": true,
@@ -3974,7 +3974,7 @@
         "pins": [],
         "muted": [],
         "clr": {},
-        "rr": 1798006749420,
+        "rr": 1798006860584,
         "swm": "",
         "swp": "br"
       }
