@@ -4435,6 +4435,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "cf2f830bf210": {
+      "key": "balzzruok@gmail.com",
+      "username": "BalzzX",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1797986017711,
+      "updatedAt": 1797986017711,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -17607,12 +17628,6 @@
   ],
   "stats": {
     "daily": {
-      "2026-11-04": {
-        "m": 2,
-        "c": 0,
-        "u": 1,
-        "g": 0
-      },
       "2026-11-06": {
         "m": 1,
         "c": 0,
@@ -17845,6 +17860,12 @@
         "m": 14,
         "c": 0,
         "u": 2,
+        "g": 0
+      },
+      "2026-12-23": {
+        "m": 0,
+        "c": 0,
+        "u": 1,
         "g": 0
       }
     }
