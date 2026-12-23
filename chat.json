@@ -17837,12 +17837,61 @@
           "s": 0,
           "ts": 1798059430571,
           "exp": 1798084630571
+        },
+        {
+          "id": "my0m61jt8b0a01",
+          "u": "aff01167fc83",
+          "t": ".stream",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1798059443033,
+          "exp": 1798084643033
+        },
+        {
+          "id": "my0m61tk26cb6f",
+          "u": "bot",
+          "t": "⚠️ Parameter belum lengkap untuk .stream\n\nWajib diisi: slug\nCara pakai: .stream <slug> | [episode] | [lang]\nContoh: .stream obsessed-with-her-a-tale-of-love-and-revenge | 1 | id",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": ".help stream",
+              "c": ".help stream"
+            }
+          ],
+          "s": 0,
+          "ts": 1798059443384,
+          "exp": 1798084643384
         }
       ],
-      "lastTs": 1798059430571,
+      "lastTs": 1798059443384,
       "timer": 0,
       "unread": {
-        "bot": 3
+        "bot": 4
       }
     }
   },
@@ -18513,7 +18562,7 @@
         "g": 0
       },
       "2026-12-24": {
-        "m": 13,
+        "m": 15,
         "c": 1,
         "u": 2,
         "g": 0
