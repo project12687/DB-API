@@ -17984,6 +17984,58 @@
       "unread": {
         "bot": 6
       }
+    },
+    "d_28a23cd50394_bot": {
+      "id": "d_28a23cd50394_bot",
+      "type": "dm",
+      "mem": [
+        "28a23cd50394",
+        "bot"
+      ],
+      "msgs": [
+        {
+          "id": "mxzr7m0dcc8e4b",
+          "u": "bot",
+          "t": "Halo, andre! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 496 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "📋 Menu",
+              "c": ".menu"
+            },
+            {
+              "l": "🎨 AI Image",
+              "c": ".menu aiimage"
+            },
+            {
+              "l": "🤖 AI Chat",
+              "c": ".menu ai"
+            },
+            {
+              "l": "📥 Downloader",
+              "c": ".menu download"
+            }
+          ],
+          "s": 0,
+          "ts": 1798007448109,
+          "exp": 1798032648109
+        }
+      ],
+      "lastTs": 1798007448109,
+      "timer": 0,
+      "unread": {}
     }
   },
   "blocked": {
@@ -18659,7 +18711,7 @@
         "g": 0
       },
       "2026-12-23": {
-        "m": 48,
+        "m": 49,
         "c": 0,
         "u": 3,
         "g": 0
