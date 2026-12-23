@@ -4495,28 +4495,6 @@
       "msgs": [
         {
           "bt": [],
-          "id": "mw6lv7zg4834af",
-          "u": "0c29c77e3a97",
-          "t": "Iyatah?",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1794068170540,
-          "exp": 0
-        },
-        {
-          "bt": [],
           "id": "mw6lvltc69aff1",
           "u": "0c29c77e3a97",
           "t": "Apa ada yg salah yak",
@@ -7302,9 +7280,36 @@
           "s": 0,
           "ts": 1798006316586,
           "exp": 0
+        },
+        {
+          "id": "mxzqmev21e2911",
+          "u": "c24550b94559",
+          "t": "iya itu berguna buat bikin konten, tanpa potong video 1:1, terus tanpa edit lagi, jadi simple",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": {
+            "id": "mxzqjcx66409b6",
+            "w": "0c29c77e3a97",
+            "t": "Menarik nih klo ada wkwk",
+            "k": ""
+          },
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1798006459070,
+          "exp": 0
         }
       ],
-      "lastTs": 1798006316586,
+      "lastTs": 1798006459070,
       "timer": 0,
       "unread": {}
     },
@@ -18353,7 +18358,7 @@
         "g": 0
       },
       "2026-12-23": {
-        "m": 19,
+        "m": 20,
         "c": 0,
         "u": 2,
         "g": 0
