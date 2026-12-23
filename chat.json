@@ -4541,7 +4541,9 @@
         "prev": true,
         "grp": true,
         "blocks": [],
-        "pins": [],
+        "pins": [
+          "d_2732fd1346e1_admin"
+        ],
         "muted": [],
         "clr": {},
         "rr": 1798026745570,
