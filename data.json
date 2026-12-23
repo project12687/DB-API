@@ -8777,6 +8777,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "andredinataaa123@gmail.com": {
+      "name": "andre",
+      "email": "andredinataaa123@gmail.com",
+      "pass": "s1$42239ba9bbdd0d7a7a59ee7babf3801b$d66289d64ba372ebd05d4dcdce096be2a25851b7df46a907cc3cd4d7c78c04b5",
+      "passEnc": "v1.nr5tOfUvpJtehlxZ.WnuRwW-s2glOKfMmsppPNQ.bfWZjHfsYXJF5qLUREo",
+      "apikey": "rin_be221b82c934a1fd9f",
+      "cap": "free",
+      "ip": "114.122.102.244",
+      "regIp": "114.122.102.244",
+      "createdAt": "2026-12-23T06:28:34.574Z",
+      "lastLogin": "2026-12-23T06:28:34.574Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
