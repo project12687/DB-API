@@ -8697,10 +8697,32 @@
       "passEnc": "v1.cYmCKNBVlSaC8ntr.3i5emi3KZIGhIg5mAY1eaw.9RqWfZH_PKDJ",
       "apikey": "rin_9f1b11e59b8c089e43",
       "cap": "free",
+      "vipUntil": null,
       "ip": "114.10.100.192",
       "regIp": "114.10.100.192",
       "createdAt": "2026-12-23T02:57:11.086Z",
       "lastLogin": "2026-12-23T02:57:11.086Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
+    },
+    "arzyhh@gmail.com": {
+      "name": "Poke",
+      "email": "arzyhh@gmail.com",
+      "pass": "s1$9640d8e0d69ac7e1be1d1f7cbbe5f193$c9a8ab138a424770627b59783e6318a192fad3ebe248e9bcb89003da92a07ba2",
+      "passEnc": "v1.gPOcRm8mLUGup_rb._MjUBkKT2jquci1iWZiYMw.APZm3BIYi_u3A9wdMBJq",
+      "apikey": "rin_d1fbdb0519e5ec2ac0",
+      "cap": "free",
+      "ip": "103.189.97.138",
+      "regIp": "103.189.97.138",
+      "createdAt": "2026-12-23T02:58:48.937Z",
+      "lastLogin": "2026-12-23T02:58:48.937Z",
       "extra": 0,
       "window": {
         "start": 0,
