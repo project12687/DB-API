@@ -8843,6 +8843,24 @@
         "hits": 1,
         "reacts": 1
       }
+    },
+    "smartallow6@gmail.com": {
+      "name": "Kai",
+      "email": "smartallow6@gmail.com",
+      "pass": "s1$0bea3df15baf0e2d2757540665107d8c$448d7ee8f863263accdc3f1debe6ede8f05efa9cb4c00be43c3afbf77a9c1720",
+      "passEnc": "v1.1NjCfYaF0xPYsEqm.Ry1KVTiPqMEhrtqulBGCGQ.mLAGw92foAG06RV-BhE",
+      "apikey": "rin_f3d9c487d6c5cff84b",
+      "cap": "free",
+      "ip": "103.70.122.37",
+      "regIp": "103.70.122.37",
+      "createdAt": "2026-12-23T14:03:50.782Z",
+      "lastLogin": "2026-12-23T14:03:50.782Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
