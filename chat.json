@@ -26,6 +26,16 @@
     },
     "blocked": {},
     "users": {
+      "0c29c77e3a97": {
+        "n": 56,
+        "first": 1794435299530,
+        "last": 1798006777457
+      },
+      "cf2f830bf210": {
+        "n": 5,
+        "first": 1797986313413,
+        "last": 1797986395192
+      },
       "c24550b94559": {
         "n": 4,
         "first": 1797384428977,
@@ -35,11 +45,6 @@
         "n": 7,
         "first": 1797326155700,
         "last": 1797346463655
-      },
-      "0c29c77e3a97": {
-        "n": 56,
-        "first": 1794435299530,
-        "last": 1798006777457
       },
       "5964e5e8dbba": {
         "n": 15,
@@ -150,11 +155,6 @@
         "n": 12,
         "first": 1794435748277,
         "last": 1794435861900
-      },
-      "cf2f830bf210": {
-        "n": 5,
-        "first": 1797986313413,
-        "last": 1797986395192
       }
     },
     "stats": {
@@ -4527,6 +4527,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "2732fd1346e1": {
+      "key": "projectnox4@gmail.com",
+      "username": "Maskaav",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1798026729436,
+      "updatedAt": 1798026729436,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -6690,6 +6711,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzjqadte99931",
           "u": "93f5f929c107",
           "t": "Ini limit harian endpoin berapa, untuk user gratisan",
@@ -6706,12 +6728,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797994882577,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzjtu42e0c2e4",
           "u": "admin",
           "t": "ga ada",
@@ -6728,12 +6750,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797995048114,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzjxw03ec8ced",
           "u": "c24550b94559",
           "t": "min buat fitur Clipper",
@@ -6750,12 +6772,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1797995237187,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqjcx66409b6",
           "u": "0c29c77e3a97",
           "t": "Menarik nih klo ada wkwk",
@@ -6777,12 +6799,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006316586,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqmev21e2911",
           "u": "c24550b94559",
           "t": "iya itu berguna buat bikin konten, tanpa potong video 1:1, terus tanpa edit lagi, jadi simple",
@@ -6804,12 +6826,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006459070,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqnpdu95be70",
           "u": "0c29c77e3a97",
           "t": "Apa si nama itunya.. ai nya",
@@ -6831,12 +6853,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006519362,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqo127ff25b6",
           "u": "0c29c77e3a97",
           "t": "Pernah denger, tapi lupa",
@@ -6853,12 +6875,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006534495,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqovqe5805f1",
           "u": "c24550b94559",
           "t": "wkwk gw juga gatau, gw harap kak rin buat fitur nya",
@@ -6875,12 +6897,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006574246,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqpn944595d3",
           "u": "0c29c77e3a97",
           "t": "Eh itu status mu vidio apa audio?",
@@ -6897,12 +6919,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006609912,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqpvt412f82b",
           "u": "c24550b94559",
           "t": "video mas",
@@ -6924,12 +6946,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006621000,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqq7a760ff92",
           "u": "0c29c77e3a97",
           "t": "Oh error apa yg ini browser ku",
@@ -6946,12 +6968,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006635871,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqqjaab6c01a",
           "u": "c24550b94559",
           "t": "mybe",
@@ -6973,12 +6995,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006651426,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqsmwc90d1b5",
           "u": "0c29c77e3a97",
           "t": "Eh ini obrolan klo dibuka emang default buka paling atas apa aku doang y?",
@@ -6995,12 +7017,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006749420,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqt7pt41fff7",
           "u": "c24550b94559",
           "t": "default ke atas gua juga",
@@ -7017,12 +7039,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006776401,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqtlloa9e5a9",
           "u": "c24550b94559",
           "t": "capek harus scroll ulang wkwk",
@@ -7039,12 +7061,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006794396,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqtpgj3d03d4",
           "u": "0c29c77e3a97",
           "t": "Oalah... Saran saran wkwkwk",
@@ -7061,12 +7083,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006799395,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqu1ti0be435",
           "u": "0c29c77e3a97",
           "t": "Setuju tuh, harus scroll kebawah",
@@ -7083,12 +7105,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006815414,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqudi166152b",
           "u": "0c29c77e3a97",
           "t": "Klo ngak ya hapus history si wkwk",
@@ -7105,12 +7127,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006830553,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqv0o820b75f",
           "u": "admin",
           "t": "apaan jink notif gw penuh",
@@ -7127,12 +7149,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006860584,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqvp5s75a05a",
           "u": "c24550b94559",
           "t": "ga min, gw mah lagi ngobrol",
@@ -7154,12 +7176,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006892320,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqwdc616c0ba",
           "u": "0c29c77e3a97",
           "t": "Ngobrol min..",
@@ -7176,12 +7198,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006923654,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqwmi8bf8895",
           "u": "0c29c77e3a97",
           "t": "Oke deh ngga lagi",
@@ -7198,12 +7220,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006935536,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqwyf8d3dcad",
           "u": "c24550b94559",
           "t": "maap min ganggu",
@@ -7220,12 +7242,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006950980,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqz7wt07172a",
           "u": "admin",
           "t": "nanti ku fix",
@@ -7242,12 +7264,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798007056588,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqzasqd41f1c",
           "u": "admin",
           "t": "lagi nyekrep",
@@ -7264,12 +7286,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798007060330,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzqzptlb91ef5",
           "u": "c24550b94559",
           "t": "ga nyawit min🗿",
@@ -7286,12 +7308,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798007079801,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzr062o80b0a0",
           "u": "admin",
           "t": "lagi belajar scrape+sniff",
@@ -7308,12 +7330,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798007100864,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "mxzr6aece6e246",
           "u": "28a23cd50394",
           "t": "hallo",
@@ -7330,7 +7352,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798007386404,
           "exp": 0
@@ -13257,22 +13278,6 @@
       ],
       "msgs": [
         {
-          "id": "mxzqt086054762",
-          "u": "bot",
-          "t": "Halo, jamalkem.cn! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 496 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "📋 Menu",
@@ -13291,11 +13296,28 @@
               "c": ".menu download"
             }
           ],
+          "id": "mxzqt086054762",
+          "u": "bot",
+          "t": "Halo, jamalkem.cn! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 496 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1798006766694,
           "exp": 1798031966694
         },
         {
+          "bt": [],
           "id": "mxzqt1tm6bd4b9",
           "u": "0c29c77e3a97",
           "t": ".menu",
@@ -13312,28 +13334,11 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006768762,
           "exp": 1798031968762
         },
         {
-          "id": "mxzqt23m845bbc",
-          "u": "bot",
-          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, jamalkem.cn! 👋\n│ 496 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 53  ➜  .menu ai\n🎨 AI Image · 55  ➜  .menu aiimage\n🐉 Donghive · 3  ➜  .menu donghive\n🎞️ Veloflix · 4  ➜  .menu veloflix\n🖼️ Canvas · 84  ➜  .menu canvas\n📥 Downloader · 40  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 17  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 29  ➜  .menu search\n🕵️ Stalker · 26  ➜  .menu stalker\n🧰 Tools · 57  ➜  .menu tools\n☁️ Uploader · 17  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 10  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "🤖 AI Chat",
@@ -13420,11 +13425,28 @@
               "c": ".menu nimegami"
             }
           ],
+          "id": "mxzqt23m845bbc",
+          "u": "bot",
+          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, jamalkem.cn! 👋\n│ 496 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 53  ➜  .menu ai\n🎨 AI Image · 55  ➜  .menu aiimage\n🐉 Donghive · 3  ➜  .menu donghive\n🎞️ Veloflix · 4  ➜  .menu veloflix\n🖼️ Canvas · 84  ➜  .menu canvas\n📥 Downloader · 40  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 17  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 29  ➜  .menu search\n🕵️ Stalker · 26  ➜  .menu stalker\n🧰 Tools · 57  ➜  .menu tools\n☁️ Uploader · 17  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 10  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1798006769122,
           "exp": 1798031969122
         },
         {
+          "bt": [],
           "id": "mxzqt89e436a5e",
           "u": "0c29c77e3a97",
           "t": ".menu upload",
@@ -13441,12 +13463,21 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798006777106,
           "exp": 1798031977106
         },
         {
+          "bt": [
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu upload 2"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "mxzqt8j630e463",
           "u": "bot",
           "t": "☁️ UPLOADER · 17 perintah\nUpload file ke hosting dan dapatkan link.\n━━━━━━━━━━━━━━━━\n1. .aceimg 📷\n    Upload gambar ke AceImg lalu dapat link langsung\n2. .aisense 📷\n    Upload file ke AISense lalu dapat link langsung\n3. .alyaurl 📷\n    Upload file ke Alyaurl lalu dapat link langsung\n4. .deploy 📷\n    Upload file lalu dapat link permanen yang siap dibagikan menggunakan…\n5. .fileditch 📷\n    Upload file ke FileDitch lalu dapat link langsung\n6. .kappa 📷\n    Upload file ke kappa.lol, link permanen\n7. .nekohime 📷\n    Upload file ke cdn.nekohime.site lalu dapat link langsung\n8. .picsurf 📷\n    Upload gambar ke pic.surf lalu dapat link langsung\n9. .poners 📷\n    Upload gambar, video, audio, pdf, zip dan file lain ke pone.rs lalu d…\n10. .quax 📷\n    Upload gambar, video, audio, pdf, zip dan file lain, lalu dapat link…\n11. .tmpfiles 📷\n    Upload file ke tmpfiles.org, hasilnya link download langsung\n12. .top4top 📷\n    Upload file ke Top4top lalu dapat link langsung permanen\n13. .uguu 📷\n    Upload file ke Uguu lalu dapat link langsung\n14. .upload-text <text>\n    Upload teks atau kode ke server lalu dapat link langsung (raw) yang b…\n15. .uploadee 📷\n    Upload gambar atau file ke Upload.ee lalu dapat link langsung permane…\n━━━━━━━━━━━━━━━━\nHalaman 1/2 · ketik .menu upload 2\nDetail perintah: .help <perintah>",
@@ -13463,16 +13494,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu upload 2"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1798006777458,
           "exp": 1798031977458
@@ -17607,22 +17628,6 @@
       ],
       "msgs": [
         {
-          "id": "mxzr7m0dcc8e4b",
-          "u": "bot",
-          "t": "Halo, andre! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 496 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "📋 Menu",
@@ -17641,6 +17646,22 @@
               "c": ".menu download"
             }
           ],
+          "id": "mxzr7m0dcc8e4b",
+          "u": "bot",
+          "t": "Halo, andre! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 496 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1798007448109,
           "exp": 1798032648109
@@ -18328,7 +18349,7 @@
       "2026-12-23": {
         "m": 49,
         "c": 0,
-        "u": 4,
+        "u": 5,
         "g": 0
       }
     }
