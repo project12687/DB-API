@@ -2109,7 +2109,7 @@
           "g_3e0613bbb1": 1794470593328,
           "d_0c29c77e3a97_bot": 1794454979382
         },
-        "rr": 1798006574246,
+        "rr": 1798006621000,
         "swm": "Watermark stiker",
         "swp": "br"
       }
@@ -4493,28 +4493,6 @@
       "type": "room",
       "mem": [],
       "msgs": [
-        {
-          "bt": [],
-          "id": "mw8eakda48a8a1",
-          "u": "0c29c77e3a97",
-          "t": "Min, mau saran respon api dari berbagai media downloader bisa ga ditambahin meta datanya juga?",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1794176381854,
-          "exp": 0
-        },
         {
           "bt": [],
           "id": "mw8k18zhd9e158",
@@ -7302,9 +7280,36 @@
           "s": 0,
           "ts": 1798006609912,
           "exp": 0
+        },
+        {
+          "id": "mxzqpvt412f82b",
+          "u": "c24550b94559",
+          "t": "video mas",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": {
+            "id": "mxzqpn944595d3",
+            "w": "0c29c77e3a97",
+            "t": "Eh itu status mu vidio apa audio?",
+            "k": ""
+          },
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1798006621000,
+          "exp": 0
         }
       ],
-      "lastTs": 1798006609912,
+      "lastTs": 1798006621000,
       "timer": 0,
       "unread": {}
     },
@@ -18419,7 +18424,7 @@
         "g": 0
       },
       "2026-12-23": {
-        "m": 24,
+        "m": 25,
         "c": 0,
         "u": 2,
         "g": 0
