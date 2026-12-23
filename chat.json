@@ -17602,9 +17602,9 @@
           "exp": 1798011538210
         },
         {
-          "id": "mxzen64d09ed6d",
+          "id": "mxzen74qbd783c",
           "u": "bot",
-          "t": "⏳ Memproses .catalog…",
+          "t": "✅ .catalog\n━━━━━━━━━━━━━━━━\n• Scraped At: 2026-12-23T00:38:59.580Z\n• Base: https://donghive.vip\n• Total: 20\n▸ Items (20)\n  1. The Great Ruler\n     https://donghive.vip/the-great-ruler/\n  2. Warriors Brisk in Snow\n     https://donghive.vip/warriors-brisk-in-snow/\n  3. Jade Dynasty\n     https://donghive.vip/jade-dynasty/\n  4. The First Order Season 2\n     https://donghive.vip/the-first-order-season-2/\n  5. Oriental Martial Academy\n     https://donghive.vip/oriental-martial-academy/",
           "i": "",
           "v": "",
           "vd": "",
@@ -17620,15 +17620,14 @@
           "m": [],
           "bt": [],
           "s": 0,
-          "ts": 1797986339005,
-          "exp": 1798011539005
+          "ts": 1797986340314,
+          "exp": 1798011540314
         }
       ],
-      "lastTs": 1797986339005,
+      "lastTs": 1797986340314,
       "timer": 0,
       "unread": {
-        "bot": 4,
-        "cf2f830bf210": 1
+        "bot": 4
       }
     }
   },
@@ -18197,7 +18196,7 @@
         "g": 0
       },
       "2026-12-23": {
-        "m": 9,
+        "m": 10,
         "c": 0,
         "u": 1,
         "g": 0
