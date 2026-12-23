@@ -4495,28 +4495,6 @@
       "msgs": [
         {
           "bt": [],
-          "id": "mw6lvltc69aff1",
-          "u": "0c29c77e3a97",
-          "t": "Apa ada yg salah yak",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1794068188464,
-          "exp": 0
-        },
-        {
-          "bt": [],
           "id": "mw6lxc7r2f2fbc",
           "u": "admin",
           "t": "ya",
@@ -7307,9 +7285,36 @@
           "s": 0,
           "ts": 1798006459070,
           "exp": 0
+        },
+        {
+          "id": "mxzqnpdu95be70",
+          "u": "0c29c77e3a97",
+          "t": "Apa si nama itunya.. ai nya",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": {
+            "id": "mxzqmev21e2911",
+            "w": "c24550b94559",
+            "t": "iya itu berguna buat bikin konten, tanpa potong video 1:1, terus tanpa edit lagi, jadi sim",
+            "k": ""
+          },
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1798006519362,
+          "exp": 0
         }
       ],
-      "lastTs": 1798006459070,
+      "lastTs": 1798006519362,
       "timer": 0,
       "unread": {}
     },
@@ -18388,7 +18393,7 @@
         "g": 0
       },
       "2026-12-23": {
-        "m": 20,
+        "m": 21,
         "c": 0,
         "u": 2,
         "g": 0
