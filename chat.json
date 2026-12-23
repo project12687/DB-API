@@ -4571,6 +4571,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "5a871ec054fb": {
+      "key": "auliawkwk84@gmail.com",
+      "username": "Aulia Wkwk",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1798057989152,
+      "updatedAt": 1798057989152,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -17896,12 +17917,6 @@
   ],
   "stats": {
     "daily": {
-      "2026-11-06": {
-        "m": 1,
-        "c": 0,
-        "u": 0,
-        "g": 0
-      },
       "2026-11-07": {
         "m": 17,
         "c": 1,
@@ -18134,6 +18149,12 @@
         "m": 53,
         "c": 0,
         "u": 6,
+        "g": 0
+      },
+      "2026-12-24": {
+        "m": 0,
+        "c": 0,
+        "u": 1,
         "g": 0
       }
     }
