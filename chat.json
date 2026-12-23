@@ -4495,28 +4495,6 @@
       "msgs": [
         {
           "bt": [],
-          "id": "mw6lr1r543c938",
-          "u": "0c29c77e3a97",
-          "t": "Udah nyaris 2 jam 🫠",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
-          "s": 0,
-          "ts": 1794067975841,
-          "exp": 0
-        },
-        {
-          "bt": [],
           "id": "mw6ltu20a41c7a",
           "u": "0c29c77e3a97",
           "t": "Nyobak mode PC atau deyskop kayak gini",
@@ -7297,9 +7275,31 @@
           "s": 0,
           "ts": 1797949371532,
           "exp": 0
+        },
+        {
+          "id": "mxzjqadte99931",
+          "u": "93f5f929c107",
+          "t": "Ini limit harian endpoin berapa, untuk user gratisan",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1797994882577,
+          "exp": 0
         }
       ],
-      "lastTs": 1797949371532,
+      "lastTs": 1797994882577,
       "timer": 0,
       "unread": {}
     },
@@ -18315,7 +18315,7 @@
         "g": 0
       },
       "2026-12-23": {
-        "m": 15,
+        "m": 16,
         "c": 0,
         "u": 2,
         "g": 0
