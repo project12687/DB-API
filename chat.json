@@ -17791,12 +17791,44 @@
         "0c29c77e3a97"
       ],
       "lk": []
+    },
+    {
+      "id": "mxzqmber7a5383",
+      "u": "0c29c77e3a97",
+      "t": "",
+      "i": "ff2c62db54369ff03345.png",
+      "vd": "",
+      "c": "Yg mau beli pulsa, data, atau apalah bisa visit my bot telegram ya https://t.me/PulsaSync_bot",
+      "bg": 0,
+      "ed": {
+        "s": 0,
+        "e": 0,
+        "rot": 0,
+        "cr": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "f": "none",
+        "b": 0,
+        "tx": []
+      },
+      "ts": 1798006454595,
+      "exp": 1798092854595,
+      "v": [],
+      "lk": []
     }
   ],
   "statusImgs": {
     "22dca45f7d3dfd373aed.mp4": {
       "u": "6b18b8b1a55f",
       "ts": 1797948851438,
+      "used": true
+    },
+    "ff2c62db54369ff03345.png": {
+      "u": "0c29c77e3a97",
+      "ts": 1798006454259,
       "used": true
     }
   },
