@@ -18162,12 +18162,85 @@
           "s": 0,
           "ts": 1798059485517,
           "exp": 1798084685517
+        },
+        {
+          "id": "my0m7f33c09e6a",
+          "u": "aff01167fc83",
+          "t": ".ai",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1798059507231,
+          "exp": 1798084707231
+        },
+        {
+          "id": "my0m7fcyd3cffa",
+          "u": "bot",
+          "t": "❓ Perintah .ai tidak ditemukan.\n\nMaksud kamu:\n▸ .aio <url>\n▸ .aio2 <url>\n▸ .aio3 <url>\n▸ .aisense 📷\n▸ .aicostum <text> | <prompt>\n▸ .aio-omdwon <url>\n\nKetik .menu untuk daftar lengkap.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": ".aio",
+              "c": ".help aio"
+            },
+            {
+              "l": ".aio2",
+              "c": ".help aio2"
+            },
+            {
+              "l": ".aio3",
+              "c": ".help aio3"
+            },
+            {
+              "l": ".aisense",
+              "c": ".help aisense"
+            },
+            {
+              "l": ".aicostum",
+              "c": ".help aicostum"
+            },
+            {
+              "l": ".aio-omdwon",
+              "c": ".help aio-omdwon"
+            },
+            {
+              "l": "📋 Menu",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1798059507586,
+          "exp": 1798084707586
         }
       ],
-      "lastTs": 1798059485517,
+      "lastTs": 1798059507586,
       "timer": 0,
       "unread": {
-        "bot": 8
+        "bot": 9
       }
     }
   },
@@ -18838,7 +18911,7 @@
         "g": 0
       },
       "2026-12-24": {
-        "m": 24,
+        "m": 26,
         "c": 1,
         "u": 2,
         "g": 0
