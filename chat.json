@@ -162,13 +162,13 @@
         "last": 1794435861900
       },
       "7abed0a29933": {
-        "n": 1,
+        "n": 2,
         "first": 1798088244488,
-        "last": 1798088244488
+        "last": 1798088262009
       }
     },
     "stats": {
-      "total": 212,
+      "total": 213,
       "daily": {
         "2026-11-12": 104,
         "2026-11-13": 7,
@@ -188,10 +188,10 @@
         "2026-12-16": 2,
         "2026-12-19": 2,
         "2026-12-23": 7,
-        "2026-12-24": 8
+        "2026-12-24": 9
       },
       "cmds": {
-        "menu": 139,
+        "menu": 140,
         "help": 7,
         "gpt": 6,
         "fakedana": 4,
@@ -17830,12 +17830,65 @@
           "s": 0,
           "ts": 1798088244490,
           "exp": 1798113444490
+        },
+        {
+          "id": "my13bq568957ae",
+          "u": "7abed0a29933",
+          "t": ".menu upload",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [],
+          "s": 0,
+          "ts": 1798088261658,
+          "exp": 1798113461658
+        },
+        {
+          "id": "my13bqey39a59e",
+          "u": "bot",
+          "t": "☁️ UPLOADER · 17 perintah\nUpload file ke hosting dan dapatkan link.\n━━━━━━━━━━━━━━━━\n1. .aceimg 📷\n    Upload gambar ke AceImg lalu dapat link langsung\n2. .aisense 📷\n    Upload file ke AISense lalu dapat link langsung\n3. .alyaurl 📷\n    Upload file ke Alyaurl lalu dapat link langsung\n4. .deploy 📷\n    Upload file lalu dapat link permanen yang siap dibagikan menggunakan…\n5. .fileditch 📷\n    Upload file ke FileDitch lalu dapat link langsung\n6. .kappa 📷\n    Upload file ke kappa.lol, link permanen\n7. .nekohime 📷\n    Upload file ke cdn.nekohime.site lalu dapat link langsung\n8. .picsurf 📷\n    Upload gambar ke pic.surf lalu dapat link langsung\n9. .poners 📷\n    Upload gambar, video, audio, pdf, zip dan file lain ke pone.rs lalu d…\n10. .quax 📷\n    Upload gambar, video, audio, pdf, zip dan file lain, lalu dapat link…\n11. .tmpfiles 📷\n    Upload file ke tmpfiles.org, hasilnya link download langsung\n12. .top4top 📷\n    Upload file ke Top4top lalu dapat link langsung permanen\n13. .uguu 📷\n    Upload file ke Uguu lalu dapat link langsung\n14. .upload-text <text>\n    Upload teks atau kode ke server lalu dapat link langsung (raw) yang b…\n15. .uploadee 📷\n    Upload gambar atau file ke Upload.ee lalu dapat link langsung permane…\n━━━━━━━━━━━━━━━━\nHalaman 1/2 · ketik .menu upload 2\nDetail perintah: .help <perintah>",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu upload 2"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
+          "s": 0,
+          "ts": 1798088262010,
+          "exp": 1798113462010
         }
       ],
-      "lastTs": 1798088244490,
+      "lastTs": 1798088262010,
       "timer": 0,
       "unread": {
-        "bot": 1
+        "bot": 2
       }
     }
   },
@@ -18514,7 +18567,7 @@
         "g": 0
       },
       "2026-12-24": {
-        "m": 33,
+        "m": 35,
         "c": 1,
         "u": 5,
         "g": 0
