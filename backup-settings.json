@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "lastDate": "2026-12-24",
-  "lastAt": "2026-12-24T17:01:21.630Z",
-  "lastOk": false,
-  "lastMessage": "Gagal kirim ke Telegram: connect ETIMEDOUT 149.154.166.110:443; connect ENETUNREACH 2001:67c:4e8:f004::9:443 - Local (:::0)"
+  "lastDate": "2026-12-25",
+  "lastAt": "2026-12-24T17:02:16.495Z",
+  "lastOk": true,
+  "lastMessage": "Berhasil (11 file data, 143 media)"
 }
