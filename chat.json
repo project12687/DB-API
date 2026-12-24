@@ -26,6 +26,11 @@
     },
     "blocked": {},
     "users": {
+      "aff01167fc83": {
+        "n": 7,
+        "first": 1798059395804,
+        "last": 1798059519048
+      },
       "0c29c77e3a97": {
         "n": 56,
         "first": 1794435299530,
@@ -155,11 +160,6 @@
         "n": 12,
         "first": 1794435748277,
         "last": 1794435861900
-      },
-      "aff01167fc83": {
-        "n": 7,
-        "first": 1798059395804,
-        "last": 1798059519048
       }
     },
     "stats": {
@@ -4645,6 +4645,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "272dd7c6dde1": {
+      "key": "aad414470@gmail.com",
+      "username": "Adrian Ad",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1798071399581,
+      "updatedAt": 1798071399581,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -7311,6 +7332,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "my02p80ya4a689",
           "u": "2732fd1346e1",
           "t": "Sore",
@@ -7327,12 +7349,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798026745570,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "my02rcnjaf05bc",
           "u": "2732fd1346e1",
           "t": "Keren yah ada chat gini",
@@ -7354,12 +7376,12 @@
           },
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798026844879,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "my0lbfr907fedd",
           "u": "5a871ec054fb",
           "t": "Tes",
@@ -7376,12 +7398,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798058015109,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "my0lccj36be5bb",
           "u": "5a871ec054fb",
           "t": "",
@@ -7398,12 +7420,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798058057583,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "my0m078q87a613",
           "u": "aff01167fc83",
           "t": "wahh ada yg on trnyt",
@@ -7420,12 +7442,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059170474,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "my0m0wig2be05b",
           "u": "aff01167fc83",
           "t": "",
@@ -7442,7 +7464,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059203224,
           "exp": 0
@@ -17507,6 +17528,7 @@
       ],
       "msgs": [
         {
+          "bt": [],
           "id": "my02si4q373eec",
           "u": "2732fd1346e1",
           "t": "Hi",
@@ -17523,12 +17545,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798026898634,
           "exp": 0
         },
         {
+          "bt": [],
           "id": "my02so4d6ea3e1",
           "u": "2732fd1346e1",
           "t": "Njir keren ada chat kek wa",
@@ -17545,7 +17567,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798026906397,
           "exp": 0
@@ -17566,6 +17587,7 @@
       ],
       "msgs": [
         {
+          "bt": [],
           "id": "my0m2ulx651895",
           "u": "aff01167fc83",
           "t": "oi",
@@ -17582,7 +17604,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059294069,
           "exp": 0
@@ -17603,6 +17624,24 @@
       ],
       "msgs": [
         {
+          "bt": [
+            {
+              "l": "📋 Menu",
+              "c": ".menu"
+            },
+            {
+              "l": "🎨 AI Image",
+              "c": ".menu aiimage"
+            },
+            {
+              "l": "🤖 AI Chat",
+              "c": ".menu ai"
+            },
+            {
+              "l": "📥 Downloader",
+              "c": ".menu download"
+            }
+          ],
           "id": "my0m4y5nd6dd29",
           "u": "bot",
           "t": "Halo, PutraMods Officiall! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 496 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
@@ -17619,29 +17658,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "📋 Menu",
-              "c": ".menu"
-            },
-            {
-              "l": "🎨 AI Image",
-              "c": ".menu aiimage"
-            },
-            {
-              "l": "🤖 AI Chat",
-              "c": ".menu ai"
-            },
-            {
-              "l": "📥 Downloader",
-              "c": ".menu download"
-            }
-          ],
           "s": 0,
           "ts": 1798059391979,
           "exp": 1798084591979
         },
         {
+          "bt": [],
           "id": "my0m50u34c325c",
           "u": "aff01167fc83",
           "t": ".menu",
@@ -17658,12 +17680,97 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059395451,
           "exp": 1798084595451
         },
         {
+          "bt": [
+            {
+              "l": "🤖 AI Chat",
+              "c": ".menu ai"
+            },
+            {
+              "l": "🎨 AI Image",
+              "c": ".menu aiimage"
+            },
+            {
+              "l": "🐉 Donghive",
+              "c": ".menu donghive"
+            },
+            {
+              "l": "🎞️ Veloflix",
+              "c": ".menu veloflix"
+            },
+            {
+              "l": "🖼️ Canvas",
+              "c": ".menu canvas"
+            },
+            {
+              "l": "📥 Downloader",
+              "c": ".menu download"
+            },
+            {
+              "l": "🎲 Fun",
+              "c": ".menu fun"
+            },
+            {
+              "l": "🎮 Game",
+              "c": ".menu game"
+            },
+            {
+              "l": "📰 Info",
+              "c": ".menu info"
+            },
+            {
+              "l": "📖 Komik",
+              "c": ".menu komik"
+            },
+            {
+              "l": "📗 Komiku",
+              "c": ".menu komiku"
+            },
+            {
+              "l": "🛠️ Maker",
+              "c": ".menu maker"
+            },
+            {
+              "l": "🔎 Search",
+              "c": ".menu search"
+            },
+            {
+              "l": "🕵️ Stalker",
+              "c": ".menu stalker"
+            },
+            {
+              "l": "🧰 Tools",
+              "c": ".menu tools"
+            },
+            {
+              "l": "☁️ Uploader",
+              "c": ".menu upload"
+            },
+            {
+              "l": "📦 Anichi",
+              "c": ".menu anichi"
+            },
+            {
+              "l": "📦 Animepahe",
+              "c": ".menu animepahe"
+            },
+            {
+              "l": "📦 Bypass",
+              "c": ".menu bypass"
+            },
+            {
+              "l": "📦 Melolo",
+              "c": ".menu melolo"
+            },
+            {
+              "l": "📦 Nimegami",
+              "c": ".menu nimegami"
+            }
+          ],
           "id": "my0m513y83d625",
           "u": "bot",
           "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, PutraMods Officiall! 👋\n│ 496 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 53  ➜  .menu ai\n🎨 AI Image · 55  ➜  .menu aiimage\n🐉 Donghive · 3  ➜  .menu donghive\n🎞️ Veloflix · 4  ➜  .menu veloflix\n🖼️ Canvas · 84  ➜  .menu canvas\n📥 Downloader · 40  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 17  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 29  ➜  .menu search\n🕵️ Stalker · 26  ➜  .menu stalker\n🧰 Tools · 57  ➜  .menu tools\n☁️ Uploader · 17  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 10  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
@@ -17680,97 +17787,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "🤖 AI Chat",
-              "c": ".menu ai"
-            },
-            {
-              "l": "🎨 AI Image",
-              "c": ".menu aiimage"
-            },
-            {
-              "l": "🐉 Donghive",
-              "c": ".menu donghive"
-            },
-            {
-              "l": "🎞️ Veloflix",
-              "c": ".menu veloflix"
-            },
-            {
-              "l": "🖼️ Canvas",
-              "c": ".menu canvas"
-            },
-            {
-              "l": "📥 Downloader",
-              "c": ".menu download"
-            },
-            {
-              "l": "🎲 Fun",
-              "c": ".menu fun"
-            },
-            {
-              "l": "🎮 Game",
-              "c": ".menu game"
-            },
-            {
-              "l": "📰 Info",
-              "c": ".menu info"
-            },
-            {
-              "l": "📖 Komik",
-              "c": ".menu komik"
-            },
-            {
-              "l": "📗 Komiku",
-              "c": ".menu komiku"
-            },
-            {
-              "l": "🛠️ Maker",
-              "c": ".menu maker"
-            },
-            {
-              "l": "🔎 Search",
-              "c": ".menu search"
-            },
-            {
-              "l": "🕵️ Stalker",
-              "c": ".menu stalker"
-            },
-            {
-              "l": "🧰 Tools",
-              "c": ".menu tools"
-            },
-            {
-              "l": "☁️ Uploader",
-              "c": ".menu upload"
-            },
-            {
-              "l": "📦 Anichi",
-              "c": ".menu anichi"
-            },
-            {
-              "l": "📦 Animepahe",
-              "c": ".menu animepahe"
-            },
-            {
-              "l": "📦 Bypass",
-              "c": ".menu bypass"
-            },
-            {
-              "l": "📦 Melolo",
-              "c": ".menu melolo"
-            },
-            {
-              "l": "📦 Nimegami",
-              "c": ".menu nimegami"
-            }
-          ],
           "s": 0,
           "ts": 1798059395806,
           "exp": 1798084595806
         },
         {
+          "bt": [],
           "id": "my0m58un6a4ea1",
           "u": "aff01167fc83",
           "t": ".menu melolo",
@@ -17787,12 +17809,17 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059405839,
           "exp": 1798084605839
         },
         {
+          "bt": [
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "my0m594f883770",
           "u": "bot",
           "t": "📦 MELOLO · 10 perintah\n━━━━━━━━━━━━━━━━\n1. .complete\n    Data lengkap Melolo sekaligus: beranda, trending, dan detail tiap dra…\n2. .genres\n    Daftar semua genre drama di Melolo\n3. .melolo-category <genre>\n    Daftar drama pendek Melolo berdasarkan genre\n4. .melolo-detail <slug>\n    Detail drama Melolo: sinopsis, genre, pemeran, daftar episode, dan re…\n5. .melolo-download <slug>\n    Link download sebuah episode drama Melolo beserta ukuran file\n6. .melolo-home\n    Beranda Melolo: daftar genre dan rekomendasi drama pendek terbaru\n7. .melolo-search <query>\n    Cari drama pendek di Melolo berdasarkan judul atau kata kunci\n8. .melolo-trending\n    Peringkat drama pendek yang sedang trending di Melolo\n9. .recommend <slug>\n    Rekomendasi drama yang mirip dengan drama pilihan\n10. .stream <slug>\n    Link streaming sebuah episode drama Melolo (berlaku sekitar 5 menit)\n━━━━━━━━━━━━━━━━\nHalaman 1/1\nDetail perintah: .help <perintah>",
@@ -17809,17 +17836,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1798059406191,
           "exp": 1798084606191
         },
         {
+          "bt": [],
           "id": "my0m5qcwb173c5",
           "u": "aff01167fc83",
           "t": ".melolo-home",
@@ -17836,12 +17858,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059428528,
           "exp": 1798084628528
         },
         {
+          "bt": [],
           "id": "my0m5rxnfe29d0",
           "u": "bot",
           "t": "✅ .melolo-home\n━━━━━━━━━━━━━━━━\n1. Genres\n   • Type: genres\n2. Serangan Balasan\n   • Type: section\n3. Fantasi\n   • Type: section\n4. Kelahiran Kembali\n   • Type: section\n5. Pembalasan\n   • Type: section\n6. Romansa\n   • Type: section\n7. Ketegangan\n   • Type: section\n8. Thriller\n   • Type: section\n9. Perkotaan\n   • Type: section",
@@ -17858,12 +17880,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059430571,
           "exp": 1798084630571
         },
         {
+          "bt": [],
           "id": "my0m61jt8b0a01",
           "u": "aff01167fc83",
           "t": ".stream",
@@ -17880,12 +17902,17 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059443033,
           "exp": 1798084643033
         },
         {
+          "bt": [
+            {
+              "l": ".help stream",
+              "c": ".help stream"
+            }
+          ],
           "id": "my0m61tk26cb6f",
           "u": "bot",
           "t": "⚠️ Parameter belum lengkap untuk .stream\n\nWajib diisi: slug\nCara pakai: .stream <slug> | [episode] | [lang]\nContoh: .stream obsessed-with-her-a-tale-of-love-and-revenge | 1 | id",
@@ -17902,17 +17929,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": ".help stream",
-              "c": ".help stream"
-            }
-          ],
           "s": 0,
           "ts": 1798059443384,
           "exp": 1798084643384
         },
         {
+          "bt": [],
           "id": "my0m6mfpa4adb7",
           "u": "aff01167fc83",
           "t": ".melolo-detail Serangan Balasan",
@@ -17929,12 +17951,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059470101,
           "exp": 1798084670101
         },
         {
+          "bt": [],
           "id": "my0m6mpj3de112",
           "u": "bot",
           "t": "❌ .melolo-detail gagal\nSlug drama tidak valid.\n\nCoba lagi nanti atau cek cara pakai dengan .help melolo-detail",
@@ -17951,12 +17973,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059470455,
           "exp": 1798084670455
         },
         {
+          "bt": [],
           "id": "my0m6sse0efbac",
           "u": "aff01167fc83",
           "t": "slug teh naon",
@@ -17973,12 +17995,17 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059478334,
           "exp": 1798084678334
         },
         {
+          "bt": [
+            {
+              "l": "📋 Menu",
+              "c": ".menu"
+            }
+          ],
           "id": "my0m6t25d27ea7",
           "u": "bot",
           "t": "Halo! Aku bot yang bekerja dengan perintah berawalan titik.\nKetik .menu untuk melihat semua fitur.",
@@ -17995,17 +18022,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "📋 Menu",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1798059478685,
           "exp": 1798084678685
         },
         {
+          "bt": [],
           "id": "my0m6w6u28faad",
           "u": "aff01167fc83",
           "t": ".menu",
@@ -18022,28 +18044,11 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059482742,
           "exp": 1798084682742
         },
         {
-          "id": "my0m6wgw4f0cb9",
-          "u": "bot",
-          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, PutraMods Officiall! 👋\n│ 496 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 53  ➜  .menu ai\n🎨 AI Image · 55  ➜  .menu aiimage\n🐉 Donghive · 3  ➜  .menu donghive\n🎞️ Veloflix · 4  ➜  .menu veloflix\n🖼️ Canvas · 84  ➜  .menu canvas\n📥 Downloader · 40  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 17  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 29  ➜  .menu search\n🕵️ Stalker · 26  ➜  .menu stalker\n🧰 Tools · 57  ➜  .menu tools\n☁️ Uploader · 17  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 10  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "🤖 AI Chat",
@@ -18130,11 +18135,28 @@
               "c": ".menu nimegami"
             }
           ],
+          "id": "my0m6wgw4f0cb9",
+          "u": "bot",
+          "t": "╭──〔 🤖 RIN BOT 〕──\n│ Halo, PutraMods Officiall! 👋\n│ 496 fitur siap dipakai\n│ Prefix perintah : .\n╰──────────────────────\n\n📂 KATEGORI\n🤖 AI Chat · 53  ➜  .menu ai\n🎨 AI Image · 55  ➜  .menu aiimage\n🐉 Donghive · 3  ➜  .menu donghive\n🎞️ Veloflix · 4  ➜  .menu veloflix\n🖼️ Canvas · 84  ➜  .menu canvas\n📥 Downloader · 40  ➜  .menu download\n🎲 Fun · 30  ➜  .menu fun\n🎮 Game · 14  ➜  .menu game\n📰 Info · 17  ➜  .menu info\n📖 Komik · 6  ➜  .menu komik\n📗 Komiku · 9  ➜  .menu komiku\n🛠️ Maker · 16  ➜  .menu maker\n🔎 Search · 29  ➜  .menu search\n🕵️ Stalker · 26  ➜  .menu stalker\n🧰 Tools · 57  ➜  .menu tools\n☁️ Uploader · 17  ➜  .menu upload\n📦 Anichi · 7  ➜  .menu anichi\n📦 Animepahe · 5  ➜  .menu animepahe\n📦 Bypass · 10  ➜  .menu bypass\n📦 Melolo · 10  ➜  .menu melolo\n📦 Nimegami · 4  ➜  .menu nimegami\n\n━━━━━━━━━━━━━━━━\n💡 CARA PAKAI\n▸ .menu <kategori>  lihat daftar perintah\n▸ .help <perintah>  detail dan contoh\n▸ .cari <kata>  cari perintah\n▸ .perintah <teks atau link>\n▸ Kirim atau balas foto + perintah, foto otomatis diupload ke hosting sementara lalu dikirim ke API\n\n⏳ Chat dengan bot otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1798059483104,
           "exp": 1798084683104
         },
         {
+          "bt": [],
           "id": "my0m6y25530b3f",
           "u": "aff01167fc83",
           "t": ".menu ai",
@@ -18151,12 +18173,21 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059485165,
           "exp": 1798084685165
         },
         {
+          "bt": [
+            {
+              "l": "Berikutnya ➡️",
+              "c": ".menu ai 2"
+            },
+            {
+              "l": "🏠 Menu utama",
+              "c": ".menu"
+            }
+          ],
           "id": "my0m6ybxd8a5eb",
           "u": "bot",
           "t": "🤖 AI CHAT · 53 perintah\nNgobrol dan tanya jawab dengan berbagai AI.\n━━━━━━━━━━━━━━━━\n1. .aicostum <text> | <prompt>\n    Chat dengan AI karakter buatan sendiri\n2. .algolia <text>\n    Tanya jawab dengan Algolia Agent, asisten AI untuk pertanyaan seputar…\n3. .asyntai <prompt>\n    Chat dengan AI Asyntai\n4. .blackbox-ai <text>\n    Ngobrol dengan Blackbox AI, asisten cepat dan akurat yang jago soal c…\n5. .chatbot <text>\n    Chatbot AI yang bisa lanjut percakapan pakai session dan opsional men…\n6. .chatgpt <text>\n    Tanya jawab dengan ChatGPT, bisa pakai teks saja atau ditambah gambar…\n7. .clara <text>\n    Ngobrol dengan Clara AI, sahabat dekat yang perhatian, lembut, dan ja…\n8. .claudehaiku <text>\n    Tanya jawab dengan AI Claude Haiku 4.5 yang cepat dan ringkas\n9. .darkgpt <text>\n    Tanya jawab dengan DarkGPT, akun dibuat dan diperbarui otomatis oleh…\n10. .deepai <text>\n    Tanya jawab dengan DeepAI Chat, asisten AI serba bisa untuk pertanyaa…\n11. .deepaiv1\n    DeepAI gratis: chat AI (pilih model), buat gambar dari teks (pilih st…\n12. .deepseek <text>\n    Tanya jawab dengan DeepSeek AI\n13. .deepseekv2 <text>\n    Tanya jawab dengan DeepSeek AI, bisa pilih model, atur system prompt,…\n14. .dola <text>\n    Ngobrol dengan Dola AI\n15. .dravyn-ai <text>\n    Ngobrol dengan Dravyn AI, AI yang jujur, objektif, dan seimbang, sela…\n━━━━━━━━━━━━━━━━\nHalaman 1/4 · ketik .menu ai 2\nDetail perintah: .help <perintah>",
@@ -18173,21 +18204,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [
-            {
-              "l": "Berikutnya ➡️",
-              "c": ".menu ai 2"
-            },
-            {
-              "l": "🏠 Menu utama",
-              "c": ".menu"
-            }
-          ],
           "s": 0,
           "ts": 1798059485517,
           "exp": 1798084685517
         },
         {
+          "bt": [],
           "id": "my0m7f33c09e6a",
           "u": "aff01167fc83",
           "t": ".ai",
@@ -18204,28 +18226,11 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059507231,
           "exp": 1798084707231
         },
         {
-          "id": "my0m7fcyd3cffa",
-          "u": "bot",
-          "t": "❓ Perintah .ai tidak ditemukan.\n\nMaksud kamu:\n▸ .aio <url>\n▸ .aio2 <url>\n▸ .aio3 <url>\n▸ .aisense 📷\n▸ .aicostum <text> | <prompt>\n▸ .aio-omdwon <url>\n\nKetik .menu untuk daftar lengkap.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": ".aio",
@@ -18256,11 +18261,28 @@
               "c": ".menu"
             }
           ],
+          "id": "my0m7fcyd3cffa",
+          "u": "bot",
+          "t": "❓ Perintah .ai tidak ditemukan.\n\nMaksud kamu:\n▸ .aio <url>\n▸ .aio2 <url>\n▸ .aio3 <url>\n▸ .aisense 📷\n▸ .aicostum <text> | <prompt>\n▸ .aio-omdwon <url>\n\nKetik .menu untuk daftar lengkap.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1798059507586,
           "exp": 1798084707586
         },
         {
+          "bt": [],
           "id": "my0m7nxk811ab6",
           "u": "aff01167fc83",
           "t": ".chatgpt woi",
@@ -18277,12 +18299,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059518696,
           "exp": 1798084718696
         },
         {
+          "bt": [],
           "id": "my0m7pbv18c6f8",
           "u": "bot",
           "t": "✅ .chatgpt\n━━━━━━━━━━━━━━━━\n• Model: gpt-4o-mini\n• Question: woi\n• Response: Woi 😄 Ada apa?",
@@ -18299,7 +18321,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798059520507,
           "exp": 1798084720507
@@ -18981,7 +19002,7 @@
       "2026-12-24": {
         "m": 29,
         "c": 1,
-        "u": 3,
+        "u": 4,
         "g": 0
       }
     }
