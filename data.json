@@ -8953,6 +8953,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "kawainimebot@gmail.com": {
+      "name": "Kawai Nime",
+      "email": "kawainimebot@gmail.com",
+      "pass": "s1$45f699466a121e011e85505ed1c95d5f$2dd429c64af6c2cf80acf39578d46d7b3e0df3f01a3dfb388d35ee21d831263c",
+      "passEnc": "v1.Is1sW5PMhC73l-7G.QUTEXSnIXrI-ZWbUTVigqQ.iOpTrrauuhRc_HavIv3r",
+      "apikey": "rin_747c04dc99c08a40fe",
+      "cap": "free",
+      "ip": "114.10.67.246",
+      "regIp": "114.10.67.246",
+      "createdAt": "2026-12-24T04:54:36.312Z",
+      "lastLogin": "2026-12-24T04:54:36.312Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
