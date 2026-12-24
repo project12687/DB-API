@@ -6090,8 +6090,8 @@
       "extra": 0,
       "window": {
         "start": 1798079432175,
-        "hits": 5,
-        "reacts": 0
+        "hits": 6,
+        "reacts": 1
       }
     },
     "faizprst149@gmail.com": {
@@ -9005,10 +9005,14 @@
       "passEnc": "v1.aNBXSFAQStuhExNt.5148K8wrvglAJewS4aBchw.iylf6hD7CVkA-1I",
       "apikey": "rin_a5f233114a2a30470f",
       "cap": "free",
+      "vipUntil": null,
       "ip": "61.245.170.248",
       "regIp": "61.245.170.248",
       "createdAt": "2026-12-24T06:17:14.759Z",
       "lastLogin": "2026-12-24T06:17:14.759Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
         "start": 0,
