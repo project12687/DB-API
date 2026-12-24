@@ -13431,11 +13431,52 @@
         "admin",
         "bot"
       ],
-      "msgs": [],
-      "lastTs": 1795917351654,
+      "msgs": [
+        {
+          "id": "my1gccw408d8f8",
+          "u": "bot",
+          "t": "Halo, Rin! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 503 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
+          "bt": [
+            {
+              "l": "📋 Menu",
+              "c": ".menu"
+            },
+            {
+              "l": "🎨 AI Image",
+              "c": ".menu aiimage"
+            },
+            {
+              "l": "🤖 AI Chat",
+              "c": ".menu ai"
+            },
+            {
+              "l": "📥 Downloader",
+              "c": ".menu download"
+            }
+          ],
+          "s": 0,
+          "ts": 1798110126148,
+          "exp": 1798135326148
+        }
+      ],
+      "lastTs": 1798110126148,
       "timer": 0,
       "unread": {
-        "bot": 4
+        "bot": 4,
+        "admin": 1
       }
     },
     "d_6fb3e5fd64ca_admin": {
@@ -18743,7 +18784,7 @@
         "g": 0
       },
       "2026-12-24": {
-        "m": 43,
+        "m": 44,
         "c": 1,
         "u": 7,
         "g": 0
