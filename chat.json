@@ -26,6 +26,16 @@
     },
     "blocked": {},
     "users": {
+      "admin": {
+        "n": 27,
+        "first": 1794433766100,
+        "last": 1798110137651
+      },
+      "7abed0a29933": {
+        "n": 5,
+        "first": 1798088244488,
+        "last": 1798088283429
+      },
       "aff01167fc83": {
         "n": 7,
         "first": 1798059395804,
@@ -60,11 +70,6 @@
         "n": 2,
         "first": 1796016335328,
         "last": 1796032930285
-      },
-      "admin": {
-        "n": 27,
-        "first": 1794433766100,
-        "last": 1798110137651
       },
       "27b086691f72": {
         "n": 17,
@@ -160,11 +165,6 @@
         "n": 12,
         "first": 1794435748277,
         "last": 1794435861900
-      },
-      "7abed0a29933": {
-        "n": 5,
-        "first": 1798088244488,
-        "last": 1798088283429
       }
     },
     "stats": {
@@ -4756,6 +4756,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "dcb7ad5a67fb": {
+      "key": "kontolzo@gmail.com",
+      "username": "kntl",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1798129727466,
+      "updatedAt": 1798129727466,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -7537,6 +7558,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "my139t68a36bc4",
           "u": "7abed0a29933",
           "t": "",
@@ -7553,7 +7575,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798088172272,
           "exp": 0
@@ -13454,22 +13475,6 @@
       ],
       "msgs": [
         {
-          "id": "my1gccw408d8f8",
-          "u": "bot",
-          "t": "Halo, Rin! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 503 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
-          "i": "",
-          "v": "",
-          "vd": "",
-          "sk": 0,
-          "fw": 0,
-          "o": 0,
-          "ok": "",
-          "oe": 0,
-          "ov": [],
-          "d": 0,
-          "r": null,
-          "x": {},
-          "m": [],
           "bt": [
             {
               "l": "📋 Menu",
@@ -13488,11 +13493,28 @@
               "c": ".menu download"
             }
           ],
+          "id": "my1gccw408d8f8",
+          "u": "bot",
+          "t": "Halo, Rin! 👋 Aku Rin Bot.\n\nKetik .menu untuk melihat 503 fitur yang bisa kupakai: AI, edit foto, downloader, tools, game, dan banyak lagi.\n\n📷 Mau edit foto? Kirim atau balas fotonya dengan perintah, misalnya .tohitam. Fotonya otomatis diupload ke hosting sementara lalu dikirim ke API.\n\n⏳ Semua chat di sini otomatis terhapus permanen 7 jam setelah dikirim.",
+          "i": "",
+          "v": "",
+          "vd": "",
+          "sk": 0,
+          "fw": 0,
+          "o": 0,
+          "ok": "",
+          "oe": 0,
+          "ov": [],
+          "d": 0,
+          "r": null,
+          "x": {},
+          "m": [],
           "s": 0,
           "ts": 1798110126148,
           "exp": 1798135326148
         },
         {
+          "bt": [],
           "id": "my1gclhu54ebd0",
           "u": "admin",
           "t": ".brat assalamualaikum",
@@ -13509,12 +13531,12 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798110137298,
           "exp": 1798135337298
         },
         {
+          "bt": [],
           "id": "my1gcmoo6914a9",
           "u": "bot",
           "t": "✅ .brat selesai",
@@ -13531,7 +13553,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798110138840,
           "exp": 1798135338840
@@ -17783,6 +17804,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "my14orce1d0f91",
           "u": "admin",
           "t": "iyaa",
@@ -17799,7 +17821,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798090549358,
           "exp": 0
@@ -18402,7 +18423,7 @@
       "2026-12-24": {
         "m": 47,
         "c": 1,
-        "u": 8,
+        "u": 9,
         "g": 0
       }
     }
