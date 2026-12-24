@@ -18090,9 +18090,9 @@
           "exp": 1798113483074
         },
         {
-          "id": "my13c6xxa288bc",
+          "id": "my13c96w79c4a7",
           "u": "bot",
-          "t": "⏳ Memproses .dola…",
+          "t": "❌ .dola gagal\nTidak mendapat respon dari AI.\n\nCoba lagi nanti atau cek cara pakai dengan .help dola",
           "i": "",
           "v": "",
           "vd": "",
@@ -18108,11 +18108,11 @@
           "m": [],
           "bt": [],
           "s": 0,
-          "ts": 1798088283429,
-          "exp": 1798113483429
+          "ts": 1798088286344,
+          "exp": 1798113486344
         }
       ],
-      "lastTs": 1798088283429,
+      "lastTs": 1798088286344,
       "timer": 0,
       "unread": {
         "bot": 5
@@ -18794,7 +18794,7 @@
         "g": 0
       },
       "2026-12-24": {
-        "m": 41,
+        "m": 42,
         "c": 1,
         "u": 5,
         "g": 0
