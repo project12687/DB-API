@@ -18169,78 +18169,6 @@
   },
   "status": [
     {
-      "id": "mxzqmber7a5383",
-      "u": "0c29c77e3a97",
-      "t": "",
-      "i": "ff2c62db54369ff03345.png",
-      "vd": "",
-      "c": "Yg mau beli pulsa, data, atau apalah bisa visit my bot telegram ya https://t.me/PulsaSync_bot",
-      "bg": 0,
-      "ed": {
-        "s": 0,
-        "e": 0,
-        "rot": 0,
-        "cr": {
-          "x": 0,
-          "y": 0,
-          "w": 1,
-          "h": 1
-        },
-        "f": "none",
-        "b": 0,
-        "tx": []
-      },
-      "ts": 1798006454595,
-      "exp": 1798092854595,
-      "v": [
-        "c24550b94559",
-        "admin",
-        "28a23cd50394",
-        "2732fd1346e1",
-        "5a871ec054fb",
-        "aff01167fc83",
-        "7abed0a29933",
-        "3b9e4ab29a09"
-      ],
-      "lk": []
-    },
-    {
-      "id": "mxzqmoj78908ff",
-      "u": "0c29c77e3a97",
-      "t": "https://t.me/PulsaSync_bot",
-      "i": "",
-      "vd": "",
-      "c": "",
-      "bg": 0,
-      "ed": {
-        "s": 0,
-        "e": 0,
-        "rot": 0,
-        "cr": {
-          "x": 0,
-          "y": 0,
-          "w": 1,
-          "h": 1
-        },
-        "f": "none",
-        "b": 0,
-        "tx": []
-      },
-      "ts": 1798006471603,
-      "exp": 1798092871603,
-      "v": [
-        "c24550b94559",
-        "admin",
-        "28a23cd50394",
-        "2732fd1346e1",
-        "5a871ec054fb",
-        "aff01167fc83",
-        "7abed0a29933",
-        "3b9e4ab29a09"
-      ],
-      "lk": []
-    },
-    {
       "id": "mxzqo8yobaffe1",
       "u": "c24550b94559",
       "t": "",
@@ -18279,11 +18207,6 @@
     }
   ],
   "statusImgs": {
-    "ff2c62db54369ff03345.png": {
-      "u": "0c29c77e3a97",
-      "ts": 1798006454259,
-      "used": true
-    },
     "abd00fe83f44306681f6.mp4": {
       "u": "c24550b94559",
       "ts": 1798006544449,
