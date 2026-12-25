@@ -4800,6 +4800,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "19d6735fc456": {
+      "key": "panjisusenoo26@gmail.com",
+      "username": "panji suseno",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1798222591837,
+      "updatedAt": 1798222591837,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -18125,12 +18146,6 @@
   ],
   "stats": {
     "daily": {
-      "2026-11-08": {
-        "m": 1,
-        "c": 0,
-        "u": 1,
-        "g": 0
-      },
       "2026-11-09": {
         "m": 15,
         "c": 0,
@@ -18361,6 +18376,12 @@
       },
       "2026-12-25": {
         "m": 1,
+        "c": 0,
+        "u": 1,
+        "g": 0
+      },
+      "2026-12-26": {
+        "m": 0,
         "c": 0,
         "u": 1,
         "g": 0
