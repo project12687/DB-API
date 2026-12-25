@@ -4779,6 +4779,27 @@
         "swm": "",
         "swp": "br"
       }
+    },
+    "97cddaf96298": {
+      "key": "akunindo2011264@gmail.com",
+      "username": "AKUN Indo",
+      "bio": "",
+      "avatar": "",
+      "createdAt": 1798176277849,
+      "updatedAt": 1798176277849,
+      "pref": {
+        "bubble": "klasik",
+        "snd": true,
+        "prev": true,
+        "grp": true,
+        "blocks": [],
+        "pins": [],
+        "muted": [],
+        "clr": {},
+        "rr": 0,
+        "swm": "",
+        "swp": "br"
+      }
     }
   },
   "convs": {
@@ -7560,6 +7581,7 @@
           "exp": 0
         },
         {
+          "bt": [],
           "id": "my1temqz9152e0",
           "u": "admin",
           "t": "done fix scrol",
@@ -7576,7 +7598,6 @@
           "r": null,
           "x": {},
           "m": [],
-          "bt": [],
           "s": 0,
           "ts": 1798132067243,
           "exp": 0
@@ -18425,7 +18446,7 @@
       "2026-12-25": {
         "m": 1,
         "c": 0,
-        "u": 0,
+        "u": 1,
         "g": 0
       }
     }
