@@ -9217,6 +9217,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "ikisama321@gmail.com": {
+      "name": "Alex",
+      "email": "ikisama321@gmail.com",
+      "pass": "s1$eea1e86f7db26459b1ad2f2df5632ab7$4165dc1f92251bae0be1a4eadd07ffb41f187298512afe5ccf6b67c75bbcdd3b",
+      "passEnc": "v1.kS8x6GNCEWcU4-2R.GbjT5uY8N5rn7CLnw6KASQ.VDjFocLp",
+      "apikey": "rin_fd2c3c9b8d0e185131",
+      "cap": "free",
+      "ip": "203.1.91.36",
+      "regIp": "203.1.91.36",
+      "createdAt": "2026-12-25T13:52:17.936Z",
+      "lastLogin": "2026-12-25T13:52:17.936Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
