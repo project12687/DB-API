@@ -1,3 +1,14 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "301d3889b1082213",
+      "type": "promo",
+      "title": "Promo premium",
+      "message": "kami menurunkan harga premium acces dari 20k ke 17k - berlaku 30 Desember",
+      "link": "https://t.me/rin0108",
+      "pinned": false,
+      "createdAt": "2026-12-25T12:52:16.377Z",
+      "expiresAt": "2027-01-01T12:52:16.377Z"
+    }
+  ]
 }
