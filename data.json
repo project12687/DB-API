@@ -9349,6 +9349,24 @@
         "hits": 0,
         "reacts": 0
       }
+    },
+    "faturnotsepuh@gmail.com": {
+      "name": "Fatur",
+      "email": "faturnotsepuh@gmail.com",
+      "pass": "s1$d64f3e3cbdc9810fe3a123b9d02f6392$52f1ab7856207554fe080eb260b376fd68cf5d89c33d9d536b023e0d58dd1138",
+      "passEnc": "v1.FYJ-usDE8TG6ko87.wMKEHf3YuhgVFz-F8GJ_Tg.CHuzAitGqG0",
+      "apikey": "rin_d9d1044126ed6ebb8f",
+      "cap": "free",
+      "ip": "2404:c0:356c:72ff:f056:deff:fe50:8139",
+      "regIp": "2404:c0:356c:72ff:f056:deff:fe50:8139",
+      "createdAt": "2026-12-26T09:27:04.491Z",
+      "lastLogin": "2026-12-26T09:27:04.491Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
