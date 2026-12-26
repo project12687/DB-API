@@ -4571,9 +4571,9 @@
       "bannedReason": "",
       "extra": 0,
       "window": {
-        "start": 1798139885740,
-        "hits": 4,
-        "reacts": 1
+        "start": 1798243561546,
+        "hits": 1,
+        "reacts": 0
       }
     },
     "doksli53@gmail.com": {
@@ -9269,10 +9269,14 @@
       "passEnc": "v1.V0M-vLeKfJeA0Rlp.g4fZViN3HYVLcR4VERioww.NLOMzgNa",
       "apikey": "rin_82e0aa382dec1f591e",
       "cap": "free",
+      "vipUntil": null,
       "ip": "114.4.78.145",
       "regIp": "114.4.78.145",
       "createdAt": "2026-12-26T00:05:45.961Z",
       "lastLogin": "2026-12-26T00:05:45.961Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
         "start": 0,
