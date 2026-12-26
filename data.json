@@ -9415,6 +9415,24 @@
         "hits": 1,
         "reacts": 0
       }
+    },
+    "ryoga9753@gmail.com": {
+      "name": "YogZz",
+      "email": "ryoga9753@gmail.com",
+      "pass": "s1$a5f75c476229f6899c66c545655c21d6$226fb0ab949ef4e22e2d0121757ecbc03eda59cb4c9d1880894587da90379808",
+      "passEnc": "v1.k6mbOgOq1CaAR3cJ.JQY4Xf6exkgCsO0mbkFg9Q.xLDhcsvJTjjN",
+      "apikey": "rin_e30e73aaec0482353b",
+      "cap": "free",
+      "ip": "2400:9800:a5a7:28c6::1",
+      "regIp": "2400:9800:a5a7:28c6::1",
+      "createdAt": "2026-12-26T12:50:47.766Z",
+      "lastLogin": "2026-12-26T12:50:47.766Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
+      }
     }
   }
 }
