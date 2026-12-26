@@ -5980,8 +5980,8 @@
       "extra": 0,
       "window": {
         "start": 1798249471613,
-        "hits": 4,
-        "reacts": 4
+        "hits": 5,
+        "reacts": 5
       }
     },
     "notianuwa957@gmail.com": {
@@ -9313,10 +9313,14 @@
       "passEnc": "v1.KPPPj7VVTbVEXCsI.RYgnURcQ6mw2tfXK6WV7RQ.x4bLFeqd0KPcgspEcmq-",
       "apikey": "rin_2bc5671ff971f8e9d6",
       "cap": "free",
+      "vipUntil": null,
       "ip": "114.8.229.180",
       "regIp": "114.8.229.180",
       "createdAt": "2026-12-26T01:48:16.843Z",
       "lastLogin": "2026-12-26T01:48:16.843Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
         "start": 0,
