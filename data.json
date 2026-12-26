@@ -7805,9 +7805,9 @@
       "bannedReason": "",
       "extra": 0,
       "window": {
-        "start": 1798200639309,
-        "hits": 2832,
-        "reacts": 3
+        "start": 1798287040046,
+        "hits": 1,
+        "reacts": 0
       }
     },
     "askarafasyajelekbanget@gmail.com": {
@@ -9379,10 +9379,14 @@
       "passEnc": "v1.qalpFN_DqeaSDAoJ.q6JGdwG8ApBErq4UfYrN9w.eC3992Qe5NU",
       "apikey": "rin_bac6549197a75023e8",
       "cap": "free",
+      "vipUntil": null,
       "ip": "103.180.118.136",
       "regIp": "103.180.118.136",
       "createdAt": "2026-12-26T12:09:10.745Z",
       "lastLogin": "2026-12-26T12:09:10.745Z",
+      "banned": false,
+      "bannedAt": null,
+      "bannedReason": "",
       "extra": 0,
       "window": {
         "start": 0,
