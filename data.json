@@ -3422,9 +3422,9 @@
       "regIp": "103.180.118.136",
       "createdAt": "2026-11-01T03:25:11.591Z",
       "lastLogin": "2026-11-01T03:25:11.591Z",
-      "banned": false,
-      "bannedAt": null,
-      "bannedReason": "",
+      "banned": true,
+      "bannedAt": "2026-12-26T12:09:10.745Z",
+      "bannedReason": "IP 103.180.118.136 dipakai untuk mendaftar akun baru",
       "extra": 0,
       "window": {
         "start": 0,
@@ -9370,6 +9370,24 @@
         "start": 1798277528982,
         "hits": 1,
         "reacts": 1
+      }
+    },
+    "gyurwaiw@gmail.com": {
+      "name": "Xaturn",
+      "email": "gyurwaiw@gmail.com",
+      "pass": "s1$65592522f13bba447c75c1728f5f50cb$76c4cb5eb2091bbbb2da1a053cdd06a84f9bb03a0ca126673983da0791d616a6",
+      "passEnc": "v1.qalpFN_DqeaSDAoJ.q6JGdwG8ApBErq4UfYrN9w.eC3992Qe5NU",
+      "apikey": "rin_bac6549197a75023e8",
+      "cap": "free",
+      "ip": "103.180.118.136",
+      "regIp": "103.180.118.136",
+      "createdAt": "2026-12-26T12:09:10.745Z",
+      "lastLogin": "2026-12-26T12:09:10.745Z",
+      "extra": 0,
+      "window": {
+        "start": 0,
+        "hits": 0,
+        "reacts": 0
       }
     }
   }
